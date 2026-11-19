@@ -1,0 +1,31 @@
+{
+  "url": "https://proiti.furg.br/pedido-de-reconhecimento-de-empresas-juniores/formularios",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:30:00",
+  "execucoes": [
+    {
+      "performance": 95,
+      "acessibilidade": 89,
+      "boas_praticas": 96,
+      "seo": 100,
+      "lcp_ms": 1517.328,
+      "cls": 0.01120891168417556,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.35
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.35,
+  "performance": 95,
+  "acessibilidade": 89,
+  "boas_praticas": 96,
+  "seo": 100,
+  "lcp_ms": 1517.328,
+  "cls": 0.01120891168417556,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Rio Grande",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

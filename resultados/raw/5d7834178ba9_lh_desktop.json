@@ -1,0 +1,53 @@
+{
+  "url": "https://propp.ufu.br/agencia-intelecto/institucional",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:58:10",
+  "execucoes": [
+    {
+      "performance": 67,
+      "acessibilidade": 82,
+      "boas_praticas": 65,
+      "seo": 85,
+      "lcp_ms": 3022.1719999999987,
+      "cls": 0.009524976604817728,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.66
+    },
+    {
+      "performance": 68,
+      "acessibilidade": 82,
+      "boas_praticas": 65,
+      "seo": 85,
+      "lcp_ms": 2916.466500000002,
+      "cls": 0.009524976604817728,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.46
+    },
+    {
+      "performance": 67,
+      "acessibilidade": 82,
+      "boas_praticas": 65,
+      "seo": 85,
+      "lcp_ms": 3059.2414999999987,
+      "cls": 0.009524976604817728,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.43
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 40.55,
+  "performance": 67,
+  "acessibilidade": 82,
+  "boas_praticas": 65,
+  "seo": 85,
+  "lcp_ms": 3022.1719999999987,
+  "cls": 0.009524976604817728,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Uberlândia",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

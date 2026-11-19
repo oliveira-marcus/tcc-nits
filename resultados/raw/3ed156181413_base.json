@@ -1,0 +1,58 @@
+{
+  "url": "https://portais.univasf.edu.br/nit/portfolio-tecnologico/patentes",
+  "coletado_em": "2026-11-13T04:21:19",
+  "tempos_s": {
+    "seguranca": 34.71,
+    "carregamento": 3.34,
+    "axe": 0.26,
+    "links": 10.22,
+    "total_base": 48.53
+  },
+  "seguranca": {
+    "url_final": null,
+    "https_final": false,
+    "http_redireciona_https": true,
+    "cert_valido": false,
+    "cert_expira_em": null,
+    "cert_erro": "OSError: [Errno 99] Cannot assign requested address",
+    "erro_requisicao": "ConnectTimeout: HTTPSConnectionPool(host='portais.univasf.edu.br', port=443): Max retries exceeded with url: /nit/portfolio-tecnologico/patentes (Caused by ConnectTimeoutError(<HTTPSConnection(host='p"
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 4
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 28,
+  "links": {
+    "links_unicos": 52,
+    "links_testados": 52,
+    "links_quebrados": 2,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "http://portais.univasf.edu.br/nit/contato",
+        "status": 404,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Vale do São Francisco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

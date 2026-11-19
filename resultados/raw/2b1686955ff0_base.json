@@ -1,0 +1,52 @@
+{
+  "url": "https://www.ufmt.br/unidade/eit/pagina/portfolio-tecnologico/10079",
+  "coletado_em": "2026-11-13T03:00:44",
+  "tempos_s": {
+    "seguranca": 35.47,
+    "carregamento": 31.67,
+    "axe": 0.11,
+    "links": 1.85,
+    "total_base": 69.1
+  },
+  "seguranca": {
+    "url_final": null,
+    "https_final": false,
+    "http_redireciona_https": null,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-31",
+    "cert_erro": null,
+    "erro_requisicao": "ReadTimeout: HTTPSConnectionPool(host='www.ufmt.br', port=443): Read timed out. (read timeout=20)"
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "html-has-lang",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "3.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "<html> element must have a lang attribute",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 0,
+  "axe_regras_aprovadas": 6,
+  "links": {
+    "links_unicos": 1,
+    "links_testados": 1,
+    "links_quebrados": 1,
+    "detalhe_quebrados": [
+      {
+        "link": "https://sistemas.ufmt.br/ufmt.portalsistemas",
+        "status": null,
+        "quebrado": true,
+        "erro": "TooManyRedirects"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Mato Grosso",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

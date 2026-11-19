@@ -1,0 +1,144 @@
+{
+  "url": "https://cinttec.ufs.br",
+  "coletado_em": "2026-11-13T04:46:54",
+  "tempos_s": {
+    "seguranca": 2.74,
+    "carregamento": 2.4,
+    "axe": 0.29,
+    "links": 20.65,
+    "total_base": 26.08
+  },
+  "seguranca": {
+    "url_final": "https://cinttec.ufs.br/pagina/2167",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-03",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-command-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "ARIA commands must have an accessible name",
+      "elementos": 13
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 3
+    },
+    {
+      "regra": "link-in-text-block",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.1"
+      ],
+      "nivel": "A",
+      "descricao": "Links must be distinguishable without relying on color",
+      "elementos": 6
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 2
+    }
+  ],
+  "axe_incompletos": 3,
+  "axe_regras_aprovadas": 26,
+  "links": {
+    "links_unicos": 138,
+    "links_testados": 60,
+    "links_quebrados": 11,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.brasil.gov.br/barra",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.brasil.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://www.ufs.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://webmail.ufs.br/",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "http://reitoria.ufs.br/pagina/5739-apresentacao",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.sigaa.ufs.br/sigaa/public/centro/lista.jsf?aba=p-academico",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.sigaa.ufs.br/sigaa/public/centro/portal.jsf?lc=pt_BR&id=87",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "http://laranjeiras.ufs.br/pagina/446-universidade-federal-de-sergipe-campus-de-laranjeiras",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "http://lagarto.ufs.br/pagina/18926-campus-universitario-professor-antonio-garcia-filho",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "http://www.facebook.com/UFSoficial",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "http://twitter.com/ascomufs?lang=pt",
+        "status": 520,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Sergipe",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

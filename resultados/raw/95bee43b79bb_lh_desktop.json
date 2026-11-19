@@ -1,0 +1,53 @@
+{
+  "url": "https://nit.unifesspa.edu.br/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T05:47:58",
+  "execucoes": [
+    {
+      "performance": 75,
+      "acessibilidade": 75,
+      "boas_praticas": 69,
+      "seo": 83,
+      "lcp_ms": 4225.408,
+      "cls": 0.019526022187780448,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.21
+    },
+    {
+      "performance": 82,
+      "acessibilidade": 75,
+      "boas_praticas": 69,
+      "seo": 83,
+      "lcp_ms": 2755.799,
+      "cls": 0.02040423293498474,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.91
+    },
+    {
+      "performance": 75,
+      "acessibilidade": 75,
+      "boas_praticas": 69,
+      "seo": 83,
+      "lcp_ms": 4441.287,
+      "cls": 0.019995796179351467,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.96
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 36.08,
+  "performance": 75,
+  "acessibilidade": 75,
+  "boas_praticas": 69,
+  "seo": 83,
+  "lcp_ms": 4225.408,
+  "cls": 0.019995796179351467,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Sul e Sudeste do Pará",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

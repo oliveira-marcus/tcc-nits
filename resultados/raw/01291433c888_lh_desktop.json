@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufrgs.br/vitrinetecnologica/?portfolioCats=48",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:50:17",
+  "execucoes": [
+    {
+      "performance": 85,
+      "acessibilidade": 90,
+      "boas_praticas": 92,
+      "seo": 82,
+      "lcp_ms": 1879.1729999999998,
+      "cls": 0.004005875348782585,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.57
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.57,
+  "performance": 85,
+  "acessibilidade": 90,
+  "boas_praticas": 92,
+  "seo": 82,
+  "lcp_ms": 1879.1729999999998,
+  "cls": 0.004005875348782585,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Rio Grande do Sul",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

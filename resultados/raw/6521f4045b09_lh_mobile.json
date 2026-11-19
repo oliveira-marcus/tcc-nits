@@ -1,0 +1,53 @@
+{
+  "url": "https://ufrr.br/nit/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T05:56:05",
+  "execucoes": [
+    {
+      "performance": 66,
+      "acessibilidade": 73,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 8115.2235,
+      "cls": 0,
+      "tbt_ms": 55.5,
+      "versao": "13.6.0",
+      "tempo_s": 13.26
+    },
+    {
+      "performance": 66,
+      "acessibilidade": 73,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 7807.889,
+      "cls": 0,
+      "tbt_ms": 53,
+      "versao": "13.6.0",
+      "tempo_s": 12.97
+    },
+    {
+      "performance": 65,
+      "acessibilidade": 73,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 11358.517,
+      "cls": 0,
+      "tbt_ms": 56,
+      "versao": "13.6.0",
+      "tempo_s": 13.05
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 39.28,
+  "performance": 66,
+  "acessibilidade": 73,
+  "boas_praticas": 96,
+  "seo": 83,
+  "lcp_ms": 8115.2235,
+  "cls": 0,
+  "tbt_ms": 55.5,
+  "universidade": "Universidade Federal de Roraima",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

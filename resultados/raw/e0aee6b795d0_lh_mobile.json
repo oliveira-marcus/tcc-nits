@@ -1,0 +1,31 @@
+{
+  "url": "https://portais.univasf.edu.br/nit/nucleo-de-inovacao-tecnologica/politica-de-inovacao",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:25:44",
+  "execucoes": [
+    {
+      "performance": 63,
+      "acessibilidade": 96,
+      "boas_praticas": 85,
+      "seo": 85,
+      "lcp_ms": 6427.036999999998,
+      "cls": 0,
+      "tbt_ms": 51,
+      "versao": "13.6.0",
+      "tempo_s": 12.62
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.62,
+  "performance": 63,
+  "acessibilidade": 96,
+  "boas_praticas": 85,
+  "seo": 85,
+  "lcp_ms": 6427.036999999998,
+  "cls": 0,
+  "tbt_ms": 51,
+  "universidade": "Universidade Federal do Vale do São Francisco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

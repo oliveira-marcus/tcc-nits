@@ -1,0 +1,775 @@
+{
+  "url": "https://inovacao.ufrj.br/",
+  "ancoras": [
+    {
+      "href": "https://www.instagram.com/inovaufrj",
+      "texto": ""
+    },
+    {
+      "href": "https://www.facebook.com/inovaufrj",
+      "texto": ""
+    },
+    {
+      "href": "https://www.youtube.com/user/inovacaoufrj",
+      "texto": ""
+    },
+    {
+      "href": "https://www.linkedin.com/company/ag%C3%AAncia-ufrj-de-inova%C3%A7%C3%A3o/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/contato/",
+      "texto": "CONTATO"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/",
+      "texto": "SOBRE"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/#oquefazemos",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/#equipe",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/#legislacao",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/#identidade",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/faq/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "ECOSSISTEMA"
+    },
+    {
+      "href": "https://www.parque.ufrj.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": ""
+    },
+    {
+      "href": "https://incubadora.coppe.ufrj.br/",
+      "texto": "Incubadora de Empresas da COPPE/UFRJ"
+    },
+    {
+      "href": "https://www.crios.macae.ufrj.br/",
+      "texto": "CRIOS"
+    },
+    {
+      "href": "https://inyaga.ufrj.br/",
+      "texto": "Inyaga"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovacaxias/",
+      "texto": "InovaCaxias"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovaccje/",
+      "texto": "InovaCCJE"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovaccs/",
+      "texto": "InovaCCS"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovacoppe-eq/",
+      "texto": "InovaCOPPE-EQ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovaeba/",
+      "texto": "InovaEBA"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovapoli/",
+      "texto": "InovaPoli"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovamacae/",
+      "texto": "InovaMacaé"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/inovacaoufrj/",
+      "texto": "InovAÇÃO UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/inovaseed/",
+      "texto": "InovaSeed"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/noticias/",
+      "texto": "NOTÍCIAS"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/newsletter/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "TECNOLOGIAS DA UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/vitrine/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovaufrj-dashboard-patentes.streamlit.app/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/",
+      "texto": "PUBLICAÇÕES"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/#relatorios",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/propriedade-intelectual/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/#artigos",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "DOCUMENTOS"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/orientacao-servicos/",
+      "texto": "Orientação para Tramitar o Processo"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/prestacaodeservicos/documentos/",
+      "texto": "Geração de Documentos"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/04/Manual-Prestacao-de-Servicos-finalizado-29.04.26.pdf",
+      "texto": "Manual de prestação de serviço"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/06/UFRJ-Resolucao_CSCE-UFRJ_117_2022-Prestacao-de-Servicos.pdf",
+      "texto": "Resolução de Prestação de Serviços Técnicos no âmbito da UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/compartilhamentodelaboratorios/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/nda/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/04/Manual-Acordo-de-Parceria-finalizado-29.04.26.pdf",
+      "texto": "Manual de Acordo de Parceria"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/06/Resolucao_CSCE-UFRJ_71_de_2022.pdf",
+      "texto": "Resolução para tramitação de Acordos de Parcerias no âmbito da UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/transferencia-de-tecnologias/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/#manuais",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/contato/",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/",
+      "texto": "Sobre"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/#oquefazemos",
+      "texto": "O que fazemos"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/#equipe",
+      "texto": "Equipe"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/#legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/#identidade",
+      "texto": "Identidade Visual"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/faq/",
+      "texto": "Dúvidas"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "Ecossistema"
+    },
+    {
+      "href": "https://www.parque.ufrj.br/",
+      "texto": "Parque Tecnológico da UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "Incubadoras"
+    },
+    {
+      "href": "https://incubadora.coppe.ufrj.br/",
+      "texto": "Incubadora de Empresas da COPPE/UFRJ"
+    },
+    {
+      "href": "https://www.crios.macae.ufrj.br/",
+      "texto": "CRIOS"
+    },
+    {
+      "href": "https://inyaga.ufrj.br/",
+      "texto": "Inyaga"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/",
+      "texto": "Sistema Inova"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovacaxias/",
+      "texto": "InovaCaxias"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovaccje/",
+      "texto": "InovaCCJE"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovaccs/",
+      "texto": "InovaCCS"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovacoppe-eq/",
+      "texto": "InovaCOPPE-EQ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovaeba/",
+      "texto": "InovaEBA"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovapoli/",
+      "texto": "InovaPoli"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovamacae/",
+      "texto": "InovaMacaé"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "Programas"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/inovacaoufrj/",
+      "texto": "InovAÇÃO UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/inovaseed/",
+      "texto": "InovaSeed"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/noticias/",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/newsletter/",
+      "texto": "Newsletter"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "Tecnologias da UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/vitrine/",
+      "texto": "Vitrine de Tecnologias"
+    },
+    {
+      "href": "https://inovaufrj-dashboard-patentes.streamlit.app/",
+      "texto": "Dashboard de Tecnologias"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/",
+      "texto": "Publicações"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/#relatorios",
+      "texto": "Relatórios"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/propriedade-intelectual/",
+      "texto": "Guia de Propriedade Intelectual"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/#artigos",
+      "texto": "Artigos"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "Documentos"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "Prestação de Serviços"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/orientacao-servicos/",
+      "texto": "Orientação para Tramitar o Processo"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/prestacaodeservicos/documentos/",
+      "texto": "Geração de Documentos"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/04/Manual-Prestacao-de-Servicos-finalizado-29.04.26.pdf",
+      "texto": "Manual de prestação de serviço"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/06/UFRJ-Resolucao_CSCE-UFRJ_117_2022-Prestacao-de-Servicos.pdf",
+      "texto": "Resolução de Prestação de Serviços Técnicos no âmbito da UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/compartilhamentodelaboratorios/",
+      "texto": "Compartilhamento de laboratórios"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/nda/",
+      "texto": "Acordo de Confidencialidade (NDA)"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "Parceria de PD&I"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/04/Manual-Acordo-de-Parceria-finalizado-29.04.26.pdf",
+      "texto": "Manual de Acordo de Parceria"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/06/Resolucao_CSCE-UFRJ_71_de_2022.pdf",
+      "texto": "Resolução para tramitação de Acordos de Parcerias no âmbito da UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/transferencia-de-tecnologias/",
+      "texto": "Transferência de tecnologias"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/#manuais",
+      "texto": "Manuais"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/contato/",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/03/Portfolio_10_tecnologias.pdf",
+      "texto": "Acesse"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/03/Relatorio-de-Gestao-2025-InovaUFRJ.pdf",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/transferencia-de-tecnologias/",
+      "texto": "Acesse"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/agencia/",
+      "texto": "Saiba Mais"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologias/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/auditorio-lotado-marca-dia-nacional-da-inovacao-na-ufrj/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/auditorio-lotado-marca-dia-nacional-da-inovacao-na-ufrj/",
+      "texto": "Auditório lotado marca Dia Nacional da Inovação na UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/algas-e-bacterias-marinhas-viram-maquiagem-em-projeto-da-ufrj/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/algas-e-bacterias-marinhas-viram-maquiagem-em-projeto-da-ufrj/",
+      "texto": "Algas e bactérias marinhas viram maquiagem em projeto da UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/maglev-cobra-inovacao-da-ufrj-avanca-rumo-a-mobilidade-urbana/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/maglev-cobra-inovacao-da-ufrj-avanca-rumo-a-mobilidade-urbana/",
+      "texto": "MagLev-Cobra: inovação da UFRJ avança rumo à mobilidade urbana"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/por-dentro-da-inova-inteligencia-estrategica/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/por-dentro-da-inova-inteligencia-estrategica/",
+      "texto": "Por dentro da Inova – Inteligência Estratégica"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/por-dentro-da-inova-propriedade-intelectual/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/por-dentro-da-inova-propriedade-intelectual/",
+      "texto": "Por dentro da Inova – Propriedade Intelectual"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/por-dentro-da-inova-assessoria-juridica/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/por-dentro-da-inova-assessoria-juridica/",
+      "texto": "Por dentro da Inova – Assessoria Jurídica"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/contato/",
+      "texto": "ENTRE EM CONTATO"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/empresas-filhas/",
+      "texto": "CONHEÇA"
+    },
+    {
+      "href": "https://dev.pr2.ufrj.br/genetico",
+      "texto": "SAIBA MAIS"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/faq/",
+      "texto": "TIRE SUAS DÚVIDAS"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/",
+      "texto": "LEIA MAIS"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/iwaam-solucao-integrada-de-impressao-3d-metalica-com-monitoramento-em-tempo-real/",
+      "texto": "iWAAM: Solução integrada de impressão 3D metálica com monitoramento em tempo real"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/iwaam-solucao-integrada-de-impressao-3d-metalica-com-monitoramento-em-tempo-real/",
+      "texto": "iWAAM: Solução integrada de impressão 3D metálica com monitoramento em tempo real"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/solverbr-solver-linear-para-simuladores-de-reservatorios-de-petroleo/",
+      "texto": "SolverBR: Solver Linear para Simuladores de Reservatórios de Petróleo"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/solverbr-solver-linear-para-simuladores-de-reservatorios-de-petroleo/",
+      "texto": "SolverBR: Solver Linear para Simuladores de Reservatórios de Petróleo"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/uso-de-leveduras-para-descontaminacao-de-efluentes/",
+      "texto": "Uso de leveduras para descontaminação de efluentes"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/uso-de-leveduras-para-descontaminacao-de-efluentes/",
+      "texto": "Uso de leveduras para descontaminação de efluentes"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/farmaco-transdermico-para-o-tratamento-e-prevencao-de-trombose/",
+      "texto": "Fármaco transdérmico para o tratamento e prevenção de trombose"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/farmaco-transdermico-para-o-tratamento-e-prevencao-de-trombose/",
+      "texto": "Fármaco transdérmico para o tratamento e prevenção de trombose"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/farmaco-anti-diabetes-e-obesidade-alem-de-imunoestimulante/",
+      "texto": "Fármaco anti diabetes e obesidade, além de imunoestimulante"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/farmaco-anti-diabetes-e-obesidade-alem-de-imunoestimulante/",
+      "texto": "Fármaco anti diabetes e obesidade, além de imunoestimulante"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/farmaco-para-tratamento-de-doencas-neurodegenerativas-com-base-em-terapia-genica/",
+      "texto": "Fármaco para tratamento de doenças neurodegenerativas com base em terapia gênica"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/farmaco-para-tratamento-de-doencas-neurodegenerativas-com-base-em-terapia-genica/",
+      "texto": "Fármaco para tratamento de doenças neurodegenerativas com base em terapia gênica"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/protetor-solar-nanotecnologico-antioxidante/",
+      "texto": "Protetor solar nanotecnológico antioxidante"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/protetor-solar-nanotecnologico-antioxidante/",
+      "texto": "Protetor solar nanotecnológico antioxidante"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/farmaco-anti-tumoral-com-atividade-inibidora-de-hdac/",
+      "texto": "Fármaco anti-tumoral com atividade inibidora de HDAC"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologia/farmaco-anti-tumoral-com-atividade-inibidora-de-hdac/",
+      "texto": "Fármaco anti-tumoral com atividade inibidora de HDAC"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/tecnologias/",
+      "texto": "VEJA TODAS AS TECNOLOGIAS"
+    },
+    {
+      "href": "https://www.watchesmechanical.com/",
+      "texto": "replica watches"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/",
+      "texto": "SAIBA MAIS"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/contato/",
+      "texto": ""
+    },
+    {
+      "href": "https://inovacao.ufrj.br/contato/",
+      "texto": "FALE CONOSCO"
+    },
+    {
+      "href": "http://eepurl.com/jpXZ6o",
+      "texto": ""
+    },
+    {
+      "href": "http://eepurl.com/jpXZ6o",
+      "texto": "ASSINE NOSSA NEWSLETTER"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/",
+      "texto": "SOBRE"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/",
+      "texto": "O que fazemos"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/",
+      "texto": "Equipe"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sobre/",
+      "texto": "Identidade Visual"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/faq/",
+      "texto": "Dúvidas"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "ECOSSISTEMA"
+    },
+    {
+      "href": "https://www.parque.ufrj.br/",
+      "texto": "Parque Tecnológico da UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "Incubadoras"
+    },
+    {
+      "href": "https://incubadora.coppe.ufrj.br/",
+      "texto": "Incubadora de Empresas da COPPE/UFRJ"
+    },
+    {
+      "href": "https://www.crios.macae.ufrj.br/",
+      "texto": "CRIOS"
+    },
+    {
+      "href": "https://inyaga.ufrj.br/",
+      "texto": "Inyaga"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/",
+      "texto": "Sistema Inova"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovacaxias/",
+      "texto": "InovaCaxias"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovaccje/",
+      "texto": "InovaCCJE"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovaccs/",
+      "texto": "InovaCCS"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovacoppe-eq/",
+      "texto": "InovaCOPPE-EQ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovaeba/",
+      "texto": "InovaEBA"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovapoli/",
+      "texto": "InovaPoli"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/sistema-inova/inovamacae/",
+      "texto": "InovaMacaé"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "Programas"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/inovacaoufrj/",
+      "texto": "InovAÇÃO UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/inovaseed/",
+      "texto": "InovaSeed"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/noticias/",
+      "texto": "NOTÍCIAS"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/newsletter/",
+      "texto": "Newsletter"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "TECNOLOGIAS DA UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/vitrine/",
+      "texto": "Vitrine de Tecnologias"
+    },
+    {
+      "href": "https://inovaufrj-dashboard-patentes.streamlit.app/",
+      "texto": "Dashboard de Tecnologias"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/",
+      "texto": "PUBLICAÇÕES"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/",
+      "texto": "Relatórios"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/propriedade-intelectual/",
+      "texto": "Guia de Propriedade Intelectual"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/",
+      "texto": "Artigos"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "DOCUMENTOS"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "Prestação de Serviços"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/orientacao-servicos/",
+      "texto": "Orientação para Tramitar o Processo"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/prestacaodeservicos/documentos/",
+      "texto": "Geração de Documentos"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/04/Manual-Prestacao-de-Servicos-finalizado-29.04.26.pdf",
+      "texto": "Manual de prestação de serviço"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/06/UFRJ-Resolucao_CSCE-UFRJ_117_2022-Prestacao-de-Servicos.pdf",
+      "texto": "Resolução de Prestação de Serviços Técnicos no âmbito da UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/compartilhamentodelaboratorios/",
+      "texto": "Compartilhamento de laboratórios"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/nda/",
+      "texto": "Acordo de Confidencialidade (NDA)"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/#",
+      "texto": "Parceria de PD&I"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/04/Manual-Acordo-de-Parceria-finalizado-29.04.26.pdf",
+      "texto": "Manual de Acordo de Parceria"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/storage/2026/06/Resolucao_CSCE-UFRJ_71_de_2022.pdf",
+      "texto": "Resolução para tramitação de Acordos de Parcerias no âmbito da UFRJ"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/transferencia-de-tecnologias/",
+      "texto": "Transferência de tecnologias"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/publicacoes/",
+      "texto": "Manuais"
+    },
+    {
+      "href": "https://inovacao.ufrj.br/contato/",
+      "texto": "CONTATO"
+    },
+    {
+      "href": "https://ufrj.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.ufrj.br/",
+      "texto": "UFRJ"
+    }
+  ],
+  "url_final": "https://inovacao.ufrj.br/",
+  "erro": null
+}

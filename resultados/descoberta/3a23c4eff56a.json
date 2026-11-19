@@ -1,0 +1,715 @@
+{
+  "url": "https://www2.unifap.br/nitt/",
+  "ancoras": [
+    {
+      "href": "https://www2.unifap.br/nitt/#main",
+      "texto": "Ir para o conteúdo"
+    },
+    {
+      "href": "tel:40092803",
+      "texto": "4009 2803"
+    },
+    {
+      "href": "https://api.whatsapp.com/send?phone=5596991189717&text=Bem-vindo%20ao%20NITT%2FUNIFAP",
+      "texto": "(96) 99118-9717"
+    },
+    {
+      "href": "https://www.instagram.com/nittunifap/",
+      "texto": "Instagram (abre em uma nova aba)"
+    },
+    {
+      "href": "mailto:nitt@unifap.br",
+      "texto": "Enviar e-mail (abre no seu aplicativo)"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/",
+      "texto": ""
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/",
+      "texto": "INÍCIO"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "INSTITUCIONAL"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/apresentacao/",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/agenda-do-diretor/",
+      "texto": "Agenda do Diretor"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/equipe-nitt/",
+      "texto": "Equipe"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/organograma-nitt/",
+      "texto": "Organograma"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "Documentos"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/atas/",
+      "texto": "Atas"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/relatorios-de-gestao/",
+      "texto": "Relatórios de Gestão"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/infraestrutura-de-laboratorios/",
+      "texto": "Infraestrutura de Laboratórios"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "Rede Namor"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/rede-namor/",
+      "texto": "Sobre o NAMOR"
+    },
+    {
+      "href": "http://redenamor.org/",
+      "texto": "Acessar"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "INPI (RPI)"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/inpi-rpi/",
+      "texto": "Sobre RPI INPI"
+    },
+    {
+      "href": "http://revistas.inpi.gov.br/rpi/",
+      "texto": "Acessar"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/chamadas-editais/",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/editais-diversos/",
+      "texto": "Editais Diversos"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/rp-e-mu/",
+      "texto": "Registro de Patente | Modelo de Utilidade"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/rpc/",
+      "texto": "Programas de Computador"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "PROPRIEDADE INTELECTUAL"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/coordenadoria-de-propriedade-intelectual/competencias/",
+      "texto": "Competências"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/coordenadoria-de-propriedade-intelectual/",
+      "texto": "Propriedade Industrial"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/direito-autoral/",
+      "texto": "Direito Autoral"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/protecao-sui-generis/",
+      "texto": "Proteção Sui Generis"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/bases-de-patentes/",
+      "texto": "Bases de Patentes"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "Fluxograma de processos"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/comunicacao-de-invencao/",
+      "texto": "Comunicação de Invenção"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/comunicacao-de-marca/",
+      "texto": "Comunicação de Marca"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/comunicacao-de-autoria-de-software/",
+      "texto": "Comunicação de Autoria de Software"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/comunicacao-de-desenho-industrial/",
+      "texto": "Comunicação de Desenho Industrial"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/busca-de-anterioridade/",
+      "texto": "Busca de Anterioridade"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/mapeamento-doutoral-2017/",
+      "texto": "Mapeamento Doutoral 2017"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/legislacao/",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/manuais/",
+      "texto": "Manuais"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "TRANSFERÊNCIA DE TECNOLOGIA"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/transferencia-de-tecnologia/competencias/",
+      "texto": "Competências"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "VITRINE TECNOLÓGICA"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/vitrine-tecnologica/pedidos-de-registro-de-modelo-de-utilidade/",
+      "texto": "Pedidos de registro de modelo de utilidade"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/vitrine-tecnologica/pedidos-de-registro-de-patente-de-invencao/",
+      "texto": "Pedidos de registro de patente de invenção"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/vitrine-tecnologica/programas-de-computador/",
+      "texto": "Programas de computador"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/plataforma-digital-de-governanca-territorial/",
+      "texto": "Plataforma Digital de Governança Territorial"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "SISGEN"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/sisgen/",
+      "texto": "Sobre o SISGEN"
+    },
+    {
+      "href": "https://sisgen.gov.br/",
+      "texto": "Acessar"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "PIBITI"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/pibiti-resolucao/",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/pibiti-editais/",
+      "texto": "Editais PIBITI"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/comite-institucional-e-externo/",
+      "texto": "Comitê Institucional e Externo"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/pibiti-orientadores-e-bolsistas/",
+      "texto": "Orientador | Bolsistas"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/orientacoes-e-manuais-pibiti/",
+      "texto": "Orientações | Manuais"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/declaracao-frequencia-pibiti/",
+      "texto": "Declaração de Frequência On-line"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/declaracao-rendimentos-cnpq-capes/",
+      "texto": "Declaração de Rendimentos"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/consultar-processos-sipac/",
+      "texto": "Consultar Processos SIPAC"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/consultar-pagamentos-cnpq/",
+      "texto": "Consultar pagamento CNPq – Portal Transparência"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/provic-it-editais/",
+      "texto": "PROVIC-IT"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/pesquisador-produtividade-pq-e-dt/",
+      "texto": "PESQUISADOR PRODUTIVIDADE PQ E DT"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/formularios/",
+      "texto": "FORMULÁRIOS"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/noticiasnitt/",
+      "texto": "NOTÍCIAS"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/perguntas-e-respostas/",
+      "texto": "PERGUNTAS E RESPOSTAS"
+    },
+    {
+      "href": "https://www.instagram.com/nittunifap/",
+      "texto": "Instagram (abre em uma nova aba)"
+    },
+    {
+      "href": "mailto:nitt@unifap.br",
+      "texto": "Enviar e-mail (abre no seu aplicativo)"
+    },
+    {
+      "href": "https://api.whatsapp.com/send?phone=5596991189717&text=SECRETARIA%20DO%20N%C3%9ACLEO%20DE%20INOVA%C3%87%C3%83O%20E%20TRANSFER%C3%8ANCIA%20DE%20TECNOLOGIA%20",
+      "texto": "QQ (abre em uma nova aba)"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#mobile-menu-toggle",
+      "texto": "Menu\n\t\t\t\tFechar"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#vertical-header-toggle",
+      "texto": "Alterne o botão para expandir ou recolher o menu"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/",
+      "texto": "INÍCIO"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "INSTITUCIONAL"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/apresentacao/",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/agenda-do-diretor/",
+      "texto": "Agenda do Diretor"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/equipe-nitt/",
+      "texto": "Equipe"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/organograma-nitt/",
+      "texto": "Organograma"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "Documentos"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/atas/",
+      "texto": "Atas"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/relatorios-de-gestao/",
+      "texto": "Relatórios de Gestão"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/infraestrutura-de-laboratorios/",
+      "texto": "Infraestrutura de Laboratórios"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "Rede Namor"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/rede-namor/",
+      "texto": "Sobre o NAMOR"
+    },
+    {
+      "href": "http://redenamor.org/",
+      "texto": "Acessar"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "INPI (RPI)"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/inpi-rpi/",
+      "texto": "Sobre RPI INPI"
+    },
+    {
+      "href": "http://revistas.inpi.gov.br/rpi/",
+      "texto": "Acessar"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/chamadas-editais/",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/editais-diversos/",
+      "texto": "Editais Diversos"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/rp-e-mu/",
+      "texto": "Registro de Patente | Modelo de Utilidade"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/rpc/",
+      "texto": "Programas de Computador"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "PROPRIEDADE INTELECTUAL"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/coordenadoria-de-propriedade-intelectual/competencias/",
+      "texto": "Competências"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/coordenadoria-de-propriedade-intelectual/",
+      "texto": "Propriedade Industrial"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/direito-autoral/",
+      "texto": "Direito Autoral"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/protecao-sui-generis/",
+      "texto": "Proteção Sui Generis"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/bases-de-patentes/",
+      "texto": "Bases de Patentes"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "Fluxograma de processos"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/comunicacao-de-invencao/",
+      "texto": "Comunicação de Invenção"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/comunicacao-de-marca/",
+      "texto": "Comunicação de Marca"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/comunicacao-de-autoria-de-software/",
+      "texto": "Comunicação de Autoria de Software"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/comunicacao-de-desenho-industrial/",
+      "texto": "Comunicação de Desenho Industrial"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/busca-de-anterioridade/",
+      "texto": "Busca de Anterioridade"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/mapeamento-doutoral-2017/",
+      "texto": "Mapeamento Doutoral 2017"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/legislacao/",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/manuais/",
+      "texto": "Manuais"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "TRANSFERÊNCIA DE TECNOLOGIA"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/transferencia-de-tecnologia/competencias/",
+      "texto": "Competências"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "VITRINE TECNOLÓGICA"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/vitrine-tecnologica/pedidos-de-registro-de-modelo-de-utilidade/",
+      "texto": "Pedidos de registro de modelo de utilidade"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/vitrine-tecnologica/pedidos-de-registro-de-patente-de-invencao/",
+      "texto": "Pedidos de registro de patente de invenção"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/vitrine-tecnologica/programas-de-computador/",
+      "texto": "Programas de computador"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/plataforma-digital-de-governanca-territorial/",
+      "texto": "Plataforma Digital de Governança Territorial"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "SISGEN"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/sisgen/",
+      "texto": "Sobre o SISGEN"
+    },
+    {
+      "href": "https://sisgen.gov.br/",
+      "texto": "Acessar"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "PIBITI"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/pibiti-resolucao/",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/pibiti-editais/",
+      "texto": "Editais PIBITI"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/comite-institucional-e-externo/",
+      "texto": "Comitê Institucional e Externo"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/pibiti-orientadores-e-bolsistas/",
+      "texto": "Orientador | Bolsistas"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/orientacoes-e-manuais-pibiti/",
+      "texto": "Orientações | Manuais"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/declaracao-frequencia-pibiti/",
+      "texto": "Declaração de Frequência On-line"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/declaracao-rendimentos-cnpq-capes/",
+      "texto": "Declaração de Rendimentos"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/consultar-processos-sipac/",
+      "texto": "Consultar Processos SIPAC"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/consultar-pagamentos-cnpq/",
+      "texto": "Consultar pagamento CNPq – Portal Transparência"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/provic-it-editais/",
+      "texto": "PROVIC-IT"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/pesquisador-produtividade-pq-e-dt/",
+      "texto": "PESQUISADOR PRODUTIVIDADE PQ E DT"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/formularios/",
+      "texto": "FORMULÁRIOS"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/noticiasnitt/",
+      "texto": "NOTÍCIAS"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/perguntas-e-respostas/",
+      "texto": "PERGUNTAS E RESPOSTAS"
+    },
+    {
+      "href": "https://www.instagram.com/nittunifap/",
+      "texto": "Instagram (abre em uma nova aba)"
+    },
+    {
+      "href": "mailto:nitt@unifap.br",
+      "texto": "Enviar e-mail (abre no seu aplicativo)"
+    },
+    {
+      "href": "https://api.whatsapp.com/send?phone=5596991189717&text=SECRETARIA%20DO%20N%C3%9ACLEO%20DE%20INOVA%C3%87%C3%83O%20E%20TRANSFER%C3%8ANCIA%20DE%20TECNOLOGIA%20",
+      "texto": "QQ (abre em uma nova aba)"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/apresentacao/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/apresentacao/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/apresentacao/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/apresentacao/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/apresentacao/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/apresentacao/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/institucional/apresentacao/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/08/19/resultado-preliminar-do-pibiti-2026/",
+      "texto": "Resultado Preliminar do PIBITI 2026"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/10/14/cnpq-abre-inscricoes-para-bolsas-de-produtividade-pq-dt-e-pq-sr/",
+      "texto": "CNPq abre inscrições para Bolsas de Produtividade PQ, DT e PQ-Sr"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/09/28/unifap-passa-a-contar-com-acesso-a-redemais-e-amplia-uso-de-imagens-de-satelite-em-pesquisa-e-inovacao/",
+      "texto": "UNIFAP passa a contar com acesso à RedeMAIS e amplia uso de imagens de satélite em pesquisa e inovação"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/08/21/nitt-divulga-resultado-final-do-pibiti-2026/",
+      "texto": "NITT divulga resultado final do PIBITI 2026"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/08/19/resultado-preliminar-do-pibiti-2026/",
+      "texto": "Resultado Preliminar do PIBITI 2026"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/10/14/cnpq-abre-inscricoes-para-bolsas-de-produtividade-pq-dt-e-pq-sr/",
+      "texto": "CNPq abre inscrições para Bolsas de Produtividade PQ, DT e PQ-Sr"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/10/14/cnpq-abre-inscricoes-para-bolsas-de-produtividade-pq-dt-e-pq-sr/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/10/14/cnpq-abre-inscricoes-para-bolsas-de-produtividade-pq-dt-e-pq-sr/",
+      "texto": "CNPq abre inscrições para Bolsas de Produtividade PQ, DT e PQ-Sr"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/10/14/cnpq-abre-inscricoes-para-bolsas-de-produtividade-pq-dt-e-pq-sr/",
+      "texto": "Leia mais »"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/09/28/unifap-passa-a-contar-com-acesso-a-redemais-e-amplia-uso-de-imagens-de-satelite-em-pesquisa-e-inovacao/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/09/28/unifap-passa-a-contar-com-acesso-a-redemais-e-amplia-uso-de-imagens-de-satelite-em-pesquisa-e-inovacao/",
+      "texto": "UNIFAP passa a contar com acesso à RedeMAIS e amplia uso de imagens de satélite em pesquisa e inovação"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/09/28/unifap-passa-a-contar-com-acesso-a-redemais-e-amplia-uso-de-imagens-de-satelite-em-pesquisa-e-inovacao/",
+      "texto": "Leia mais »"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/08/21/nitt-divulga-resultado-final-do-pibiti-2026/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/08/21/nitt-divulga-resultado-final-do-pibiti-2026/",
+      "texto": "NITT divulga resultado final do PIBITI 2026"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/08/21/nitt-divulga-resultado-final-do-pibiti-2026/",
+      "texto": "Leia mais »"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/08/19/resultado-preliminar-do-pibiti-2026/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/08/19/resultado-preliminar-do-pibiti-2026/",
+      "texto": "Resultado Preliminar do PIBITI 2026"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/08/19/resultado-preliminar-do-pibiti-2026/",
+      "texto": "Leia mais »"
+    },
+    {
+      "href": "https://busca.inpi.gov.br/pePI/servlet/LoginController?action=login",
+      "texto": ""
+    },
+    {
+      "href": "https://www.lens.org/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.freepatentsonline.com/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.uspto.gov/",
+      "texto": ""
+    },
+    {
+      "href": "https://worldwide.espacenet.com/?locale=en_EP",
+      "texto": ""
+    },
+    {
+      "href": "https://patentscope.wipo.int/search/en/search.jsf",
+      "texto": ""
+    },
+    {
+      "href": "https://www.jpo.go.jp/e/",
+      "texto": ""
+    },
+    {
+      "href": "https://patents.google.com/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.gov.br/inpi/pt-br",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/10/14/cnpq-abre-inscricoes-para-bolsas-de-produtividade-pq-dt-e-pq-sr/",
+      "texto": "CNPq abre inscrições para Bolsas de Produtividade PQ, DT e PQ-Sr"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/09/28/unifap-passa-a-contar-com-acesso-a-redemais-e-amplia-uso-de-imagens-de-satelite-em-pesquisa-e-inovacao/",
+      "texto": "UNIFAP passa a contar com acesso à RedeMAIS e amplia uso de imagens de satélite em pesquisa e inovação"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/2026/08/21/nitt-divulga-resultado-final-do-pibiti-2026/",
+      "texto": "NITT divulga resultado final do PIBITI 2026"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/files/2022/02/whatsapp-logo-1.png",
+      "texto": ""
+    },
+    {
+      "href": "https://api.whatsapp.com/send?phone=5596991189717&text=SECRETARIA%20DO%20N%C3%9ACLEO%20DE%20INOVA%C3%87%C3%83O%20E%20TRANSFER%C3%8ANCIA%20DE%20TECNOLOGIA%20",
+      "texto": "+55 (96) 99118 9717"
+    },
+    {
+      "href": "mailto:nitt@unifap.br",
+      "texto": "nitt@unifap.br"
+    },
+    {
+      "href": "http://www2.unifap.br/nitt/files/2022/02/kisspng-google-maps-api-mountain-view-google-5ad937742889e6.2080959215241849481661-e1644608475645.png",
+      "texto": ""
+    },
+    {
+      "href": "https://goo.gl/maps/MWaX5koGoviEKfoJ8",
+      "texto": "Prédio Aranha (Centro Integrado de Pesquisa e Pós-Graduação)"
+    },
+    {
+      "href": "https://www2.unifap.br/nitt/#",
+      "texto": "Rolar para o topo da página"
+    }
+  ],
+  "url_final": "https://www2.unifap.br/nitt/",
+  "erro": null
+}

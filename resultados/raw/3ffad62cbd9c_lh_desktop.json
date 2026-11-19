@@ -1,0 +1,53 @@
+{
+  "url": "https://www.ufpb.br/inova/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:07:09",
+  "execucoes": [
+    {
+      "performance": 88,
+      "acessibilidade": 80,
+      "boas_praticas": 73,
+      "seo": 73,
+      "lcp_ms": 2115.9694999999997,
+      "cls": 0.002908825270109709,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.05
+    },
+    {
+      "performance": 91,
+      "acessibilidade": 80,
+      "boas_praticas": 73,
+      "seo": 73,
+      "lcp_ms": 1777.9340000000002,
+      "cls": 0.002908825270109709,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.98
+    },
+    {
+      "performance": 87,
+      "acessibilidade": 80,
+      "boas_praticas": 73,
+      "seo": 73,
+      "lcp_ms": 2230.287,
+      "cls": 0.002908825270109709,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.0
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 36.03,
+  "performance": 88,
+  "acessibilidade": 80,
+  "boas_praticas": 73,
+  "seo": 73,
+  "lcp_ms": 2115.9694999999997,
+  "cls": 0.002908825270109709,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal da Paraíba",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

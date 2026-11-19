@@ -1,0 +1,31 @@
+{
+  "url": "https://aginova.ufms.br/contato/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T02:58:34",
+  "execucoes": [
+    {
+      "performance": 70,
+      "acessibilidade": 81,
+      "boas_praticas": 88,
+      "seo": 69,
+      "lcp_ms": 4928.899,
+      "cls": 0,
+      "tbt_ms": 7,
+      "versao": "13.6.0",
+      "tempo_s": 13.41
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.41,
+  "performance": 70,
+  "acessibilidade": 81,
+  "boas_praticas": 88,
+  "seo": 69,
+  "lcp_ms": 4928.899,
+  "cls": 0,
+  "tbt_ms": 7,
+  "universidade": "Universidade Federal de Mato Grosso do Sul",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

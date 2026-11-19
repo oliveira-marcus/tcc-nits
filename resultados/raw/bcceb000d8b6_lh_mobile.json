@@ -1,0 +1,18 @@
+{
+  "url": "http://portais.univasf.edu.br/nit/contato",
+  "modo": "mobile",
+  "coletado_em": "2026-11-16T15:05:53",
+  "execucoes": [
+    {
+      "erro": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 404)\n",
+      "tempo_s": 7.41
+    }
+  ],
+  "execucoes_ok": 0,
+  "tempo_total_s": 7.41,
+  "erro": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 404)\n",
+  "universidade": "Universidade Federal do Vale do São Francisco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

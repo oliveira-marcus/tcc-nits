@@ -1,0 +1,53 @@
+{
+  "url": "https://vitrine.ufersa.edu.br/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:42:49",
+  "execucoes": [
+    {
+      "performance": 79,
+      "acessibilidade": 92,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 3320.8720000000003,
+      "cls": 0.045393972481803914,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.48
+    },
+    {
+      "performance": 79,
+      "acessibilidade": 92,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 3315.7295000000004,
+      "cls": 0.045393972481803914,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.4
+    },
+    {
+      "performance": 79,
+      "acessibilidade": 92,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 3315.7549999999987,
+      "cls": 0.045393972481803914,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.45
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 34.33,
+  "performance": 79,
+  "acessibilidade": 92,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 3315.7549999999987,
+  "cls": 0.045393972481803914,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal Rural do Semi-Árido",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

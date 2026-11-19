@@ -1,0 +1,31 @@
+{
+  "url": "https://ufrr.br/nit/documentos/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T05:58:03",
+  "execucoes": [
+    {
+      "performance": 95,
+      "acessibilidade": 85,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 2411.7685,
+      "cls": 0,
+      "tbt_ms": 53.5,
+      "versao": "13.6.0",
+      "tempo_s": 12.03
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.03,
+  "performance": 95,
+  "acessibilidade": 85,
+  "boas_praticas": 96,
+  "seo": 85,
+  "lcp_ms": 2411.7685,
+  "cls": 0,
+  "tbt_ms": 53.5,
+  "universidade": "Universidade Federal de Roraima",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

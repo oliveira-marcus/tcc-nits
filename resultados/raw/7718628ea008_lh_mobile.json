@@ -1,0 +1,53 @@
+{
+  "url": "https://dintec.ufla.br/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T06:14:57",
+  "execucoes": [
+    {
+      "performance": 67,
+      "acessibilidade": 95,
+      "boas_praticas": 69,
+      "seo": 92,
+      "lcp_ms": 7879.071999999998,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.22
+    },
+    {
+      "performance": 72,
+      "acessibilidade": 95,
+      "boas_praticas": 69,
+      "seo": 92,
+      "lcp_ms": 5121.728,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.52
+    },
+    {
+      "performance": 72,
+      "acessibilidade": 95,
+      "boas_praticas": 69,
+      "seo": 92,
+      "lcp_ms": 5225.07,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.19
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 36.93,
+  "performance": 72,
+  "acessibilidade": 95,
+  "boas_praticas": 69,
+  "seo": 92,
+  "lcp_ms": 5225.07,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Lavras",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

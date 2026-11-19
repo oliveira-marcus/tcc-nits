@@ -1,0 +1,248 @@
+{
+  "url": "https://ufrr.br/nit/documentos/",
+  "coletado_em": "2026-11-13T05:57:24",
+  "tempos_s": {
+    "seguranca": 1.45,
+    "carregamento": 2.66,
+    "axe": 0.18,
+    "links": 10.02,
+    "total_base": 14.31
+  },
+  "seguranca": {
+    "url_final": "https://ufrr.br/nit/documentos/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": false,
+    "cert_expira_em": null,
+    "cert_erro": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)",
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-hidden-focus",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "ARIA hidden element must not be focusable or contain focusable elements",
+      "elementos": 1
+    },
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 6
+    }
+  ],
+  "axe_incompletos": 0,
+  "axe_regras_aprovadas": 26,
+  "links": {
+    "links_unicos": 35,
+    "links_testados": 35,
+    "links_quebrados": 30,
+    "detalhe_quebrados": [
+      {
+        "link": "https://ufrr.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://antigo.ufrr.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://ufrr.br/fale-conosco/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/wp-login.php",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/o-nucleo-de-inovacao-tecnologica-nit/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/missao-e-visao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/propriedade-intelectual-2/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/nit-identidade-visual/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/criatividade-e-inovacao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/estrutura-organizacional/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/transferencia-de-tecnologia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/propriedade-intelectual/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/empreendedorismo-tecnologico-e-incubadoras/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/como-registrar/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/registro-de-desenho-industrial/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/registro-de-marca/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/registro-de-patente/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/registro-de-programa-de-computador/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/localizacao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/contatos/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/documentos/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fufrr.br%2Fnit%2Fdocumentos%2F&t=Formul%C3%A1rios",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/shareArticle?mini=true&title=Formul%C3%A1rios&url=https%3A%2F%2Fufrr.br%2Fnit%2Fdocumentos%2F",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufrr.br/nit/wp-content/uploads/sites/65/2023/09/Formulario-de-Comunicado-de-Programa-de-Computador-NIT_UFRR-2023.docx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/wp-content/uploads/sites/65/2023/09/Formulario-de-Comunicado-de-Deposito-de-Patente-UFRR-2023.docx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/wp-content/uploads/sites/65/2023/09/Formulario-de-Comunicado-Desenho-Industrial.docx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/wp-content/uploads/sites/65/2023/09/Formulario_Registro_Marca-NIT-UFRR.docx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.flaticon.com/br/",
+        "status": 403,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Roraima",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

@@ -1,0 +1,281 @@
+{
+  "url": "https://www.ctit.ufmg.br/vitrine/",
+  "coletado_em": "2026-11-13T06:17:34",
+  "tempos_s": {
+    "seguranca": 2.29,
+    "carregamento": 4.02,
+    "axe": 0.72,
+    "links": 0.93,
+    "total_base": 7.96
+  },
+  "seguranca": {
+    "url_final": "https://www.ctit.ufmg.br/vitrine/",
+    "https_final": true,
+    "http_redireciona_https": false,
+    "cert_valido": false,
+    "cert_expira_em": null,
+    "cert_erro": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)",
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-required-children",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "Certain ARIA roles must contain particular children",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 2
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 15
+    }
+  ],
+  "axe_incompletos": 4,
+  "axe_regras_aprovadas": 32,
+  "links": {
+    "links_unicos": 40,
+    "links_testados": 40,
+    "links_quebrados": 35,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.ctit.ufmg.br/vitrine/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/sobre/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/propriedade-intelectual/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/defesas-em-sigilo/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/universidade-empresa/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/transferencia-de-tecnologia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/desenvolvimento/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/aliancas/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/extrato/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/empreendedorismo/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/spin-offs/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/inova/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/inovalab/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/iniciativas/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/contato",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/formulacao-farmaceutica-para-reversao-da-imunossupressao-no-cancer-de-mama/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/analitcalc-plataforma-computacional-para-calculos-simulacao-visualizacao-e-interpretacao-em-quimica-analitica/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/composicao-farmaceutica-para-cicatrizacao-da-pele-gene-otimizado-e-processo/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/audiogram-web/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/catalogo-de-acoes-climaticas/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/formularios-de-caracterizacao-do-municipio/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/macrociclicos-de-zinco-associados-a-pontos-de-carbono-em-medicamentos-para-tratar-leucemia-e-linfomas/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/composicoes-antivirais/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/metodo-nao-destrutivo-para-estimativa-do-coeficiente-de-migracao-ionica-em-concreto-utilizando-ultrassonografia-resistividade-eletrica-e-aprendizado-de-maquina/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/processo-de-producao-de-proteina-quimerica-gene-composicao-imunogenica/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/t-mirim/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/mapa-da-mineracao-de-minas-gerais/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/plataforma-flautim-para-orquestracao-de-infraestrutura-de-inteligencia-artificial-distribuida/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/plataforma-climativa/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/projeto/que-perfil-e-esse-jogo-didatico-digital-para-aprendizagem-de-capacidades-deliberativas-para-discussao-democratica/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/vitrine/?e-page-96a3474=2",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/vitrine/?e-page-96a3474=3",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/vitrine/?e-page-96a3474=54",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ctit.ufmg.br/privacidade",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Minas Gerais",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

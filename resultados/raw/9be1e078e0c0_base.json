@@ -1,0 +1,60 @@
+{
+  "url": "https://prpi.unifei.edu.br/sobre-a-diretoria-de-desenvolvimento-tecnologico-e-inovacao/",
+  "coletado_em": "2026-11-13T07:09:59",
+  "tempos_s": {
+    "seguranca": 5.09,
+    "carregamento": 6.11,
+    "axe": 0.36,
+    "links": 15.01,
+    "total_base": 26.57
+  },
+  "seguranca": {
+    "url_final": "https://prpi.unifei.edu.br/sobre-a-diretoria-de-desenvolvimento-tecnologico-e-inovacao/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": false,
+    "cert_expira_em": null,
+    "cert_erro": "ConnectionResetError: [Errno 104] Connection reset by peer",
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "nested-interactive",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Interactive controls must not be nested",
+      "elementos": 6
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 25,
+  "links": {
+    "links_unicos": 81,
+    "links_testados": 60,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal de Itajubá",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

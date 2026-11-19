@@ -1,0 +1,325 @@
+{
+  "url": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=133&Itemid=324",
+  "coletado_em": "2026-11-13T05:44:20",
+  "tempos_s": {
+    "seguranca": 0.76,
+    "carregamento": 4.18,
+    "axe": 0.69,
+    "links": 10.21,
+    "total_base": 15.84
+  },
+  "seguranca": {
+    "url_final": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=133&Itemid=324",
+    "https_final": true,
+    "http_redireciona_https": null,
+    "cert_valido": false,
+    "cert_expira_em": null,
+    "cert_erro": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)",
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 5
+    },
+    {
+      "regra": "frame-title",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Frames must have an accessible name",
+      "elementos": 1
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 6
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 9
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 52,
+    "links_testados": 52,
+    "links_quebrados": 38,
+    "detalhe_quebrados": [
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=133&Itemid=324",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=33&Itemid=140",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_blankcomponent&view=default&Itemid=142",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.facebook.com/UFRAOficial/",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://twitter.com/UfraOficial",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "http://sipac.ufra.edu.br/public/jsp/portal.jsf",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=74&Itemid=132",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=76&Itemid=277",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=75&Itemid=278",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=77&Itemid=281",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=78&Itemid=284",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/images/Pol%C3%ADtica_de_Inova%C3%A7%C3%A3o_UFRA_Ratificada.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sisgen.gov.br/download/Manual_SisGen.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=80&Itemid=112",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=81&Itemid=113",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=82&Itemid=114",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=84&Itemid=115",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=104&Itemid=303",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=117&Itemid=317",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=93&Itemid=296",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=94&Itemid=297",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=97&Itemid=300",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=98&Itemid=301",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=95&Itemid=298",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=96&Itemid=299",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=108&Itemid=308",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=112&Itemid=313",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=111&Itemid=312",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=121&Itemid=319",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://novo.ufra.edu.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://proped.ufra.edu.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.gov.br/mma/pt-br/assuntos/biodiversidade/patrimonio-genetico",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=133:vitrine-tecnologica&catid=57&Itemid=324",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?option=com_content&view=category&id=57&Itemid=311",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://nit.ufra.edu.br/index.php?",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://www.acessoainformacao.gov.br/",
+        "status": 403,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal Rural da Amazônia",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

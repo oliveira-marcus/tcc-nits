@@ -1,0 +1,77 @@
+{
+  "url": "https://antigo.ufvjm.edu.br/citec/propriedade-intelectual.html",
+  "coletado_em": "2026-11-13T07:04:10",
+  "tempos_s": {
+    "seguranca": 0.82,
+    "carregamento": 3.04,
+    "axe": 0.62,
+    "links": 10.21,
+    "total_base": 14.69
+  },
+  "seguranca": {
+    "url_final": "https://antigo.ufvjm.edu.br/citec/propriedade-intelectual.html",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-29",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 26,
+  "links": {
+    "links_unicos": 23,
+    "links_testados": 23,
+    "links_quebrados": 5,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://livre.ufvjm.edu.br/portal?r=",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://livre.ufvjm.edu.br/portal?r=universidade/historia",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://livre.ufvjm.edu.br/portal?r=universidade/localizacao",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://livre.ufvjm.edu.br/portal?r=universidade/contatos",
+        "status": 404,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

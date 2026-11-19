@@ -1,0 +1,66 @@
+{
+  "url": "https://vitrine.ufersa.edu.br/programas-de-computador/cdapi-uma-ferramenta-para-auxiliar-na-criacao-de-documentos-clinicos/",
+  "coletado_em": "2026-11-13T04:43:59",
+  "tempos_s": {
+    "seguranca": 1.63,
+    "carregamento": 2.22,
+    "axe": 0.23,
+    "links": 2.0,
+    "total_base": 6.08
+  },
+  "seguranca": {
+    "url_final": "https://vitrine.ufersa.edu.br/programas-de-computador/cdapi-uma-ferramenta-para-auxiliar-na-criacao-de-documentos-clinicos/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-02-09",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 3
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 3
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 24,
+  "links": {
+    "links_unicos": 379,
+    "links_testados": 60,
+    "links_quebrados": 1,
+    "detalhe_quebrados": [
+      {
+        "link": "https://nit.ufersa.edu.br/",
+        "status": 404,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal Rural do Semi-Árido",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

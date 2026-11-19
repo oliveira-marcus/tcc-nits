@@ -1,0 +1,31 @@
+{
+  "url": "https://propp.ufu.br/fale-conosco",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T07:00:26",
+  "execucoes": [
+    {
+      "performance": 76,
+      "acessibilidade": 83,
+      "boas_praticas": 92,
+      "seo": 85,
+      "lcp_ms": 2398.229,
+      "cls": 0.02120116339641489,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.91
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.91,
+  "performance": 76,
+  "acessibilidade": 83,
+  "boas_praticas": 92,
+  "seo": 85,
+  "lcp_ms": 2398.229,
+  "cls": 0.02120116339641489,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Uberlândia",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

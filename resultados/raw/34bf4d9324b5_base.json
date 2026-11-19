@@ -1,0 +1,211 @@
+{
+  "url": "https://ufcinova.ufc.br/pt/servicos/propriedade-intelectual",
+  "coletado_em": "2026-11-13T03:52:26",
+  "tempos_s": {
+    "seguranca": 1.56,
+    "carregamento": 3.73,
+    "axe": 0.23,
+    "links": 10.03,
+    "total_base": 15.55
+  },
+  "seguranca": {
+    "url_final": "https://ufcinova.ufc.br/pt/servicos/propriedade-intelectual",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-04",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-required-parent",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "Certain ARIA roles must be contained by particular parents",
+      "elementos": 5
+    },
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 1
+    },
+    {
+      "regra": "list",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 54,
+    "links_testados": 54,
+    "links_quebrados": 24,
+    "detalhe_quebrados": [
+      {
+        "link": "https://web.whatsapp.com/send?text=https%3A%2F%2Fufcinova.ufc.br%2Fpt%2Fservicos%2Fpropriedade-intelectual",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.facebook.com/sharer/sharer.php?u=https://ufcinova.ufc.br/pt/servicos/propriedade-intelectual",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fufcinova.ufc.br%2Fpt%2Fservicos%2Fpropriedade-intelectual",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/http://www.inpi.gov.br/pedidos-em-etapas/entenda",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://repositorio.ufc.br/handle/riufc/73742",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/conceitos-e-pre-requisitos-legais/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/passo-a-passo-para-realizar-o-registro-de-uma-patente-de-titularidade-unica-da-ufc/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/auxilio-aos-inventores-e-inventoras/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/cotitularidade/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/instrucoes-para-internacionalizacao-de-pedido-de-patente/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://www.gov.br/inpi/pt-br/acesso-a-informacao/perguntas-frequentes/patentes",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/conceitos-e-pre-requisitos-legais-2/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/passo-a-passo-para-realizar-a-protecao-pela-ufc/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/auxilio-aos-criadores-e-as-criadoras/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://www.gov.br/inpi/pt-br/acesso-a-informacao/perguntas-frequentes/programas-de-computador",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/conceitos-e-pre-requisitos-legais-3/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/passo-a-passo-para-realizar-o-deposito-de-desenho-industrial-pela-ufc/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/auxilio-aos-criadores-e-criadoras/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://web.archive.org/web/20260212090722/https://www.catbio.ufc.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTgz",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/school/ufcinforma",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://quixada.ufc.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://crateus.ufc.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://russas.ufc.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Ceará",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

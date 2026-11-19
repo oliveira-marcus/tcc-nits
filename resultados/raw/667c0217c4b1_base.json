@@ -1,0 +1,78 @@
+{
+  "url": "https://ufob.edu.br/a-ufob/faleconosco",
+  "coletado_em": "2026-11-13T03:13:22",
+  "tempos_s": {
+    "seguranca": 0.29,
+    "carregamento": 2.34,
+    "axe": 0.26,
+    "links": 10.34,
+    "total_base": 13.23
+  },
+  "seguranca": {
+    "url_final": "https://ufob.edu.br/a-ufob/faleconosco",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-23",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 3
+    },
+    {
+      "regra": "link-in-text-block",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.1"
+      ],
+      "nivel": "A",
+      "descricao": "Links must be distinguishable without relying on color",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 0,
+  "axe_regras_aprovadas": 32,
+  "links": {
+    "links_unicos": 79,
+    "links_testados": 60,
+    "links_quebrados": 3,
+    "detalhe_quebrados": [
+      {
+        "link": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://ufob.edu.br/ensino/atividades-remotas",
+        "status": null,
+        "quebrado": true,
+        "erro": "TooManyRedirects"
+      },
+      {
+        "link": "https://ufob.edu.br/pesquisa/revistas",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Oeste da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

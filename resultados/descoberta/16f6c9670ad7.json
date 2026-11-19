@@ -1,0 +1,375 @@
+{
+  "url": "https://ait.ufopa.edu.br/",
+  "ancoras": [
+    {
+      "href": "https://ait.ufopa.edu.br/#irconteudo",
+      "texto": "Ir para o conteúdo [1]"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#menu",
+      "texto": "Ir para o menu [2]"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#busca",
+      "texto": "Ir para a busca [3]"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#rodape",
+      "texto": "Ir para o rodapé [4]"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "Alto contraste"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/@@map_site/",
+      "texto": "Mapa do site"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "A"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "A-"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "A+"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/security/login/?next=/ait/",
+      "texto": "Acessar"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "Selecione o idioma​▼"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "BRASIL"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique",
+      "texto": "Simplifique!"
+    },
+    {
+      "href": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+      "texto": "Comunica BR"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "Participe"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "http://www.planalto.gov.br/legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://gov.br/pt-br/canais-do-executivo-federal",
+      "texto": "Canais"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.ufopa.edu.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": ""
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/",
+      "texto": "AIT"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/",
+      "texto": "INÍCIO"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "AGÊNCIA"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/a-agencia/quem-somos/",
+      "texto": "Quem somos"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/a-agencia/nossa-equipe/",
+      "texto": "Equipe"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/a-agencia/contatos/",
+      "texto": "Contatos"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "SERVIÇOS E PROCEDIMENTOS"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "Registro de Propriedade Intelecual (PI)"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/servicos-e-procedimentos/como-realizar-o-registro-de-propriedade-intelecual-pi/propriedade-intelectual/",
+      "texto": "Propriedade Intelectual"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/servicos-e-procedimentos/como-realizar-o-registro-de-propriedade-intelecual-pi/como-fazer-o-registro-de-patente/",
+      "texto": "Para depositar uma Patente"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/servicos-e-procedimentos/como-realizar-o-registro-de-propriedade-intelecual-pi/como-fazer-o-registro-de-software/",
+      "texto": "Para Registrar um Programa de Computador"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/servicos-e-procedimentos/como-realizar-o-registro-de-propriedade-intelecual-pi/como-fazer-o-registro-de-marca/",
+      "texto": "Para Registrar uma Marca"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "Parcerias e Transferência de Tecnologia"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/servicos-e-procedimentos/transferencia-de-tecnologia-e-parcerias/como-solicitar/",
+      "texto": "Parcerias e Vigência"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/servicos-e-procedimentos/transferencia-de-tecnologia-e-parcerias/acordo-de-parceria-para-pesquisa-desenvolvimento-e-inovacao-appdi/",
+      "texto": "Acordo de Parceria para Pesquisa, Desenvolvimento e Inovação - APPD&I"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "AMBIENTES DE INOVAÇÃO"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/ambientes-promotores-de-inovacao/incubadora-do-tapajos-intap/",
+      "texto": "Incubadora do Tapajós - InTap"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/ambientes-promotores-de-inovacao/laboratorio-aberto-de-prototipagem-e-inovacao-do-tapajos-toylab/",
+      "texto": "Laboratório Aberto de Prototipagem e Inovação do Tapajós - ToyLab"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/vitrine-tecnologica/",
+      "texto": "VITRINE TECNOLÓGICA"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "DOCUMENTOS"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/download-2/tutorial-para-preenchimento-de-pdf-editavel/",
+      "texto": "Tutorial para preenchimento de PDF editável"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/download-2/formularios/",
+      "texto": "Formulários"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "Manuais"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/download-2/manuais-2/manual-de-marcas/",
+      "texto": "Manual de Marcas"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/download-2/manuais-2/manual-basico-para-protecao-por-patentes-de-invencoes/",
+      "texto": "Manual Básico para Proteção por Patentes de Invenções"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/download-2/manuais-2/redacao-de-patentes-instrucoes-basicas-fortec/",
+      "texto": "Redação de Patentes:  instruções básicas (FORTEC)"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/download-2/legislacao/",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/faq/",
+      "texto": "FAQ"
+    },
+    {
+      "href": "https://www.ufopa.edu.br/ufopa/comunica/noticias/ait-realiza-3a-jornada-de-inovacao-da-ufopa/",
+      "texto": "Jornada de Inovação da Ufopa 2025\n\nInovação que Transforma: Biotecnologia e Sustentabilidade no Oeste do Pará"
+    },
+    {
+      "href": "https://intap.inovaufopa.tech/",
+      "texto": "InTap\n                                Incubadora do Tapajós"
+    },
+    {
+      "href": "http://www.ufopa.edu.br/ufopa/comunica/noticias/ufopa-tem-segunda-patente-aprovada-pelo-inpi/#_",
+      "texto": "Ufopa conquista segunda carta-patente aprovada pelo INPI"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/a-agencia/quem-somos/",
+      "texto": "A Agência de Inovação Tecnológica\n                                Identificar, proteger e difundir o conhecimento gerado e acumulado na Ufopa."
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#carousel-example-generic",
+      "texto": "Previous"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#carousel-example-generic",
+      "texto": "Next"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/comunica/noticias/",
+      "texto": "mais notícias"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/comunica/noticias/2025/posse-e-1a-reuniao-do-conselho-municipal-de-ciencia-tecnologia-e-inovacao-em-santarem/",
+      "texto": "13 de Outubro de 2025 às 08:26\nPosse e 1ª reunião do Conselho Municipal de Ciência, Tecnologia e Inovação em Santarém"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/comunica/noticias/2025/onboarding-6-novas-startups/",
+      "texto": "17 de Outubro de 2025 às 09:23\nOnboarding: seis novas startups"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/comunica/noticias/2025/equipe-do-santander-visita-a-ufopa-para-conhecer-iniciativas-de-inovacao-e-bioeconomia/",
+      "texto": "None\nEquipe do Santander visita a UFOPA para conhecer iniciativas de inovação e bioeconomia"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/comunica/eventos/",
+      "texto": "mais eventos"
+    },
+    {
+      "href": "https://intap.inovaufopa.tech/",
+      "texto": "Incubadora do Tapajós - InTap"
+    },
+    {
+      "href": "https://www.gov.br/inpi/pt-br",
+      "texto": "Instituto Nacional da Propriedade Industrial - INPI"
+    },
+    {
+      "href": "https://embrapii.org.br/unidades/produtos-e-processos-aplicados-a-cadeias-florestais-g-bioforest-ufopa/",
+      "texto": "Empresa Brasileira de Pesquisa e Inovação Industrial - Embrapii"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/comunica/informes/2025/politica-de-precos-do-inpi-traz-mais-transparencia-previsibilidade-e-sustentabilidade-aos-servicos-de-pi/",
+      "texto": "Política de Preços do INPI traz mais transparência, previsibilidade e sustentabilidade aos serviços de PI"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/comunica/informes/",
+      "texto": "mais informes"
+    },
+    {
+      "href": "https://embrapii.org.br/unidades/produtos-e-processos-aplicados-a-cadeias-florestais-g-bioforest-ufopa/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.gov.br/inpi/pt-br",
+      "texto": ""
+    },
+    {
+      "href": "https://anprotec.org.br/site/",
+      "texto": ""
+    },
+    {
+      "href": "https://sebrae.com.br/sites/PortalSebrae/ufs/pa?codUf=15",
+      "texto": ""
+    },
+    {
+      "href": "https://pa.loja.sebrae.com.br/polosebraedebioeconomia",
+      "texto": ""
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/",
+      "texto": ""
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/a-agencia/quem-somos/",
+      "texto": "Quem somos"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/a-agencia/nossa-equipe/",
+      "texto": "Equipe"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/a-agencia/contatos/",
+      "texto": "Contatos"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/servicos-e-procedimentos/como-realizar-o-registro-de-propriedade-intelecual-pi/propriedade-intelectual/",
+      "texto": "Propriedade Intelectual"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/servicos-e-procedimentos/como-realizar-o-registro-de-propriedade-intelecual-pi/como-fazer-o-registro-de-patente/",
+      "texto": "Para depositar uma Patente"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/servicos-e-procedimentos/como-realizar-o-registro-de-propriedade-intelecual-pi/como-fazer-o-registro-de-software/",
+      "texto": "Para Registrar um Programa de Computador"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/servicos-e-procedimentos/como-realizar-o-registro-de-propriedade-intelecual-pi/como-fazer-o-registro-de-marca/",
+      "texto": "Para Registrar uma Marca"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/servicos-e-procedimentos/transferencia-de-tecnologia-e-parcerias/como-solicitar/",
+      "texto": "Parcerias e Vigência"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/servicos-e-procedimentos/transferencia-de-tecnologia-e-parcerias/acordo-de-parceria-para-pesquisa-desenvolvimento-e-inovacao-appdi/",
+      "texto": "Acordo de Parceria para Pesquisa, Desenvolvimento e Inovação - APPD&I"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "Incubadora do Tapajós - InTap"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/#",
+      "texto": "Laboratório Aberto de Prototipagem e Inovação do Tapajós - ToyLab"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/download-2/tutorial-para-preenchimento-de-pdf-editavel/",
+      "texto": "Tutorial para preenchimento de PDF editável"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/download-2/formularios/",
+      "texto": "Formulários"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/download-2/manuais-2/manual-de-marcas/",
+      "texto": "Manual de Marcas"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/download-2/manuais-2/manual-basico-para-protecao-por-patentes-de-invencoes/",
+      "texto": "Manual Básico para Proteção por Patentes de Invenções"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/download-2/manuais-2/redacao-de-patentes-instrucoes-basicas-fortec/",
+      "texto": "Redação de Patentes: instruções básicas (FORTEC)"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ait/download-2/legislacao/",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://ait.ufopa.edu.br/ctic",
+      "texto": "UFOPA/CTIC"
+    }
+  ],
+  "url_final": "https://ait.ufopa.edu.br/",
+  "erro": null
+}

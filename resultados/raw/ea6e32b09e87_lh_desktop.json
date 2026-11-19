@@ -1,0 +1,31 @@
+{
+  "url": "https://vitrine-tec-ufvjm.webnode.page/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T09:18:51",
+  "execucoes": [
+    {
+      "performance": 81,
+      "acessibilidade": 95,
+      "boas_praticas": 81,
+      "seo": 100,
+      "lcp_ms": 2011.87,
+      "cls": 0.06483377455318971,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.13
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.13,
+  "performance": 81,
+  "acessibilidade": 95,
+  "boas_praticas": 81,
+  "seo": 100,
+  "lcp_ms": 2011.87,
+  "cls": 0.06483377455318971,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

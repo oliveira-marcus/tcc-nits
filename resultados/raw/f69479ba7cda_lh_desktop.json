@@ -1,0 +1,31 @@
+{
+  "url": "https://ufsj.edu.br/fale_conosco.php",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:53:30",
+  "execucoes": [
+    {
+      "performance": 95,
+      "acessibilidade": 74,
+      "boas_praticas": 88,
+      "seo": 82,
+      "lcp_ms": 1435.2255,
+      "cls": 0.06418384458204737,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.93
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 10.93,
+  "performance": 95,
+  "acessibilidade": 74,
+  "boas_praticas": 88,
+  "seo": 82,
+  "lcp_ms": 1435.2255,
+  "cls": 0.06418384458204737,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de São João del-Rei",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://inovacao.ufes.br/vitrine-tecnologica/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:07:23",
+  "execucoes": [
+    {
+      "performance": 62,
+      "acessibilidade": 93,
+      "boas_praticas": 69,
+      "seo": 77,
+      "lcp_ms": 4616.3994999999995,
+      "cls": 0.01641493614693323,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 22.98
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 22.98,
+  "performance": 62,
+  "acessibilidade": 93,
+  "boas_praticas": 69,
+  "seo": 77,
+  "lcp_ms": 4616.3994999999995,
+  "cls": 0.01641493614693323,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Espírito Santo",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

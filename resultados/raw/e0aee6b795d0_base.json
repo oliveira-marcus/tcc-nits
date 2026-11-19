@@ -1,0 +1,56 @@
+{
+  "url": "https://portais.univasf.edu.br/nit/nucleo-de-inovacao-tecnologica/politica-de-inovacao",
+  "coletado_em": "2026-11-13T10:53:19",
+  "tempos_s": {
+    "seguranca": 1.88,
+    "carregamento": 3.51,
+    "axe": 0.23,
+    "links": 8.27,
+    "total_base": 13.89
+  },
+  "seguranca": {
+    "url_final": "https://portais.univasf.edu.br/nit/nucleo-de-inovacao-tecnologica/politica-de-inovacao",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-05-29",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 4
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 25,
+  "links": {
+    "links_unicos": 41,
+    "links_testados": 41,
+    "links_quebrados": 1,
+    "detalhe_quebrados": [
+      {
+        "link": "http://portais.univasf.edu.br/nit/contato",
+        "status": 404,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Vale do São Francisco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

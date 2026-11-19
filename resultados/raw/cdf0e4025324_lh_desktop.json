@@ -1,0 +1,31 @@
+{
+  "url": "https://sinova.sites.ufsc.br/portal-conhecimento/revista_sinova/rs_endereco_contato/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T09:16:20",
+  "execucoes": [
+    {
+      "performance": 76,
+      "acessibilidade": 80,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 2287.3659999999986,
+      "cls": 0.03681602612142424,
+      "tbt_ms": 6.999999999999773,
+      "versao": "13.6.0",
+      "tempo_s": 21.29
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 21.29,
+  "performance": 76,
+  "acessibilidade": 80,
+  "boas_praticas": 96,
+  "seo": 85,
+  "lcp_ms": 2287.3659999999986,
+  "cls": 0.03681602612142424,
+  "tbt_ms": 6.999999999999773,
+  "universidade": "Universidade Federal de Santa Catarina",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

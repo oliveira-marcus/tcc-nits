@@ -1,0 +1,31 @@
+{
+  "url": "https://cppg.catalao.ufg.br/p/9328-equipe-da-pro-reitoria-pro-tempore-de-pesquisa-pos-graduacao-e-inovacao-propesq",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:36:50",
+  "execucoes": [
+    {
+      "performance": 96,
+      "acessibilidade": 79,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 1138.224,
+      "cls": 0.0019042581544763998,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.44
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.44,
+  "performance": 96,
+  "acessibilidade": 79,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 1138.224,
+  "cls": 0.0019042581544763998,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Catalão",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://prpi.ufg.br/p/6639-equipe",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:40:52",
+  "execucoes": [
+    {
+      "performance": 65,
+      "acessibilidade": 80,
+      "boas_praticas": 85,
+      "seo": 92,
+      "lcp_ms": 7895.256500000003,
+      "cls": 0.01595094495495261,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 14.77
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 14.77,
+  "performance": 65,
+  "acessibilidade": 80,
+  "boas_praticas": 85,
+  "seo": 92,
+  "lcp_ms": 7895.256500000003,
+  "cls": 0.01595094495495261,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Goiás",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

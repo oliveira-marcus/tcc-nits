@@ -1,0 +1,31 @@
+{
+  "url": "https://site.unifesp.br/agits/a-agencia/equipe",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T08:09:28",
+  "execucoes": [
+    {
+      "performance": 76,
+      "acessibilidade": 90,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 4418.733499999999,
+      "cls": 0,
+      "tbt_ms": 188.5,
+      "versao": "13.6.0",
+      "tempo_s": 12.26
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.26,
+  "performance": 76,
+  "acessibilidade": 90,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 4418.733499999999,
+  "cls": 0,
+  "tbt_ms": 188.5,
+  "universidade": "Universidade Federal de São Paulo",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

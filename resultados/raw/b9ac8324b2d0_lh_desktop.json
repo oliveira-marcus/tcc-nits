@@ -1,0 +1,31 @@
+{
+  "url": "https://ufcspa.edu.br/sobre-a-ufcspa/normas/proppgi",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:42:01",
+  "execucoes": [
+    {
+      "performance": 81,
+      "acessibilidade": 79,
+      "boas_praticas": 88,
+      "seo": 92,
+      "lcp_ms": 2110.5005,
+      "cls": 0.012381601948078887,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 51.35
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 51.35,
+  "performance": 81,
+  "acessibilidade": 79,
+  "boas_praticas": 88,
+  "seo": 92,
+  "lcp_ms": 2110.5005,
+  "cls": 0.012381601948078887,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Ciências da Saúde de Porto Alegre",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

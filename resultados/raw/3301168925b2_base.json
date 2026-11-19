@@ -1,0 +1,180 @@
+{
+  "url": "https://prpi.ufj.edu.br/equipe-prpi/",
+  "coletado_em": "2026-11-13T02:44:47",
+  "tempos_s": {
+    "seguranca": 1.07,
+    "carregamento": 4.64,
+    "axe": 0.24,
+    "links": 1.95,
+    "total_base": 7.9
+  },
+  "seguranca": {
+    "url_final": "https://prpi.ufj.edu.br/equipe-prpi/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-26",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-hidden-focus",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "ARIA hidden element must not be focusable or contain focusable elements",
+      "elementos": 3
+    },
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 35,
+    "links_testados": 35,
+    "links_quebrados": 24,
+    "detalhe_quebrados": [
+      {
+        "link": "https://sic.ufj.edu.br/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufj.edu.br/servicos/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/2574-2/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/home/documentos/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/home/projetos-e-grupos-de-pesquisa/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/home/iniciacao-a-pesquisa/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/elementor-2782/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/home/projetos-e-grupos-de-pesquisa/coordenadores-de-pesquisa/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/propriedade-intelectual/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/vitrine-tecnologica/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/sobre/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/quem-somos/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/equipe-do-nucleo-de-inovacao-e-tecnologia/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/perguntas-frequentes/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/empresas-juniores/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/escritorio-de-projetos-em-pesquisa-e-inovacao/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://ceua.ufj.edu.br/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://cep.ufj.edu.br/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/sobre-o-beelab/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/inovacao-e-impacto/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/servicos-e-acesso/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/contato-e-localizacao/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prpi.ufj.edu.br/atribuicoes-equipe-prpi/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://wa.me/message/FRRLK2RN2PTEJ1",
+        "status": 400,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Jataí",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

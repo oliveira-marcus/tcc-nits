@@ -1,0 +1,219 @@
+{
+  "url": "https://nite.ufop.br/equipe",
+  "coletado_em": "2026-11-13T11:22:29",
+  "tempos_s": {
+    "seguranca": 3.03,
+    "carregamento": 3.29,
+    "axe": 2.23,
+    "links": 31.36,
+    "total_base": 39.91
+  },
+  "seguranca": {
+    "url_final": "https://nite.ufop.br/equipe",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-20",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 23,
+  "links": {
+    "links_unicos": 40,
+    "links_testados": 40,
+    "links_quebrados": 30,
+    "detalhe_quebrados": [
+      {
+        "link": "https://nite.ufop.br/equipe",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://nite.ufop.br/vis%C3%A3o",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://nite.ufop.br/nite-em-numeros",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://nite.ufop.br/o-que-proteger",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://nite.ufop.br/patentes",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://nite.ufop.br/modelos-de-utilidade",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://nite.ufop.br/marcas",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://nite.ufop.br/desenho-industrial",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://nite.ufop.br/programa-de-computador",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://nite.ufop.br/direitos-autorais",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/indica%C3%A7%C3%B5es-geogr%C3%A1ficas",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/direitos-sui",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/a%C3%A7%C3%A3o-jur%C3%ADdica",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/rotinas-administrativas",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/legisla%C3%A7%C3%B5es",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/VitrineTecnologica",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/biologia",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/biotecnologia",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/computacao",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/engenharias",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/farmacia",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/fisica",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/geotecnia",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/quimica",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/know-how",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/politica-de-inovacao",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/compartilhamento-de-laboratorio",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/maplab",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/parcerias-0",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://nite.ufop.br/user?destination=equipe",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Ouro Preto",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

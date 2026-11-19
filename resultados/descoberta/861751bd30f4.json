@@ -1,0 +1,535 @@
+{
+  "url": "https://citt.unir.br/",
+  "ancoras": [
+    {
+      "href": "https://gov.br/",
+      "texto": "GOVBR"
+    },
+    {
+      "href": "http://www.saude.gov.br/coronavirus",
+      "texto": "CORONAVÍRUS (COVID-19)"
+    },
+    {
+      "href": "http://www.acessoainformacao.gov.br/",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "PARTICIPE"
+    },
+    {
+      "href": "http://www4.planalto.gov.br/legislacao/",
+      "texto": "LEGISLAÇÃO"
+    },
+    {
+      "href": "javascript:toggleOrgaosGoverno();",
+      "texto": "ÓRGÃOS DO GOVERNO"
+    },
+    {
+      "href": "javascript:scrollBarra();",
+      "texto": "Navegar para direita"
+    },
+    {
+      "href": "http://www.casacivil.gov.br/",
+      "texto": "Casa Civil"
+    },
+    {
+      "href": "http://www.justica.gov.br/",
+      "texto": "Ministério da Justiça e Segurança Pública"
+    },
+    {
+      "href": "https://www.defesa.gov.br/",
+      "texto": "Ministério da Defesa"
+    },
+    {
+      "href": "http://www.itamaraty.gov.br/",
+      "texto": "Ministério das Relações Exteriores"
+    },
+    {
+      "href": "http://www.economia.gov.br/",
+      "texto": "Ministério da Economia"
+    },
+    {
+      "href": "http://www.infraestrutura.gov.br/",
+      "texto": "Ministério da Infraestrutura"
+    },
+    {
+      "href": "http://www.agricultura.gov.br/",
+      "texto": "Ministério da Agricultura, Pecuária e Abastecimento"
+    },
+    {
+      "href": "http://www.mec.gov.br/",
+      "texto": "Ministério da Educação"
+    },
+    {
+      "href": "http://cidadania.gov.br/",
+      "texto": "Ministério da Cidadania"
+    },
+    {
+      "href": "http://saude.gov.br/",
+      "texto": "Ministério da Saúde"
+    },
+    {
+      "href": "http://www.mme.gov.br/",
+      "texto": "Ministério de Minas e Energia"
+    },
+    {
+      "href": "http://www.mctic.gov.br/",
+      "texto": "Ministério da Ciência, Tecnologia, Inovações e Comunicações"
+    },
+    {
+      "href": "http://www.mma.gov.br/",
+      "texto": "Ministério do Meio Ambiente"
+    },
+    {
+      "href": "http://www.turismo.gov.br/",
+      "texto": "Ministério do Turismo"
+    },
+    {
+      "href": "http://www.integracao.gov.br/",
+      "texto": "Ministério do Desenvolvimento Regional"
+    },
+    {
+      "href": "http://www.cgu.gov.br/",
+      "texto": "Controladoria-Geral da União"
+    },
+    {
+      "href": "http://www.mdh.gov.br/",
+      "texto": "Ministério da Mulher, da Família e dos Direitos Humanos"
+    },
+    {
+      "href": "http://www.secretariageral.gov.br/",
+      "texto": "Secretaria-Geral"
+    },
+    {
+      "href": "http://www.secretariadegoverno.gov.br/",
+      "texto": "Secretaria de Governo"
+    },
+    {
+      "href": "http://www.gsi.gov.br/",
+      "texto": "Gabinete de Segurança Institucional"
+    },
+    {
+      "href": "http://www.agu.gov.br/",
+      "texto": "Advocacia-Geral da União"
+    },
+    {
+      "href": "http://www.bcb.gov.br/",
+      "texto": "Banco Central do Brasil"
+    },
+    {
+      "href": "http://www.gov.br/planalto",
+      "texto": "Planalto"
+    },
+    {
+      "href": "https://citt.unir.br/homepage#portal-conteudo",
+      "texto": "Ir para Conteúdo 1"
+    },
+    {
+      "href": "https://citt.unir.br/homepage#portal-menu",
+      "texto": "Ir para Menu 2"
+    },
+    {
+      "href": "https://citt.unir.br/homepage#portal-buscador",
+      "texto": "Ir para Pesquisa 3"
+    },
+    {
+      "href": "https://citt.unir.br/homepage#portal-rodape",
+      "texto": "Ir para Rodapé 4"
+    },
+    {
+      "href": "https://translate.google.com/",
+      "texto": "Tradutor"
+    },
+    {
+      "href": "https://citt.unir.br/homepage#",
+      "texto": "Idioma"
+    },
+    {
+      "href": "javascript:trocarIdioma('en')",
+      "texto": "Inglês"
+    },
+    {
+      "href": "javascript:trocarIdioma('es')",
+      "texto": "Espanhol"
+    },
+    {
+      "href": "javascript:trocarIdioma('pt')",
+      "texto": "Português"
+    },
+    {
+      "href": "https://citt.unir.br/mapa",
+      "texto": "Mapa do Site"
+    },
+    {
+      "href": "https://citt.unir.br/homepage#",
+      "texto": "Alto Contraste"
+    },
+    {
+      "href": "https://citt.unir.br/acessibilidade",
+      "texto": "Acessibilidade"
+    },
+    {
+      "href": "https://citt.unir.br/homepage",
+      "texto": "CITT"
+    },
+    {
+      "href": "https://citt.unir.br/homepage",
+      "texto": "Coordenadoria de Inovação e Transferência Tecnológica"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/21121",
+      "texto": "Calendários PIBITI"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2891",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/22226",
+      "texto": "Cursos da Academia do INPI"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/22533",
+      "texto": "Desligamento/Substituição"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/5440",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/26443",
+      "texto": "Edital PIBIC/PIBITI 2025-2026"
+    },
+    {
+      "href": "https://drive.google.com/file/d/1P9YCr1RQgazP18JCB8ZTzxBZ5C1SVJov/view?usp=sharing",
+      "texto": "Reunião \"tira dúvidas\" sobre o Edital 2025/26"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/23629",
+      "texto": "Edital PIBITI 2024/2025"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/21120",
+      "texto": "Edital PIBITI 2023/2024"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/19376",
+      "texto": "EDITAL PIBITI 2022/2023"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/15305",
+      "texto": "Edital PIBIC E PIBITI 2021/2022"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/15304",
+      "texto": "Edital PIBITI 2018/2019"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2884",
+      "texto": "Espaço do inventor"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2885",
+      "texto": "Solicitar pedido"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2886",
+      "texto": "Fontes de informação"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2889",
+      "texto": "Biblioteca"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2876",
+      "texto": "Glossário"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/22482",
+      "texto": "Lei da Informática"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/22483",
+      "texto": "Projetos apoiados pela Lei da Informática"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2872",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/24944",
+      "texto": "Marco Legal de Ciência, Tecnologia e Inovação"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/22534",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/22531",
+      "texto": "Projetos Institucionalizados PIBITI"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/7053",
+      "texto": "Transferência de Tecnologia"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2875",
+      "texto": "Vitrine tecnológica"
+    },
+    {
+      "href": "https://citt.unir.br/noticia/exibir/38421",
+      "texto": "UNIR É CONTEMPLADA EM CHAMADA NACIONAL DO CNPq VOLTADA À PROMOÇÃO D..."
+    },
+    {
+      "href": "https://citt.unir.br/noticia/exibir/36444",
+      "texto": "RESULTADO DEFINITIVO DOS ÍNDICES DE PRODUTIVIDADE INDIVIDUAL -IPI- ..."
+    },
+    {
+      "href": "https://citt.unir.br/noticia/exibir/36443",
+      "texto": "ANÁLISE DOS RECURSOS CONTRA O RESULTADO PRELIMINAR DOS ÍNDICES DE P..."
+    },
+    {
+      "href": "https://citt.unir.br/homepage#carouselExampleIndicators",
+      "texto": ""
+    },
+    {
+      "href": "https://citt.unir.br/homepage#carouselExampleIndicators",
+      "texto": ""
+    },
+    {
+      "href": "https://citt.unir.br/noticia/exibir/38421",
+      "texto": "UNIR É CONTEMPLADA EM CHAMADA NACIONAL DO CNPq VOLTADA À PROMOÇÃO D..."
+    },
+    {
+      "href": "https://citt.unir.br/noticia/exibir/36444",
+      "texto": "RESULTADO DEFINITIVO DOS ÍNDICES DE PRODUTIVIDADE INDIVIDUAL -IPI- APÓS ANÁLISE DOS RECURSOS\n\nRESULTADO DEFINITIVO DOS ÍNDICES DE PRODUTIVIDADE INDIVIDUAL -IPI- ..."
+    },
+    {
+      "href": "https://citt.unir.br/noticia/exibir/36443",
+      "texto": "ANÁLISE DOS RECURSOS CONTRA O RESULTADO PRELIMINAR DOS ÍNDICES DE PRODUTIVIDADES INDIVIDUAL-IPI\n\nANÁLISE DOS RECURSOS CONTRA O RESULTADO PRELIMINAR DOS ÍNDICES DE P..."
+    },
+    {
+      "href": "https://citt.unir.br/*",
+      "texto": "Menus"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/21121",
+      "texto": "Calendários PIBITI"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2891",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/22226",
+      "texto": "Cursos da Academia do INPI"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/22533",
+      "texto": "Desligamento/Substituição"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/5440",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/26443",
+      "texto": "Edital PIBIC/PIBITI 2025-2026"
+    },
+    {
+      "href": "https://drive.google.com/file/d/1P9YCr1RQgazP18JCB8ZTzxBZ5C1SVJov/view?usp=sharing",
+      "texto": "Reunião \"tira dúvidas\" sobre o Edital 2025/26"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/23629",
+      "texto": "Edital PIBITI 2024/2025"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/21120",
+      "texto": "Edital PIBITI 2023/2024"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/19376",
+      "texto": "EDITAL PIBITI 2022/2023"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/15305",
+      "texto": "Edital PIBIC E PIBITI 2021/2022"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/15304",
+      "texto": "Edital PIBITI 2018/2019"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2884",
+      "texto": "Espaço do inventor"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2885",
+      "texto": "Solicitar pedido"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2886",
+      "texto": "Fontes de informação"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2889",
+      "texto": "Biblioteca"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2876",
+      "texto": "Glossário"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/22482",
+      "texto": "Lei da Informática"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/22483",
+      "texto": "Projetos apoiados pela Lei da Informática"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2872",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/24944",
+      "texto": "Marco Legal de Ciência, Tecnologia e Inovação"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/22534",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/22531",
+      "texto": "Projetos Institucionalizados PIBITI"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/7053",
+      "texto": "Transferência de Tecnologia"
+    },
+    {
+      "href": "https://citt.unir.br/pagina/exibir/2875",
+      "texto": "Vitrine tecnológica"
+    },
+    {
+      "href": "https://citt.unir.br/homepage",
+      "texto": "Bem-vindo à CITT"
+    },
+    {
+      "href": "https://citt.unir.br/noticia",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://citt.unir.br/noticia/exibir/38421",
+      "texto": "UNIR É CONTEMPLADA EM CHAMADA NACIONAL DO CNPq VOLTADA À PROMOÇÃO DO EMPREENDEDORISMO E INOVAÇÃO"
+    },
+    {
+      "href": "https://citt.unir.br/noticia/exibir/36444",
+      "texto": "RESULTADO DEFINITIVO DOS ÍNDICES DE PRODUTIVIDADE INDIVIDUAL -IPI- APÓS ANÁLISE DOS RECURSOS"
+    },
+    {
+      "href": "https://citt.unir.br/noticia/exibir/36443",
+      "texto": "ANÁLISE DOS RECURSOS CONTRA O RESULTADO PRELIMINAR DOS ÍNDICES DE PRODUTIVIDADES INDIVIDUAL-IPI"
+    },
+    {
+      "href": "https://citt.unir.br/noticia/exibir/36380",
+      "texto": "RESULTADO PRELIMINAR DOS ÍNDICES DE PRODUTIVIDADE INDIVIDUAL-IPI"
+    },
+    {
+      "href": "https://citt.unir.br/noticia/exibir/36056",
+      "texto": "RESULTADO PRELIMINAR DAS INSCRIÇÕES DEFERIDAS E INDEFERIDAS (Pibic/Pibiti)"
+    },
+    {
+      "href": "https://citt.unir.br/noticia/exibir/35953",
+      "texto": "Alteração do Cronograma do Edital Unificado Pibic/Pibiti"
+    },
+    {
+      "href": "https://citt.unir.br/evento",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://citt.unir.br/evento/exibir/2109",
+      "texto": "Curso Marco Legal de CT&I - INTRODUÇÃO AO AMBIENTE REGULADO DA CIÊNCIA, TECNOLOGIA E INOVAÇÃO"
+    },
+    {
+      "href": "https://citt.unir.br/evento/exibir/2108",
+      "texto": "Projeto MOTIRÕ FADESP na COP 30 – Letramento socioambiental/educação ecológica para a comunidade ..."
+    },
+    {
+      "href": "https://citt.unir.br/evento/exibir/419",
+      "texto": "IX Seminário de Pós-graduação e Pesquisa (IX SEMPP) II Simpósio de Inovação, Propriedade Intelect..."
+    },
+    {
+      "href": "https://citt.unir.br/evento/exibir/230",
+      "texto": "VIII Seminário de Pós-Graduação e Pesquisa & I Simpósio de Inovação, Propriedade Intelectual e Te..."
+    },
+    {
+      "href": "https://citt.unir.br/homepage",
+      "texto": "Links"
+    },
+    {
+      "href": "http://www.mcti.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.mdic.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.inpi.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.propesq.unir.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.gov.br/pt-br/termos-de-uso",
+      "texto": "Declaração de Cookies"
+    },
+    {
+      "href": "https://business.safety.google/adscookies",
+      "texto": ""
+    },
+    {
+      "href": "https://policies.google.com/technologies/partner-sites?hl-pt-BR",
+      "texto": ""
+    },
+    {
+      "href": "https://support.google.com/analytics/answer/2799357",
+      "texto": ""
+    },
+    {
+      "href": "https://support.google.com/chrome/answer/95647",
+      "texto": ""
+    },
+    {
+      "href": "https://support.mozilla.org/pt-BR/kb/desativar-cookies-terceiros-impedir-rastreamento",
+      "texto": ""
+    },
+    {
+      "href": "https://support.microsoft.com/pt-pt/microsoft-edge/excluir-cookies-no-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09",
+      "texto": ""
+    },
+    {
+      "href": "https://support.microsoft.com/pt-pt/windows/excluir-e-gerir-cookies-168dab11-0753-043d-7c16-ede5947fc64d",
+      "texto": ""
+    },
+    {
+      "href": "http://www.unir.br/",
+      "texto": "UNIR"
+    },
+    {
+      "href": "https://citt.unir.br/admin/usuario/login",
+      "texto": "Admin"
+    },
+    {
+      "href": "https://citt.unir.br/homepage#",
+      "texto": "Voltar para o topo"
+    }
+  ],
+  "url_final": "https://citt.unir.br/homepage",
+  "erro": null
+}

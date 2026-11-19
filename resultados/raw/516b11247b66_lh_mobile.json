@@ -1,0 +1,31 @@
+{
+  "url": "https://www2.unifap.br/nitt/vitrine-tecnologica/pedidos-de-registro-de-modelo-de-utilidade/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T05:04:34",
+  "execucoes": [
+    {
+      "performance": 64,
+      "acessibilidade": 83,
+      "boas_praticas": 65,
+      "seo": 85,
+      "lcp_ms": 13194.388499999997,
+      "cls": 0.000875625611993036,
+      "tbt_ms": 157,
+      "versao": "13.6.0",
+      "tempo_s": 56.09
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 56.09,
+  "performance": 64,
+  "acessibilidade": 83,
+  "boas_praticas": 65,
+  "seo": 85,
+  "lcp_ms": 13194.388499999997,
+  "cls": 0.000875625611993036,
+  "tbt_ms": 157,
+  "universidade": "Universidade Federal do Amapá",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

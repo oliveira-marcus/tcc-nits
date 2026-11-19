@@ -1,0 +1,31 @@
+{
+  "url": "https://www.uft.edu.br/inovacao/servicos/depositar-uma-patente",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T06:04:03",
+  "execucoes": [
+    {
+      "performance": 38,
+      "acessibilidade": 75,
+      "boas_praticas": 73,
+      "seo": 77,
+      "lcp_ms": 46369.45350000011,
+      "cls": 0,
+      "tbt_ms": 698,
+      "versao": "13.6.0",
+      "tempo_s": 14.49
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 14.49,
+  "performance": 38,
+  "acessibilidade": 75,
+  "boas_praticas": 73,
+  "seo": 77,
+  "lcp_ms": 46369.45350000011,
+  "cls": 0,
+  "tbt_ms": 698,
+  "universidade": "Universidade Federal do Tocantins",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

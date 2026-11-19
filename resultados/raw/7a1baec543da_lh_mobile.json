@@ -1,0 +1,53 @@
+{
+  "url": "https://institucional.ufrrj.br/nit/apresentacao/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:26:48",
+  "execucoes": [
+    {
+      "performance": 73,
+      "acessibilidade": 78,
+      "boas_praticas": 46,
+      "seo": 100,
+      "lcp_ms": 5603.9015,
+      "cls": 0,
+      "tbt_ms": 45.49500000000171,
+      "versao": "13.6.0",
+      "tempo_s": 14.46
+    },
+    {
+      "performance": 74,
+      "acessibilidade": 78,
+      "boas_praticas": 46,
+      "seo": 100,
+      "lcp_ms": 5545.820499999999,
+      "cls": 0,
+      "tbt_ms": 42.603000000000065,
+      "versao": "13.6.0",
+      "tempo_s": 16.31
+    },
+    {
+      "performance": 74,
+      "acessibilidade": 78,
+      "boas_praticas": 46,
+      "seo": 100,
+      "lcp_ms": 5543.531999999999,
+      "cls": 0,
+      "tbt_ms": 45.94499999999971,
+      "versao": "13.6.0",
+      "tempo_s": 14.01
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 44.78,
+  "performance": 74,
+  "acessibilidade": 78,
+  "boas_praticas": 46,
+  "seo": 100,
+  "lcp_ms": 5545.820499999999,
+  "cls": 0,
+  "tbt_ms": 45.49500000000171,
+  "universidade": "Universidade Federal Rural do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

@@ -1,0 +1,77 @@
+{
+  "url": "http://portais.univasf.edu.br/nit/contato",
+  "coletado_em": "2026-11-13T04:22:33",
+  "tempos_s": {
+    "seguranca": 20.74,
+    "carregamento": 23.09,
+    "axe": 0.16,
+    "links": 10.5,
+    "total_base": 54.49
+  },
+  "seguranca": {
+    "url_final": null,
+    "https_final": false,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-05-29",
+    "cert_erro": null,
+    "erro_requisicao": "ConnectTimeout: HTTPConnectionPool(host='portais.univasf.edu.br', port=80): Max retries exceeded with url: /nit/contato (Caused by ConnectTimeoutError(<HTTPConnection(host='portais.univasf.edu.br', po"
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 3
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 24,
+  "links": {
+    "links_unicos": 15,
+    "links_testados": 15,
+    "links_quebrados": 5,
+    "detalhe_quebrados": [
+      {
+        "link": "https://portais.univasf.edu.br/nit/contato",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portais.univasf.edu.br/nit/acessibilidade",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://portais.univasf.edu.br/nit/mapadosite",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "http://portais.univasf.edu.br/sti",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Vale do São Francisco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

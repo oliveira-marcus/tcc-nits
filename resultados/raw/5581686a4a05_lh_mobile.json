@@ -1,0 +1,31 @@
+{
+  "url": "https://www.uft.edu.br/inovacao/documentos",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T06:05:01",
+  "execucoes": [
+    {
+      "performance": 35,
+      "acessibilidade": 69,
+      "boas_praticas": 69,
+      "seo": 85,
+      "lcp_ms": 48399.43950000004,
+      "cls": 0.1034077565857019,
+      "tbt_ms": 718.9999999999927,
+      "versao": "13.6.0",
+      "tempo_s": 16.36
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 16.36,
+  "performance": 35,
+  "acessibilidade": 69,
+  "boas_praticas": 69,
+  "seo": 85,
+  "lcp_ms": 48399.43950000004,
+  "cls": 0.1034077565857019,
+  "tbt_ms": 718.9999999999927,
+  "universidade": "Universidade Federal do Tocantins",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

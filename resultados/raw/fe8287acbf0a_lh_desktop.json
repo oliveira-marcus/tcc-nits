@@ -1,0 +1,31 @@
+{
+  "url": "https://ufnt.edu.br/inova-in/inova-in-documentos/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:00:35",
+  "execucoes": [
+    {
+      "performance": 87,
+      "acessibilidade": 86,
+      "boas_praticas": 92,
+      "seo": 85,
+      "lcp_ms": 2027.7434999999996,
+      "cls": 0.03358771779418686,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.13
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.13,
+  "performance": 87,
+  "acessibilidade": 86,
+  "boas_praticas": 92,
+  "seo": 85,
+  "lcp_ms": 2027.7434999999996,
+  "cls": 0.03358771779418686,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Norte do Tocantins",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

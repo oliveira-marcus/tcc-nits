@@ -1,0 +1,31 @@
+{
+  "url": "https://prpi.ufj.edu.br/equipe-prpi/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:45:11",
+  "execucoes": [
+    {
+      "performance": 89,
+      "acessibilidade": 90,
+      "boas_praticas": 92,
+      "seo": 85,
+      "lcp_ms": 1681.6829999999995,
+      "cls": 0,
+      "tbt_ms": 15.500000000000227,
+      "versao": "13.6.0",
+      "tempo_s": 16.29
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 16.29,
+  "performance": 89,
+  "acessibilidade": 90,
+  "boas_praticas": 92,
+  "seo": 85,
+  "lcp_ms": 1681.6829999999995,
+  "cls": 0,
+  "tbt_ms": 15.500000000000227,
+  "universidade": "Universidade Federal de Jataí",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

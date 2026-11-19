@@ -1,0 +1,31 @@
+{
+  "url": "https://www.unirio.br/propgpi/dit/contatos",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:31:49",
+  "execucoes": [
+    {
+      "performance": 91,
+      "acessibilidade": 74,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 2842.4410000000003,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.46
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 10.46,
+  "performance": 91,
+  "acessibilidade": 74,
+  "boas_praticas": 96,
+  "seo": 83,
+  "lcp_ms": 2842.4410000000003,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Estado do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

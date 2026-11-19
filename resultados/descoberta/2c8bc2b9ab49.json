@@ -1,0 +1,847 @@
+{
+  "url": "https://ufsj.edu.br/netec/quem_somos.php",
+  "ancoras": [
+    {
+      "href": "https://gov.br/",
+      "texto": "BRASIL"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique",
+      "texto": "Simplifique!"
+    },
+    {
+      "href": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+      "texto": "Comunica BR"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "Participe"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "http://www.planalto.gov.br/legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://gov.br/pt-br/canais-do-executivo-federal",
+      "texto": "Canais"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufsj.edu.br/",
+      "texto": "UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL-REI"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": "Alto contraste"
+    },
+    {
+      "href": "https://ufsj.edu.br/ingles/",
+      "texto": "English"
+    },
+    {
+      "href": "https://ufsj.edu.br/espanhol/",
+      "texto": "Español"
+    },
+    {
+      "href": "https://fb.com/ufsjbr",
+      "texto": ""
+    },
+    {
+      "href": "https://twitter.com/ufsjbr",
+      "texto": ""
+    },
+    {
+      "href": "https://www.instagram.com/ufsjbr",
+      "texto": ""
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://ufsj.edu.br/dplag/a_ufsj.php",
+      "texto": "A UFSJ"
+    },
+    {
+      "href": "https://ufsj.edu.br/soces/",
+      "texto": "Conselhos Superiores"
+    },
+    {
+      "href": "https://ufsj.edu.br/reitoria/",
+      "texto": "Reitoria"
+    },
+    {
+      "href": "https://ufsj.edu.br/reitoria/pro-reitorias.php",
+      "texto": "Pró-Reitorias"
+    },
+    {
+      "href": "https://ufsj.edu.br/reitoria/unidades_vinculadas.php",
+      "texto": "Assessorias"
+    },
+    {
+      "href": "https://ntinf.ufsj.edu.br/",
+      "texto": "Núcleo de Tecnologia da Informação"
+    },
+    {
+      "href": "https://ufsj.edu.br/proen/unidades_academicas.php",
+      "texto": "Unidades Acadêmicas"
+    },
+    {
+      "href": "https://ufsj.edu.br/dibib/",
+      "texto": "Bibliotecas"
+    },
+    {
+      "href": "https://ufsj.edu.br/fundacoes.php",
+      "texto": "Fundações"
+    },
+    {
+      "href": "https://ufsj.edu.br/coaco/",
+      "texto": "Comissões"
+    },
+    {
+      "href": "https://ufsj.edu.br/cpa-ufsj/",
+      "texto": "CPA"
+    },
+    {
+      "href": "https://ufsj.edu.br/ouvidoria/",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://ufsj.edu.br/audit/",
+      "texto": "Auditoria"
+    },
+    {
+      "href": "https://ufsj.edu.br/dce/",
+      "texto": "Representação Estudantil"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": "Ensino"
+    },
+    {
+      "href": "https://proen.ufsj.edu.br/",
+      "texto": "Graduação"
+    },
+    {
+      "href": "https://ufsj.edu.br/pos_graduacao/",
+      "texto": "Pós-Graduação"
+    },
+    {
+      "href": "https://nead.ufsj.edu.br/",
+      "texto": "Educação a Distância"
+    },
+    {
+      "href": "https://ufsj.edu.br/vestibular/",
+      "texto": "Formas de Ingresso"
+    },
+    {
+      "href": "https://ufsj.edu.br/soces/calendarios.php",
+      "texto": "Calendários Acadêmicos"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": "Pesquisa"
+    },
+    {
+      "href": "https://ufsj.edu.br/prope/",
+      "texto": "A PROPE"
+    },
+    {
+      "href": "https://ufsj.edu.br/pic/",
+      "texto": "Iniciação Científica"
+    },
+    {
+      "href": "https://repositorio.ufsj.edu.br/",
+      "texto": "Repositório Institucional"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": "Extensão"
+    },
+    {
+      "href": "https://ufsj.edu.br/proex/",
+      "texto": "A PROEX"
+    },
+    {
+      "href": "https://ufsj.edu.br/extensao/",
+      "texto": "Extensão Universitária"
+    },
+    {
+      "href": "https://ufsj.edu.br/extensao/formacao_em_extensao.php",
+      "texto": "Formação em Extensão"
+    },
+    {
+      "href": "https://ufsj.edu.br/centrocultural/",
+      "texto": "Centro Cultural UFSJ"
+    },
+    {
+      "href": "https://ufsj.edu.br/proex/inverno_cultural.php",
+      "texto": "Inverno Cultural"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": "Assistência Estudantil"
+    },
+    {
+      "href": "https://ufsj.edu.br/proae/",
+      "texto": "A PROAE"
+    },
+    {
+      "href": "https://ufsj.edu.br/proae/editais.php",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufsj.edu.br/proae/auxilios_e_programas_da_proae.php",
+      "texto": "Auxílios e Programas"
+    },
+    {
+      "href": "https://ufsj.edu.br/inclusaoeacessibilidade/",
+      "texto": "Inclusão e Acessibilidade"
+    },
+    {
+      "href": "https://ufsj.edu.br/proae/moradia.php",
+      "texto": "Moradia Estudantil"
+    },
+    {
+      "href": "https://ufsj.edu.br/proae/restaurantes.php",
+      "texto": "Restaurantes Universitários"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/",
+      "texto": "NETEC"
+    },
+    {
+      "href": "https://ufsj.edu.br/seipi/",
+      "texto": "Propriedade Intelectual"
+    },
+    {
+      "href": "https://ufsj.edu.br/seapt/",
+      "texto": "Acompanhamento de Projetos e Transferência de Tecnologia"
+    },
+    {
+      "href": "https://ufsj.edu.br/indetec/",
+      "texto": "Incubadora de Empresas"
+    },
+    {
+      "href": "https://cenjesite.wixsite.com/cenje",
+      "texto": "Central de Empresas Juniores"
+    },
+    {
+      "href": "https://ufsj.edu.br/compartlab/",
+      "texto": "Compartilhamento de Laboratório"
+    },
+    {
+      "href": "https://ufsj.edu.br/ste/",
+      "texto": "Prestação de Serviços Técnicos Especializados"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": "Concursos"
+    },
+    {
+      "href": "https://ufsj.edu.br/vestibular/",
+      "texto": "Processos Seletivos / SISU"
+    },
+    {
+      "href": "https://ufsj.edu.br/secop/docentes.php",
+      "texto": "Docentes"
+    },
+    {
+      "href": "https://ufsj.edu.br/secop/tecnicos_administrativos.php",
+      "texto": "Técnicos"
+    },
+    {
+      "href": "https://ufsj.edu.br/secop/estagio.php",
+      "texto": "Estagiários"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": "Serviços"
+    },
+    {
+      "href": "https://ufsj.edu.br/ouvidoria/carta_de_servicos.php",
+      "texto": "Carta de Serviços ao Cidadão"
+    },
+    {
+      "href": "https://ufsj.edu.br/servicos.php",
+      "texto": "Serviços Oferecidos"
+    },
+    {
+      "href": "https://ufsj.edu.br/formularios_eletronicos.php",
+      "texto": "Formulários Eletrônicos"
+    },
+    {
+      "href": "https://ufsj.edu.br/ascom/",
+      "texto": "Assessoria de Comunicação"
+    },
+    {
+      "href": "https://ufsj.edu.br/editora/",
+      "texto": "Editora UFSJ"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": "Internacional"
+    },
+    {
+      "href": "https://ufsj.edu.br/assin",
+      "texto": "English"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/institucional.php",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/acoes_e_programas.php",
+      "texto": "Ações e Programas"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/participacao_social.php",
+      "texto": "Participação Social"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/auditorias.php",
+      "texto": "Auditorias"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/convenios_e_transferencias.php",
+      "texto": "Convênios e Transferências"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/receitas_e_despesas.php",
+      "texto": "Receitas e Despesas"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/licitacoes_e_contratos.php",
+      "texto": "Licitações e Contratos"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/servidores.php",
+      "texto": "Servidores"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/informacoes_classificadas.php",
+      "texto": "Informações Classificadas"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/servico_de_informacao_ao_cidadao_-_sic.php",
+      "texto": "Serviço de Informação ao Cidadão - SIC"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/perguntas_frequentes.php",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/dados_abertos.php",
+      "texto": "Dados Abertos"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/sancoes_administrativas.php",
+      "texto": "Sanções Administrativas"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/ferramentas_e_aspectos_tecnologicos.php",
+      "texto": "Ferramentas e Aspectos Tecnológicos"
+    },
+    {
+      "href": "https://ufsj.edu.br/tpc/",
+      "texto": "Transparência e Prestação de Contas"
+    },
+    {
+      "href": "https://ufsj.edu.br/lgpd",
+      "texto": "Lei Geral de Proteção de Dados Pessoais - LGPD"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/index.php",
+      "texto": "Sobre a LAI"
+    },
+    {
+      "href": "https://ufsj.edu.br/gabin/revisao_consolidacao_atos.php",
+      "texto": "Revisão e Consolidação de Atos Normativos"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/autoridade_de_monitoramento_da_lai.php",
+      "texto": "Autoridade de Monitoramento da LAI"
+    },
+    {
+      "href": "https://sipac.ufsj.edu.br/public/jsp/portal.jsf",
+      "texto": "Pesquisa Pública de Processos Eletrônicos"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php#",
+      "texto": "Acesso Rápido"
+    },
+    {
+      "href": "https://ufsj.edu.br/proae/",
+      "texto": "Assistência Estudantil"
+    },
+    {
+      "href": "http://dibib.ufsj.edu.br/",
+      "texto": "Biblioteca"
+    },
+    {
+      "href": "https://ufsj.edu.br/soces/calendarios.php",
+      "texto": "Calendários"
+    },
+    {
+      "href": "https://ufsj.edu.br/centrocultural/",
+      "texto": "Centro Cultural"
+    },
+    {
+      "href": "https://ufsj.edu.br/concursos.php",
+      "texto": "Concursos"
+    },
+    {
+      "href": "https://ufsj.edu.br/dimap/setor_de_diarias_e_passagens.php",
+      "texto": "Diárias e Passagens"
+    },
+    {
+      "href": "https://ufsj.edu.br/dicon/",
+      "texto": "Dicon"
+    },
+    {
+      "href": "https://ufsj.edu.br/fale_conosco.php",
+      "texto": "Fale Conosco"
+    },
+    {
+      "href": "https://minha.ufsj.edu.br/minha_ufsj",
+      "texto": "Minha UFSJ"
+    },
+    {
+      "href": "https://ufsj.edu.br/dimap/",
+      "texto": "Licitações"
+    },
+    {
+      "href": "https://ufsj.edu.br/portal2-repositorio/File/ascom/catalogo_telefonico_ufsj_24_03_2025.pdf",
+      "texto": "Lista Telefônica"
+    },
+    {
+      "href": "https://falabr.cgu.gov.br/publico/Manifestacao/SelecionarTipoManifestacao.aspx",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "http://www.periodicos.capes.gov.br/",
+      "texto": "Periódicos"
+    },
+    {
+      "href": "https://ufsj.edu.br/prope/",
+      "texto": "Pesquisa"
+    },
+    {
+      "href": "http://www.campusvirtual.ufsj.edu.br/site",
+      "texto": "Portal Didático"
+    },
+    {
+      "href": "https://ufsj.edu.br/vestibular/",
+      "texto": "Processos Seletivos"
+    },
+    {
+      "href": "https://ufsj.edu.br/sauc/",
+      "texto": "SAUC"
+    },
+    {
+      "href": "https://sig.ufsj.edu.br/sigaa/",
+      "texto": "SIGAA"
+    },
+    {
+      "href": "https://ntinf.ufsj.edu.br/index.php/pt/catalogo-de-servicos",
+      "texto": "VoIP"
+    },
+    {
+      "href": "https://mail.google.com/a/ufsj.edu.br",
+      "texto": "Webmail"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/index.php",
+      "texto": "Principal"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/quem_somos.php",
+      "texto": "Quem somos"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/contato.php",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/instrucoes_normativas.php",
+      "texto": "Instruções Normativas"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/comissao_de_oferta_de_tecnologia.php",
+      "texto": "Comissão de Oferta de Tecnologia"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/conflito_de_interesse.php",
+      "texto": "Conflito de Interesse"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/ligas_academicas.php",
+      "texto": "Ligas Acadêmicas"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/oportunidade_bolsistas_e_estagiarios.php",
+      "texto": "Oportunidade Bolsistas e Estagiários"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/vuei.php",
+      "texto": "VUEI"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/catalisasebrae.php",
+      "texto": "Catalisa/SEBRAE"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/portarias.php",
+      "texto": "PORTARIAS"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/portfolio_empresas-filhas_da_ufsj.php",
+      "texto": "Portfólio Empresas-filhas da UFSJ"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/politica_de_inovacao_da_ufsj.php",
+      "texto": "Política de Inovação da UFSJ"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/ufsj_demoday.php",
+      "texto": "UFSJ DEMODAY"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/pii.php",
+      "texto": "PII"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/relatorio_fortec_-_ufsj_-_ano_base_2017.php",
+      "texto": "Relatório FORTEC - UFSJ - Ano base 2017"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/uc_de_empreendedorismo.php",
+      "texto": "UC de Empreendedorismo"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/indicadores_de_inovacao.php",
+      "texto": "Indicadores de inovação"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/seapt.php",
+      "texto": "SEAPT"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/contato_coordenador.php",
+      "texto": "Contato Coordenador"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/inovacao_e_propriedade_intelectual.php",
+      "texto": "Inovação e Propriedade Intelectual"
+    },
+    {
+      "href": "https://ufsj.edu.br/netec/indetec_-_incubadora_de_empresas.php",
+      "texto": "INDETEC - Incubadora de Empresas"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.973.htm",
+      "texto": "10.973/2004"
+    },
+    {
+      "href": "https://ufsj.edu.br/dplag/a_ufsj.php",
+      "texto": "A UFSJ"
+    },
+    {
+      "href": "https://ufsj.edu.br/soces/",
+      "texto": "Conselhos Superiores"
+    },
+    {
+      "href": "https://ufsj.edu.br/reitoria/",
+      "texto": "Reitoria"
+    },
+    {
+      "href": "https://ufsj.edu.br/reitoria/pro-reitorias.php",
+      "texto": "Pró-Reitorias"
+    },
+    {
+      "href": "https://ufsj.edu.br/reitoria/unidades_vinculadas.php",
+      "texto": "Assessorias"
+    },
+    {
+      "href": "https://ntinf.ufsj.edu.br/",
+      "texto": "Núcleo de Tecnologia da Informação"
+    },
+    {
+      "href": "https://ufsj.edu.br/proen/unidades_academicas.php",
+      "texto": "Unidades Acadêmicas"
+    },
+    {
+      "href": "https://ufsj.edu.br/dibib/",
+      "texto": "Bibliotecas"
+    },
+    {
+      "href": "https://ufsj.edu.br/fundacoes.php",
+      "texto": "Fundações"
+    },
+    {
+      "href": "https://ufsj.edu.br/coaco/",
+      "texto": "Comissões"
+    },
+    {
+      "href": "https://ufsj.edu.br/cpa-ufsj/",
+      "texto": "CPA"
+    },
+    {
+      "href": "https://ufsj.edu.br/ouvidoria/",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://ufsj.edu.br/audit/",
+      "texto": "Auditoria"
+    },
+    {
+      "href": "https://ufsj.edu.br/dce/",
+      "texto": "Representação Estudantil"
+    },
+    {
+      "href": "https://proen.ufsj.edu.br/",
+      "texto": "Graduação"
+    },
+    {
+      "href": "https://ufsj.edu.br/pos_graduacao/",
+      "texto": "Pós-Graduação"
+    },
+    {
+      "href": "https://nead.ufsj.edu.br/",
+      "texto": "Educação a Distância"
+    },
+    {
+      "href": "https://ufsj.edu.br/vestibular/",
+      "texto": "Formas de Ingresso"
+    },
+    {
+      "href": "https://ufsj.edu.br/soces/calendarios.php",
+      "texto": "Calendários Acadêmicos"
+    },
+    {
+      "href": "https://ufsj.edu.br/prope/",
+      "texto": "A PROPE"
+    },
+    {
+      "href": "https://ufsj.edu.br/pic/",
+      "texto": "Iniciação Científica"
+    },
+    {
+      "href": "https://repositorio.ufsj.edu.br/",
+      "texto": "Repositório Institucional"
+    },
+    {
+      "href": "https://ufsj.edu.br/proex/",
+      "texto": "A PROEX"
+    },
+    {
+      "href": "https://ufsj.edu.br/extensao/",
+      "texto": "Extensão Universitária"
+    },
+    {
+      "href": "https://ufsj.edu.br/extensao/formacao_em_extensao.php",
+      "texto": "Formação em Extensão"
+    },
+    {
+      "href": "https://ufsj.edu.br/centrocultural/",
+      "texto": "Centro Cultural UFSJ"
+    },
+    {
+      "href": "https://ufsj.edu.br/proex/inverno_cultural.php",
+      "texto": "Inverno Cultural"
+    },
+    {
+      "href": "https://ufsj.edu.br/proae/",
+      "texto": "A PROAE"
+    },
+    {
+      "href": "https://ufsj.edu.br/proae/editais.php",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufsj.edu.br/proae/auxilios_e_programas_da_proae.php",
+      "texto": "Auxílios e Programas"
+    },
+    {
+      "href": "https://ufsj.edu.br/inclusaoeacessibilidade/",
+      "texto": "Inclusão e Acessibilidade"
+    },
+    {
+      "href": "https://ufsj.edu.br/proae/moradia.php",
+      "texto": "Moradia Estudantil"
+    },
+    {
+      "href": "https://ufsj.edu.br/proae/restaurantes.php",
+      "texto": "Restaurantes Universitários"
+    },
+    {
+      "href": "https://ufsj.edu.br/vestibular/",
+      "texto": "Processos Seletivos / SISU"
+    },
+    {
+      "href": "https://ufsj.edu.br/secop/docentes.php",
+      "texto": "Docentes"
+    },
+    {
+      "href": "https://ufsj.edu.br/secop/tecnicos_administrativos.php",
+      "texto": "Técnicos"
+    },
+    {
+      "href": "https://ufsj.edu.br/secop/estagio.php",
+      "texto": "Estagiários"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/institucional.php",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/acoes_e_programas.php",
+      "texto": "Ações e Programas"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/participacao_social.php",
+      "texto": "Participação Social"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/auditorias.php",
+      "texto": "Auditorias"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/convenios_e_transferencias.php",
+      "texto": "Convênios e Transferências"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/receitas_e_despesas.php",
+      "texto": "Receitas e Despesas"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/licitacoes_e_contratos.php",
+      "texto": "Licitações e Contratos"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/servidores.php",
+      "texto": "Servidores"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/informacoes_classificadas.php",
+      "texto": "Informações Classificadas"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/servico_de_informacao_ao_cidadao_-_sic.php",
+      "texto": "Serviço de Informação ao Cidadão - SIC"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/perguntas_frequentes.php",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/dados_abertos.php",
+      "texto": "Dados Abertos"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/sancoes_administrativas.php",
+      "texto": "Sanções Administrativas"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/ferramentas_e_aspectos_tecnologicos.php",
+      "texto": "Ferramentas e Aspectos Tecnológicos"
+    },
+    {
+      "href": "https://ufsj.edu.br/tpc/",
+      "texto": "Transparência e Prestação de Contas"
+    },
+    {
+      "href": "https://ufsj.edu.br/lgpd",
+      "texto": "Lei Geral de Proteção de Dados Pessoais - LGPD"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/index.php",
+      "texto": "Sobre a LAI"
+    },
+    {
+      "href": "https://ufsj.edu.br/gabin/revisao_consolidacao_atos.php",
+      "texto": "Revisão e Consolidação de Atos Normativos"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/autoridade_de_monitoramento_da_lai.php",
+      "texto": "Autoridade de Monitoramento da LAI"
+    },
+    {
+      "href": "https://sipac.ufsj.edu.br/public/jsp/portal.jsf",
+      "texto": "Pesquisa Pública de Processos Eletrônicos"
+    },
+    {
+      "href": "http://www.andifes.org.br/",
+      "texto": "ANDIFES"
+    },
+    {
+      "href": "http://www.capes.gov.br/",
+      "texto": "CAPES"
+    },
+    {
+      "href": "http://www.cnpq.br/",
+      "texto": "CNPQ"
+    },
+    {
+      "href": "http://www.fapemig.br/",
+      "texto": "FAPEMIG"
+    },
+    {
+      "href": "http://www.finep.gov.br/",
+      "texto": "FINEP"
+    },
+    {
+      "href": "http://www.mec.gov.br/",
+      "texto": "Ministério da Educação"
+    },
+    {
+      "href": "http://www.inep.gov.br/",
+      "texto": "INEP"
+    },
+    {
+      "href": "http://www.portaltransparencia.gov.br/",
+      "texto": "Transparência Pública"
+    },
+    {
+      "href": "https://ufsj.edu.br/acessoainformacao/",
+      "texto": "SIC"
+    },
+    {
+      "href": "https://ufsj.edu.br/fale_conosco.php",
+      "texto": "Ver os telefones e os e-mails de contato."
+    },
+    {
+      "href": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/MTA3",
+      "texto": "Cadastro da UFSJ no e-MEC"
+    }
+  ],
+  "url_final": "https://ufsj.edu.br/netec/quem_somos.php",
+  "erro": null
+}

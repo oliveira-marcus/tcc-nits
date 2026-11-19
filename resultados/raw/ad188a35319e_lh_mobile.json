@@ -1,0 +1,31 @@
+{
+  "url": "https://sind.ufpa.br/equipe-e-contatos/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T05:42:01",
+  "execucoes": [
+    {
+      "performance": 74,
+      "acessibilidade": 92,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 7363.256,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.99
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.99,
+  "performance": 74,
+  "acessibilidade": 92,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 7363.256,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Pará",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

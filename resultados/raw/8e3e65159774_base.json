@@ -1,0 +1,91 @@
+{
+  "url": "https://ufpr.br/prpi/propriedade-intelectual/",
+  "coletado_em": "2026-11-13T08:11:48",
+  "tempos_s": {
+    "seguranca": 1.58,
+    "carregamento": 1.99,
+    "axe": 0.29,
+    "links": 15.82,
+    "total_base": 19.68
+  },
+  "seguranca": {
+    "url_final": "https://ufpr.br/prpi/propriedade-intelectual/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-12",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 7
+    },
+    {
+      "regra": "meta-viewport",
+      "impacto": "moderate",
+      "criterios_wcag": [
+        "1.4.4"
+      ],
+      "nivel": "AA",
+      "descricao": "Zooming and scaling must not be disabled",
+      "elementos": 1
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 0,
+  "axe_regras_aprovadas": 28,
+  "links": {
+    "links_unicos": 160,
+    "links_testados": 60,
+    "links_quebrados": 2,
+    "detalhe_quebrados": [
+      {
+        "link": "https://ufpr.br/prpi/rascunho-automatico/",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.prae.ufpr.br/prae/",
+        "status": 404,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Paraná",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

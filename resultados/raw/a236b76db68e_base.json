@@ -1,0 +1,89 @@
+{
+  "url": "https://portais.univasf.edu.br/nit",
+  "coletado_em": "2026-11-13T04:18:15",
+  "tempos_s": {
+    "seguranca": 3.48,
+    "carregamento": 9.03,
+    "axe": 0.65,
+    "links": 18.78,
+    "total_base": 31.94
+  },
+  "seguranca": {
+    "url_final": "https://portais.univasf.edu.br/nit",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-05-29",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "frame-title",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Frames must have an accessible name",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 4
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 50,
+    "links_testados": 50,
+    "links_quebrados": 5,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "http://portais.univasf.edu.br/nit/contato",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.sistemas.univasf.edu.br/sismapci/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://nit.ifsertao-pe.edu.br/index.php/sobr-a-isa",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "http://portais.univasf.edu.br/sti",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Vale do São Francisco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

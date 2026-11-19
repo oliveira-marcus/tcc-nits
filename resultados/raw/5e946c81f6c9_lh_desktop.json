@@ -1,0 +1,53 @@
+{
+  "url": "https://nit.ufra.edu.br/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T05:43:34",
+  "execucoes": [
+    {
+      "performance": 68,
+      "acessibilidade": 74,
+      "boas_praticas": 65,
+      "seo": 83,
+      "lcp_ms": 2345.9403250000005,
+      "cls": 0.41236231933368006,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 14.09
+    },
+    {
+      "performance": 70,
+      "acessibilidade": 74,
+      "boas_praticas": 65,
+      "seo": 83,
+      "lcp_ms": 2123.5152050000006,
+      "cls": 0.41236231933368006,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.49
+    },
+    {
+      "performance": 70,
+      "acessibilidade": 74,
+      "boas_praticas": 65,
+      "seo": 83,
+      "lcp_ms": 2073.8367699999994,
+      "cls": 0.41236231933368006,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.74
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 41.32,
+  "performance": 70,
+  "acessibilidade": 74,
+  "boas_praticas": 65,
+  "seo": 83,
+  "lcp_ms": 2123.5152050000006,
+  "cls": 0.41236231933368006,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal Rural da Amazônia",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

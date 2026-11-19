@@ -1,0 +1,22 @@
+{
+  "url": "https://ait.ufopa.edu.br/ait/vitrine-tecnologica/",
+  "coletado_em": "2026-11-16T15:08:18",
+  "tempos_s": {
+    "seguranca": 45.15,
+    "total_base": 45.15
+  },
+  "seguranca": {
+    "url_final": null,
+    "https_final": false,
+    "http_redireciona_https": null,
+    "cert_valido": false,
+    "cert_expira_em": null,
+    "cert_erro": "TimeoutError: timed out",
+    "erro_requisicao": "ConnectTimeout: HTTPSConnectionPool(host='ait.ufopa.edu.br', port=443): Max retries exceeded with url: /ait/vitrine-tecnologica/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ait.ufopa.edu.br'"
+  },
+  "erro": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ait.ufopa.edu.br/ait/vitrine-tecnologica/\", waiting until \"domcontentloaded\"\n [zones.py:58 run_async]",
+  "universidade": "Universidade Federal do Oeste do Pará",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

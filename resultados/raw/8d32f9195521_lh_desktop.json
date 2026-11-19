@@ -1,0 +1,18 @@
+{
+  "url": "https://blogprpi.ufca.edu.br/nit/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-15T17:26:04",
+  "execucoes": [
+    {
+      "erro": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 404)\n",
+      "tempo_s": 47.97
+    }
+  ],
+  "execucoes_ok": 0,
+  "tempo_total_s": 47.97,
+  "erro": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 404)\n",
+  "universidade": "Universidade Federal do Cariri",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

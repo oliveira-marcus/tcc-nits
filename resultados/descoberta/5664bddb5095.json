@@ -1,0 +1,671 @@
+{
+  "url": "https://cinttec.ufs.br",
+  "ancoras": [
+    {
+      "href": "https://www.brasil.gov.br/barra#acesso-informacao",
+      "texto": ""
+    },
+    {
+      "href": "https://www.brasil.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.brasil.gov.br/",
+      "texto": "BRASIL"
+    },
+    {
+      "href": "https://cinttec.ufs.br/pagina/2167#main",
+      "texto": "Ir para o conteúdo [1]"
+    },
+    {
+      "href": "https://cinttec.ufs.br/pagina/2167#principal-menu",
+      "texto": "Ir para o menu [2]"
+    },
+    {
+      "href": "https://cinttec.ufs.br/pagina/2167#section-search",
+      "texto": "Ir para a busca [3]"
+    },
+    {
+      "href": "https://cinttec.ufs.br/pagina/2167#",
+      "texto": "a+"
+    },
+    {
+      "href": "https://cinttec.ufs.br/pagina/2167#",
+      "texto": "a-"
+    },
+    {
+      "href": "https://cinttec.ufs.br/pagina/2167#",
+      "texto": "a"
+    },
+    {
+      "href": "https://cinttec.ufs.br/pagina/2167#",
+      "texto": ""
+    },
+    {
+      "href": "http://en.ufs.br/",
+      "texto": "English"
+    },
+    {
+      "href": "http://es.ufs.br/",
+      "texto": "Español"
+    },
+    {
+      "href": "http://fr.ufs.br/",
+      "texto": "Français"
+    },
+    {
+      "href": "http://www.ufs.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.ufs.br/",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://webmail.ufs.br/",
+      "texto": "WEBMAIL"
+    },
+    {
+      "href": "https://cinttec.ufs.br/mapa-do-site",
+      "texto": "Mapa do Site"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "Institucional"
+    },
+    {
+      "href": "http://www.ufs.br/conteudo/56192-organograma-ufs",
+      "texto": "Organograma"
+    },
+    {
+      "href": "http://reitoria.ufs.br/pagina/5739-apresentacao",
+      "texto": "Reitoria"
+    },
+    {
+      "href": "http://www.ufs.br/pagina/20013-conselhos",
+      "texto": "Conselhos"
+    },
+    {
+      "href": "http://www.ufs.br/pagina/1954-pro-reitorias",
+      "texto": "Pró-reitorias"
+    },
+    {
+      "href": "http://www.ufs.br/pagina/24239-superintendencias",
+      "texto": "Superintendências"
+    },
+    {
+      "href": "https://www.sigaa.ufs.br/sigaa/public/centro/lista.jsf?aba=p-academico",
+      "texto": "Centros"
+    },
+    {
+      "href": "https://www.sigaa.ufs.br/sigaa/public/centro/lista.jsf?aba=p-academico",
+      "texto": "Departamentos"
+    },
+    {
+      "href": "http://www.ufs.br/pagina/20669-comissoes",
+      "texto": "Comissões"
+    },
+    {
+      "href": "http://governanca.ufs.br/pagina/22298-apresentacao",
+      "texto": "Governança"
+    },
+    {
+      "href": "http://cpa.ufs.br/pagina/18609-apresentacao",
+      "texto": "CPA"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "Campi"
+    },
+    {
+      "href": "https://cinttec.ufs.br/pagina/2167#",
+      "texto": "Cidade Universitária"
+    },
+    {
+      "href": "https://www.sigaa.ufs.br/sigaa/public/centro/portal.jsf?lc=pt_BR&id=87",
+      "texto": "Campus de Aracaju"
+    },
+    {
+      "href": "http://itabaiana.ufs.br/pagina/467-universidade-federal-de-sergipe-campus-de-itabaiana",
+      "texto": "Campus de Itabaiana"
+    },
+    {
+      "href": "http://laranjeiras.ufs.br/pagina/446-universidade-federal-de-sergipe-campus-de-laranjeiras",
+      "texto": "Campus de Laranjeiras"
+    },
+    {
+      "href": "http://lagarto.ufs.br/pagina/18926-campus-universitario-professor-antonio-garcia-filho",
+      "texto": "Campus de Lagarto"
+    },
+    {
+      "href": "http://campusdosertao.ufs.br/pagina/18791-bem-vinda-o-ao-campus-do-sertao",
+      "texto": "Campus do Sertão"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "Hospitais"
+    },
+    {
+      "href": "https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-nordeste/hu-ufs",
+      "texto": "Hospital Universitário de Aracaju"
+    },
+    {
+      "href": "https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-nordeste/hul-ufs",
+      "texto": "Hospital Universitário de Lagarto"
+    },
+    {
+      "href": "http://hvu.ufs.br/pagina/28126-apresentacao",
+      "texto": "Hospital Veterinário Universitário"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "Ensino"
+    },
+    {
+      "href": "http://prograd.ufs.br/pagina/26-sobre-a-prograd",
+      "texto": "Graduação"
+    },
+    {
+      "href": "http://posgrap.ufs.br/pagina/25-apresentacao",
+      "texto": "Pós-graduação"
+    },
+    {
+      "href": "https://cesad.ufs.br/",
+      "texto": "Educação a distância"
+    },
+    {
+      "href": "http://codap.ufs.br/",
+      "texto": "Educação básica"
+    },
+    {
+      "href": "http://www.ufs.br/pagina/20020-pesquisa-e-inovacao",
+      "texto": "Pesquisa e Inovação"
+    },
+    {
+      "href": "http://proex.ufs.br/pagina/20032-apresentacao",
+      "texto": "Extensão"
+    },
+    {
+      "href": "http://proest.ufs.br/pagina/28-seja-bem-vindo-a-proest",
+      "texto": "Assistência Estudantil"
+    },
+    {
+      "href": "http://www.ufs.br/pagina/20019-servicos",
+      "texto": "Serviços"
+    },
+    {
+      "href": "http://oficiais.ufs.br/pagina/330-publicacoes-oficiais",
+      "texto": "Publicações"
+    },
+    {
+      "href": "http://bibliotecas.ufs.br/pagina/152-bibliotecas-da-ufs",
+      "texto": "Bibliotecas"
+    },
+    {
+      "href": "http://acessoainformacao.ufs.br/pagina/5751-acesso-a-informacao",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "http://www.facebook.com/UFSoficial",
+      "texto": "Facebook"
+    },
+    {
+      "href": "http://twitter.com/ascomufs?lang=pt",
+      "texto": "Twitter"
+    },
+    {
+      "href": "http://www.flickr.com/photos/ascomufs",
+      "texto": "Flickr"
+    },
+    {
+      "href": "https://cinttec.ufs.br/feed",
+      "texto": "RSS"
+    },
+    {
+      "href": "http://www.youtube.com/user/ufsoficial",
+      "texto": "Youtube"
+    },
+    {
+      "href": "https://www.instagram.com/ufsoficial",
+      "texto": "Instagram"
+    },
+    {
+      "href": "http://coronavirus.ufs.br/",
+      "texto": "Coronavírus"
+    },
+    {
+      "href": "https://comunidadeinterna.ufs.br/",
+      "texto": "Comunidade interna"
+    },
+    {
+      "href": "http://acoesafirmativas.ufs.br/pagina/23845-apresentacao",
+      "texto": "Ações afirmativas"
+    },
+    {
+      "href": "http://dain.ufs.br/pagina/21493-apresentacao",
+      "texto": "Acessibilidade"
+    },
+    {
+      "href": "https://lgpd.ufs.br/politicadeprivacidade",
+      "texto": "Política de Privacidade de Dados Pessoais."
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "Governança"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/10044-governanca-agitte",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/24947-agitte-em-numeros",
+      "texto": "AGITTE em números"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/4158-relatorios-de-gestao",
+      "texto": "Governança"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "Propriedade Intelectual"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/3965-legislacao-em-pi",
+      "texto": "Legislação"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/22145-pi-em-numeros",
+      "texto": "Indicadores"
+    },
+    {
+      "href": "http://cintec.ufs.br/pagina/3913",
+      "texto": "Busca de Patentes"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/17059-cartilha",
+      "texto": "Cartilha Propriedade Intelectual"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "Notifique sua Invenção"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/6096-como-solicitar-seu-pedido-de-patente-de-invencao-e-modelo-de-utilidade",
+      "texto": "Patente"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/6098-como-solicitar-o-registro-de-programa-de-computador",
+      "texto": "Programa de Computador"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/6099-como-solicitar-seu-registro-de-marca",
+      "texto": "Marca"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/13584-documentos-para-pedido-de-desenho-industrial-na-agitte-ufs",
+      "texto": "Desenho Industrial"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "Transferência de Tecnologia"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/33139-divisao-de-transferencia-de-tecnologia-dttec",
+      "texto": "Divisão de Transferência de Tecnologia - DTTEC"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/33143-legislacoes",
+      "texto": "Legislações"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/13111-contratos-e-termos",
+      "texto": "Contratos e Termos"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/33144-vitrine-tecnologica-da-ufs-muraltech",
+      "texto": "Vitrine Tecnológica da UFS (MuralTech)"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/22902-trl",
+      "texto": "TRL"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "Programa de Iniciação Tecnológica (PIBITI)"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/3881-pibiti-e-pibitivol",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/22706-bolsistas-ativos",
+      "texto": "Bolsista Ativos"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/21340-orientacoes-aos-avaliadores-ad-hoc",
+      "texto": "Avaliador Ad hoc"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/21221-orientacoes-aos-orientadores-e-discentes-pibiti",
+      "texto": "Orientador/Discente"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "SisGen"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/21552-atualizacao",
+      "texto": "ATUALIZAÇÃO"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/21426-apresentacao",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/21324-definicoes-importantes",
+      "texto": "Definições Importantes"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/21319-autorizacao-previa-para-acesso-ou-remessa-de-amostras",
+      "texto": "Autorização Prévia para Acesso ou Remessa de Amostras"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/21331-nao-e-considerado-patrimonio-genetico",
+      "texto": "Não é Considerado Patrimônio Genético"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/21418-envio-e-remessa-de-amostras",
+      "texto": "Envio e Remessa de Amostras"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/21332-materiais-para-consulta",
+      "texto": "Materiais para consulta"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "Comissões"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/3883-compitec",
+      "texto": "COMPITEC"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/3882-compibiti",
+      "texto": "COMPIBITI"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "Programas de Inovação - AGITTE"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/29041-inoveedu",
+      "texto": "INOVEEDU"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/31754-inova-tcc",
+      "texto": "INOVA TCC"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/31755-ipo-inova-pos",
+      "texto": "INOVA PÓS - IPO"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/31752-minha-patente-ufs",
+      "texto": "Minha Patente UFS"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/22676-mai-dai-ufs",
+      "texto": "MAI/DAI UFS"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/31753-pics-ufs",
+      "texto": "PICS UFS"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/29385-socialize-se",
+      "texto": "SOCIALIZE-SE"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "Nossos Eventos"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/33231-eidti-2026",
+      "texto": "EIDTI 2026"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/32023-eidti-2025",
+      "texto": "EIDTI 2025"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/30687-eidti-2024",
+      "texto": "EIDTI 2024"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/29029-eidti-2023",
+      "texto": "EIDTI 2023"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/26392-eidti-2022",
+      "texto": "EIDTI 2022"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/23492-eidti-2021",
+      "texto": "EIDTI 2021"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/22317-eidti-2020",
+      "texto": "EIDTI 2020"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/21739-eidti-2019",
+      "texto": "EIDTI 2019"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/21337-eidti-2018",
+      "texto": "EIDTI 2018"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/20841-eidti-2017",
+      "texto": "EIDTI 2017"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/20090-eidti-2016",
+      "texto": "EIDTI 2016"
+    },
+    {
+      "href": "http://cintec.ufs.br/pagina/17540",
+      "texto": "EIDTI 2015"
+    },
+    {
+      "href": "http://cinttec.ufs.br/pagina/24989-editais-externos",
+      "texto": "Editais Externos"
+    },
+    {
+      "href": "https://cinttec.ufs.br/conteudos/editais",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://cinttec.ufs.br/conteudos/noticias",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://cinttec.ufs.br/conteudos/resultados",
+      "texto": "Resultados"
+    },
+    {
+      "href": "https://cinttec.ufs.br/agenda",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://agitteufs.wixsite.com/inovacao",
+      "texto": ""
+    },
+    {
+      "href": "http://www.inpi.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://agitteufs.wixsite.com/inovacao",
+      "texto": ""
+    },
+    {
+      "href": "https://www.instagram.com/agitte.se/",
+      "texto": "@agitte.se"
+    },
+    {
+      "href": "https://cinttec.wixsite.com/inovacao",
+      "texto": "https://cinttec.wixsite.com/inovacao"
+    },
+    {
+      "href": "https://www.youtube.com/@agittese",
+      "texto": "https://www.youtube.com/@agittese"
+    },
+    {
+      "href": "https://www.sigaa.ufs.br/",
+      "texto": "SIGAA - Acadêmico"
+    },
+    {
+      "href": "https://www.sipac.ufs.br/",
+      "texto": "SIPAC - Administrativo"
+    },
+    {
+      "href": "https://www.sigrh.ufs.br/",
+      "texto": "SIGRH - Recursos Humanos"
+    },
+    {
+      "href": "https://sei.ufs.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&acao_origem_externa=protocolo_pesquisar&id_orgao_acesso_externo=0",
+      "texto": "Consulta pública de processos"
+    },
+    {
+      "href": "http://sei.ufs.br/",
+      "texto": "Sei"
+    },
+    {
+      "href": "https://solicitacao.servicos.gov.br/processos/iniciar?codServico=13373",
+      "texto": "Protocolo GOV.BR"
+    },
+    {
+      "href": "http://www.ufs.br/uploads/page_attach/path/12061/RESOLUC__807_A__771_O_N__26-2020_CONEPE__1_.pdf",
+      "texto": "Acesso Remoto"
+    },
+    {
+      "href": "https://processosorganizacionais.ufs.br/",
+      "texto": "Procedimentos Organizacionais"
+    },
+    {
+      "href": "https://pdi.ufs.br/",
+      "texto": "PDI 2021-2025"
+    },
+    {
+      "href": "https://eagendas.cgu.gov.br/?_token=nakbpJ6WgfvuCWMbeLVOCT8fVb9v96XRdDKEHBuf&filtro_orgao=1113&filtro_cargo=REITOR+DA+FUNDACAO+UNIVERSIDADE+FEDERAL+DE+SERGIPE&filtro_servidor=#divcalendar",
+      "texto": "Agenda do Reitor"
+    },
+    {
+      "href": "https://eagendas.cgu.gov.br/?_token=3mAOz1yOmJ8Mw7tKczGAKXdq3NHVrxdjBjHYWp0k&filtro_orgao=1113&filtro_cargo=VICE-REITOR+DA+FUNDACAO+UNIVERSIDADE+FEDERAL+DE+SERGIPE&filtro_servidor=#divcalendar",
+      "texto": "Agenda do Vice-Reitor"
+    },
+    {
+      "href": "https://www.sipac.ufs.br/public/jsp/telefones/lista_linhas_telefonicas.jsf",
+      "texto": "Telefones"
+    },
+    {
+      "href": "http://goo.gl/Bf7M5C",
+      "texto": "Editais"
+    },
+    {
+      "href": "http://ascom.ufs.br/pagina/20167-apresentacao",
+      "texto": "Ascom"
+    },
+    {
+      "href": "http://sisu.ufs.br/",
+      "texto": "Sisu UFS"
+    },
+    {
+      "href": "https://cesad.ufs.br/",
+      "texto": "CESAD"
+    },
+    {
+      "href": "http://internacional.ufs.br/",
+      "texto": "Assuntos Internacionais"
+    },
+    {
+      "href": "http://comat.ufs.br/pagina/7483-coordenacao-de-recursos-materiais",
+      "texto": "Licitações"
+    },
+    {
+      "href": "https://www.sipac.ufs.br/public/ContratosPublic.do?aba=p-contratos&acao=156",
+      "texto": "Contratos"
+    },
+    {
+      "href": "http://ouvidoria.ufs.br/",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "http://eficienciaenergetica.ufs.br/conteudo/60584-eficiencia-energetica-na-ufs",
+      "texto": "Eficiência energética"
+    },
+    {
+      "href": "https://cinttec.ufs.br/conteudos/noticias",
+      "texto": "+ Notícias"
+    },
+    {
+      "href": "https://cinttec.ufs.br/conteudo/80247-ufs-lanca-chamada-interna-para-selecao-de-propostas-do-programa-mai-dai",
+      "texto": "UFS lança Chamada interna para seleção de propostas do Programa MAI/DAI"
+    },
+    {
+      "href": "https://cinttec.ufs.br/conteudo/80066-edital-comunicagitte-n-13-2026-agitte-posgrap-ufs",
+      "texto": "EDITAL COMUNICAGITTE Nº 13/2026 AGITTE/POSGRAP/UFS"
+    },
+    {
+      "href": "https://cinttec.ufs.br/conteudo/79949-edital-piemp-n-12-2026-agitte-posgrap-ufs",
+      "texto": "EDITAL PIEMP Nº 12/2026 AGITTE/POSGRAP/UFS"
+    },
+    {
+      "href": "https://cinttec.ufs.br/conteudo/79937-edital-pibiti-n-03-2026-agitte-posgrap-ufs",
+      "texto": "EDITAL PIBITI Nº 03/2026 AGITTE/POSGRAP/UFS"
+    },
+    {
+      "href": "https://cinttec.ufs.br/conteudo/79850-edital-piemp-n-12-2026-agitte-posgrap-ufs",
+      "texto": "EDITAL PIEMP Nº 12/2026 AGITTE/POSGRAP/UFS"
+    },
+    {
+      "href": "https://cinttec.ufs.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://webmail.ufs.br/",
+      "texto": "WEBMAIL"
+    },
+    {
+      "href": "https://cinttec.ufs.br/pagina/2167#",
+      "texto": "Topo do Site"
+    },
+    {
+      "href": "https://goo.gl/maps/E4vAQNy8w2P2",
+      "texto": "Localização"
+    },
+    {
+      "href": "https://goo.gl/maps/rRUwtAZvg3N2",
+      "texto": "Localização"
+    },
+    {
+      "href": "https://goo.gl/maps/Stmy7JqcHEy",
+      "texto": "Localização"
+    },
+    {
+      "href": "https://goo.gl/maps/5kHfGAuVMBy",
+      "texto": "Localização"
+    },
+    {
+      "href": "https://goo.gl/maps/SaRg6kXGngx",
+      "texto": "Localização"
+    },
+    {
+      "href": "https://goo.gl/maps/BJBHnKXxnRF2",
+      "texto": "Localização"
+    }
+  ],
+  "url_final": "https://cinttec.ufs.br/pagina/2167",
+  "erro": null
+}

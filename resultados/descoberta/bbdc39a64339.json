@@ -1,0 +1,1647 @@
+{
+  "url": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/",
+  "ancoras": [
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#conteudo",
+      "texto": "IR PARA O CONTEÚDO"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "GOVBR"
+    },
+    {
+      "href": "http://www.saude.gov.br/coronavirus",
+      "texto": "CORONAVÍRUS (COVID-19)"
+    },
+    {
+      "href": "http://www.acessoainformacao.gov.br/",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "PARTICIPE"
+    },
+    {
+      "href": "http://www4.planalto.gov.br/legislacao/",
+      "texto": "LEGISLAÇÃO"
+    },
+    {
+      "href": "javascript:toggleOrgaosGoverno();",
+      "texto": "ÓRGÃOS DO GOVERNO"
+    },
+    {
+      "href": "javascript:scrollBarra();",
+      "texto": "Navegar para direita"
+    },
+    {
+      "href": "http://www.casacivil.gov.br/",
+      "texto": "Casa Civil"
+    },
+    {
+      "href": "http://www.justica.gov.br/",
+      "texto": "Ministério da Justiça e Segurança Pública"
+    },
+    {
+      "href": "https://www.defesa.gov.br/",
+      "texto": "Ministério da Defesa"
+    },
+    {
+      "href": "http://www.itamaraty.gov.br/",
+      "texto": "Ministério das Relações Exteriores"
+    },
+    {
+      "href": "http://www.economia.gov.br/",
+      "texto": "Ministério da Economia"
+    },
+    {
+      "href": "http://www.infraestrutura.gov.br/",
+      "texto": "Ministério da Infraestrutura"
+    },
+    {
+      "href": "http://www.agricultura.gov.br/",
+      "texto": "Ministério da Agricultura, Pecuária e Abastecimento"
+    },
+    {
+      "href": "http://www.mec.gov.br/",
+      "texto": "Ministério da Educação"
+    },
+    {
+      "href": "http://cidadania.gov.br/",
+      "texto": "Ministério da Cidadania"
+    },
+    {
+      "href": "http://saude.gov.br/",
+      "texto": "Ministério da Saúde"
+    },
+    {
+      "href": "http://www.mme.gov.br/",
+      "texto": "Ministério de Minas e Energia"
+    },
+    {
+      "href": "http://www.mctic.gov.br/",
+      "texto": "Ministério da Ciência, Tecnologia, Inovações e Comunicações"
+    },
+    {
+      "href": "http://www.mma.gov.br/",
+      "texto": "Ministério do Meio Ambiente"
+    },
+    {
+      "href": "http://www.turismo.gov.br/",
+      "texto": "Ministério do Turismo"
+    },
+    {
+      "href": "http://www.integracao.gov.br/",
+      "texto": "Ministério do Desenvolvimento Regional"
+    },
+    {
+      "href": "http://www.cgu.gov.br/",
+      "texto": "Controladoria-Geral da União"
+    },
+    {
+      "href": "http://www.mdh.gov.br/",
+      "texto": "Ministério da Mulher, da Família e dos Direitos Humanos"
+    },
+    {
+      "href": "http://www.secretariageral.gov.br/",
+      "texto": "Secretaria-Geral"
+    },
+    {
+      "href": "http://www.secretariadegoverno.gov.br/",
+      "texto": "Secretaria de Governo"
+    },
+    {
+      "href": "http://www.gsi.gov.br/",
+      "texto": "Gabinete de Segurança Institucional"
+    },
+    {
+      "href": "http://www.agu.gov.br/",
+      "texto": "Advocacia-Geral da União"
+    },
+    {
+      "href": "http://www.bcb.gov.br/",
+      "texto": "Banco Central do Brasil"
+    },
+    {
+      "href": "http://www.gov.br/planalto",
+      "texto": "Planalto"
+    },
+    {
+      "href": "http://ufms.br/",
+      "texto": "Universidade Federal de Mato Grosso do Sul"
+    },
+    {
+      "href": "http://sistemas.ufms.br/",
+      "texto": "Sistemas"
+    },
+    {
+      "href": "https://mail.google.com/a/ufms.br",
+      "texto": "Webmail"
+    },
+    {
+      "href": "javascript:;",
+      "texto": "Normal"
+    },
+    {
+      "href": "javascript:;",
+      "texto": "+"
+    },
+    {
+      "href": "javascript:;",
+      "texto": "-"
+    },
+    {
+      "href": "javascript:;",
+      "texto": "Alto contraste"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Portuguese"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "English"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Spanish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "French"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Italian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Afrikaans"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Albanian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Amharic"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Arabic"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Armenian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Azerbaijani"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Basque"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Belarusian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Bengali"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Bosnian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Bulgarian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Catalan"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Cebuano"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Chichewa"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Chinese (Simplified)"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Chinese (Traditional)"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Corsican"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Croatian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Czech"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Danish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Dutch"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Esperanto"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Estonian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Filipino"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Finnish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Frisian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Galician"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Georgian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "German"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Greek"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Gujarati"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Haitian Creole"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Hausa"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Hawaiian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Hebrew"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Hindi"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Hmong"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Hungarian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Icelandic"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Igbo"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Indonesian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Irish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Japanese"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Javanese"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Kannada"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Kazakh"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Khmer"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Korean"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Kurdish (Kurmanji)"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Kyrgyz"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Lao"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Latin"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Latvian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Lithuanian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Luxembourgish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Macedonian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Malagasy"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Malay"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Malayalam"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Maltese"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Maori"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Marathi"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Mongolian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Myanmar (Burmese)"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Nepali"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Norwegian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Pashto"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Persian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Polish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Punjabi"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Romanian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Russian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Samoan"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Scottish Gaelic"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Serbian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Sesotho"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Shona"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Sindhi"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Sinhala"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Slovak"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Slovenian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Somali"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Sundanese"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Swahili"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Swedish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Tajik"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Tamil"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Telugu"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Thai"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Turkish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Ukrainian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Urdu"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Uzbek"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Vietnamese"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Welsh"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Xhosa"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Yiddish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Yoruba"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Zulu"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Portuguese"
+    },
+    {
+      "href": "https://translate.google.com/",
+      "texto": "Tradutor"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#main-content",
+      "texto": "Ir para o conteúdo"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#area_nav",
+      "texto": "Ir para menu"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#s",
+      "texto": "Ir para a busca"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#footer_main",
+      "texto": "Ir para o rodapé"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/",
+      "texto": "Acessibilidade"
+    },
+    {
+      "href": "http://www.ufms.br/",
+      "texto": "Acessar o Site da UFMS"
+    },
+    {
+      "href": "https://aginova.ufms.br/",
+      "texto": "AGINOVA"
+    },
+    {
+      "href": "https://aginova.ufms.br/",
+      "texto": "Direção e Desenvolvimento"
+    },
+    {
+      "href": "https://aginova.ufms.br/direcao/",
+      "texto": "Direção"
+    },
+    {
+      "href": "https://aginova.ufms.br/agenda-direcao/",
+      "texto": "Agenda Direção"
+    },
+    {
+      "href": "https://aginova.ufms.br/files/2026/03/PDU-2025-2030-AGINOVA-v.1.0.pdf",
+      "texto": "PDU 2025 – 2030"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/avaliacao-anual-da-politica-institucional-de-inovacao/",
+      "texto": "Avaliação Anual da Política Institucional de Inovação"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/aginova-em-numeros/",
+      "texto": "Aginova em números"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/historico-da-aginova/",
+      "texto": "Histórico"
+    },
+    {
+      "href": "https://aginova.ufms.br/oportunidades-aginova-2026/",
+      "texto": "Oportunidades"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/",
+      "texto": "Estrutura Organizacional"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/relacoes-internacionais/apresentacao/",
+      "texto": "Secretaria de Desenvolvimento da Inovação – SEDESI"
+    },
+    {
+      "href": "https://pime.ufms.br/",
+      "texto": "HUB Pantanal Inovação e Modelagem Empreendedora"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/",
+      "texto": "Secretaria de Empreendedorismo e Inovação – SEEMP"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/convenios-e-parcerias/sobre-a-secretaria-de-parcerias/",
+      "texto": "Secretaria de Parcerias de Ciência, Tecnologia e Inovação – SEPCTI"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/",
+      "texto": "Secretaria de Propriedade Intelectual e Transferência de Tecnologia – SEPITT"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/",
+      "texto": "Núcleo de Inovação Tecnológica – NIT"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/competencias/inovacao/",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Capacitação em Inovação"
+    },
+    {
+      "href": "https://aginova.ufms.br/files/2026/07/Anexo_-_Programa_Inovacao_UFMS_2026_Atualizado.pdf",
+      "texto": "Detalhamento da Capacitação e das Etapas"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/",
+      "texto": "Solicitações"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/comunicacao-de-invencao/",
+      "texto": "Comunicação de Invenção"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/solicitacao-para-registro-de-marca/",
+      "texto": "Solicitação para Registro de Marca"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/solicitacao-registro-de-software/",
+      "texto": "Solicitação para Registro de Software"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/ajuste-de-cotitularidade-em-propriedade-intelectual/",
+      "texto": "Ajuste de cotitularidade em propriedade Intelectual"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/acordo-de-confidencialidade/",
+      "texto": "Acordo de Confidencialidade"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/contrato-de-transferencia-de-tecnologia/",
+      "texto": "Contrato de Transferência de Tecnologia"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/vitrine-tecnologica/",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/portfolio-de-patentes/",
+      "texto": "Portfólio de Patentes"
+    },
+    {
+      "href": "https://aginova.ufms.br/portifolio-de-softwares-registrados/",
+      "texto": "Portfólio de Softwares Registrados"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/marcas-registradas/",
+      "texto": "Marcas Registradas"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/guia-pi/",
+      "texto": "Guia de Propriedade Intelectual"
+    },
+    {
+      "href": "https://aginova.ufms.br/propriedade-intelectual-numeros/",
+      "texto": "Propriedade Intelectual em números"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/legislacao-ufms/",
+      "texto": "Legislação e Regulamentos"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/competencias/empreendedorismo/",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://ufmsjr.ufms.br/",
+      "texto": "Empresas Juniores"
+    },
+    {
+      "href": "https://ufmsjr.ufms.br/pagina-inicial/desafio-ufms-sustentavel/",
+      "texto": "Desafio UFMS Sustentável"
+    },
+    {
+      "href": "https://aginova.ufms.br/times-enactus/",
+      "texto": "Times Enactus"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/educacao-empreendedora/",
+      "texto": "Educação Empreendedora"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/editais-vigentes-empreendedorismo/",
+      "texto": "Editais Vigentes"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/editais-encerrados-empreendedorismo/",
+      "texto": "Editais Encerrados"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/legislacao-e-regulamentos/",
+      "texto": "Legislação e Regulamentos"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/redes-e-associacoes/",
+      "texto": "Redes e Associações"
+    },
+    {
+      "href": "https://aginova.ufms.br/incubacao/",
+      "texto": "Incubação"
+    },
+    {
+      "href": "https://pime.ufms.br/",
+      "texto": "Hub Pantanal Inovação e Modelagem Empreendedora – PIME"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/competencias/parcerias/",
+      "texto": "Parcerias"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/convenios-e-parcerias/parcerias-consulta/",
+      "texto": "Painel de Consulta"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/convenios-e-parcerias/procedimentos-para-formalizacao-de-parcerias/",
+      "texto": "Procedimentos para formalização"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/convenios-e-parcerias/contato-para-novas-parcerias/",
+      "texto": "Contato para novas parcerias"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/convenios-e-parcerias/legislacao-e-regulamentos/",
+      "texto": "Legislação e Regulamentos"
+    },
+    {
+      "href": "https://aginova.ufms.br/parque-tecnologico-ufms-tech/",
+      "texto": "Parque Tecnológico"
+    },
+    {
+      "href": "https://aginova.ufms.br/contato/",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://aginova.ufms.br/",
+      "texto": "Direção e Desenvolvimento"
+    },
+    {
+      "href": "https://aginova.ufms.br/direcao/",
+      "texto": "Direção"
+    },
+    {
+      "href": "https://aginova.ufms.br/agenda-direcao/",
+      "texto": "Agenda Direção"
+    },
+    {
+      "href": "https://aginova.ufms.br/files/2026/03/PDU-2025-2030-AGINOVA-v.1.0.pdf",
+      "texto": "PDU 2025 – 2030"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/avaliacao-anual-da-politica-institucional-de-inovacao/",
+      "texto": "Avaliação Anual da Política Institucional de Inovação"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/aginova-em-numeros/",
+      "texto": "Aginova em números"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/historico-da-aginova/",
+      "texto": "Histórico"
+    },
+    {
+      "href": "https://aginova.ufms.br/oportunidades-aginova-2026/",
+      "texto": "Oportunidades"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/",
+      "texto": "Estrutura Organizacional"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/relacoes-internacionais/apresentacao/",
+      "texto": "Secretaria de Desenvolvimento da Inovação – SEDESI"
+    },
+    {
+      "href": "https://pime.ufms.br/",
+      "texto": "HUB Pantanal Inovação e Modelagem Empreendedora"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/",
+      "texto": "Secretaria de Empreendedorismo e Inovação – SEEMP"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/convenios-e-parcerias/sobre-a-secretaria-de-parcerias/",
+      "texto": "Secretaria de Parcerias de Ciência, Tecnologia e Inovação – SEPCTI"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/",
+      "texto": "Secretaria de Propriedade Intelectual e Transferência de Tecnologia – SEPITT"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/",
+      "texto": "Núcleo de Inovação Tecnológica – NIT"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/competencias/inovacao/",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Capacitação em Inovação"
+    },
+    {
+      "href": "https://aginova.ufms.br/files/2026/07/Anexo_-_Programa_Inovacao_UFMS_2026_Atualizado.pdf",
+      "texto": "Detalhamento da Capacitação e das Etapas"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/",
+      "texto": "Solicitações"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/comunicacao-de-invencao/",
+      "texto": "Comunicação de Invenção"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/solicitacao-para-registro-de-marca/",
+      "texto": "Solicitação para Registro de Marca"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/solicitacao-registro-de-software/",
+      "texto": "Solicitação para Registro de Software"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/ajuste-de-cotitularidade-em-propriedade-intelectual/",
+      "texto": "Ajuste de cotitularidade em propriedade Intelectual"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/acordo-de-confidencialidade/",
+      "texto": "Acordo de Confidencialidade"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/contrato-de-transferencia-de-tecnologia/",
+      "texto": "Contrato de Transferência de Tecnologia"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/vitrine-tecnologica/",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/portfolio-de-patentes/",
+      "texto": "Portfólio de Patentes"
+    },
+    {
+      "href": "https://aginova.ufms.br/portifolio-de-softwares-registrados/",
+      "texto": "Portfólio de Softwares Registrados"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/marcas-registradas/",
+      "texto": "Marcas Registradas"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/guia-pi/",
+      "texto": "Guia de Propriedade Intelectual"
+    },
+    {
+      "href": "https://aginova.ufms.br/propriedade-intelectual-numeros/",
+      "texto": "Propriedade Intelectual em números"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/legislacao-ufms/",
+      "texto": "Legislação e Regulamentos"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/competencias/empreendedorismo/",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://ufmsjr.ufms.br/",
+      "texto": "Empresas Juniores"
+    },
+    {
+      "href": "https://ufmsjr.ufms.br/pagina-inicial/desafio-ufms-sustentavel/",
+      "texto": "Desafio UFMS Sustentável"
+    },
+    {
+      "href": "https://aginova.ufms.br/times-enactus/",
+      "texto": "Times Enactus"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/educacao-empreendedora/",
+      "texto": "Educação Empreendedora"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/editais-vigentes-empreendedorismo/",
+      "texto": "Editais Vigentes"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/editais-encerrados-empreendedorismo/",
+      "texto": "Editais Encerrados"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/legislacao-e-regulamentos/",
+      "texto": "Legislação e Regulamentos"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/redes-e-associacoes/",
+      "texto": "Redes e Associações"
+    },
+    {
+      "href": "https://aginova.ufms.br/incubacao/",
+      "texto": "Incubação"
+    },
+    {
+      "href": "https://pime.ufms.br/",
+      "texto": "Hub Pantanal Inovação e Modelagem Empreendedora – PIME"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/competencias/parcerias/",
+      "texto": "Parcerias"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/convenios-e-parcerias/parcerias-consulta/",
+      "texto": "Painel de Consulta"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/convenios-e-parcerias/procedimentos-para-formalizacao-de-parcerias/",
+      "texto": "Procedimentos para formalização"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/convenios-e-parcerias/contato-para-novas-parcerias/",
+      "texto": "Contato para novas parcerias"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/convenios-e-parcerias/legislacao-e-regulamentos/",
+      "texto": "Legislação e Regulamentos"
+    },
+    {
+      "href": "https://aginova.ufms.br/parque-tecnologico-ufms-tech/",
+      "texto": "Parque Tecnológico"
+    },
+    {
+      "href": "https://aginova.ufms.br/contato/",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://aginova.ufms.br/",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/",
+      "texto": "AGINOVA"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/",
+      "texto": "Unidades"
+    },
+    {
+      "href": "javascript:;",
+      "texto": "Secretaria de Propriedade Intelectual e Transferência de Tecnologia"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/convenios-e-parcerias/sobre-a-secretaria-de-parcerias/",
+      "texto": "Secretaria de Parcerias de Ciência, Tecnologia e Inovação"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/empreendedorismo-e-inovacao/",
+      "texto": "Secretaria de Empreendedorismo"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/relacoes-internacionais/apresentacao/",
+      "texto": "Secretaria de Desenvolvimento da Inovação"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/",
+      "texto": "» Secretaria de Propriedade Intelectual e Transferência de Tecnologia"
+    },
+    {
+      "href": "https://pime.ufms.br/",
+      "texto": "HUB Pantanal Inovação e Modelagem Empreendedora"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/comunicacao-de-invencao/",
+      "texto": "Comunicação de Invenção (Patente)"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/solicitacao-registro-de-software/",
+      "texto": "Solicitação Registro de Software"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/solicitacao-para-registro-de-marca/",
+      "texto": "Solicitação Registro de Marca"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/portfolio-de-patentes/",
+      "texto": "Portfólio de Patentes"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/portfolio-de-programa-de-software/",
+      "texto": "Portfólio de Software"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/marcas-registradas/",
+      "texto": "Marcas Registradas"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Portuguese"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "English"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Spanish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "French"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Italian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Afrikaans"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Albanian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Amharic"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Arabic"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Armenian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Azerbaijani"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Basque"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Belarusian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Bengali"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Bosnian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Bulgarian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Catalan"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Cebuano"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Chichewa"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Chinese (Simplified)"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Chinese (Traditional)"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Corsican"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Croatian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Czech"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Danish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Dutch"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Esperanto"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Estonian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Filipino"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Finnish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Frisian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Galician"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Georgian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "German"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Greek"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Gujarati"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Haitian Creole"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Hausa"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Hawaiian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Hebrew"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Hindi"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Hmong"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Hungarian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Icelandic"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Igbo"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Indonesian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Irish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Japanese"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Javanese"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Kannada"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Kazakh"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Khmer"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Korean"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Kurdish (Kurmanji)"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Kyrgyz"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Lao"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Latin"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Latvian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Lithuanian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Luxembourgish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Macedonian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Malagasy"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Malay"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Malayalam"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Maltese"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Maori"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Marathi"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Mongolian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Myanmar (Burmese)"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Nepali"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Norwegian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Pashto"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Persian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Polish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Punjabi"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Romanian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Russian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Samoan"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Scottish Gaelic"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Serbian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Sesotho"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Shona"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Sindhi"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Sinhala"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Slovak"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Slovenian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Somali"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Sundanese"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Swahili"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Swedish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Tajik"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Tamil"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Telugu"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Thai"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Turkish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Ukrainian"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Urdu"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Uzbek"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Vietnamese"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Welsh"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Xhosa"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Yiddish"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Yoruba"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Zulu"
+    },
+    {
+      "href": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/#",
+      "texto": "Portuguese"
+    },
+    {
+      "href": "https://proaes.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://prograd.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://propp.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://proplan.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://progep.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://proadi.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://proece.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://agetic.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://aginova.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://agead.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://diavi.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://agecom.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufmsjr.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://pime.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://projele.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://integra.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.finep.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.mctic.gov.br/portal",
+      "texto": ""
+    },
+    {
+      "href": "http://inova.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.cnpq.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.inpi.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.capes.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://anprotec.org.br/site/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.sebrae.com.br/sites/PortalSebrae/ufs/ms?codUf=13",
+      "texto": ""
+    },
+    {
+      "href": "https://falabr.cgu.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://faubai.org.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.gcub.org.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://zicosuruniversitario.com/",
+      "texto": ""
+    },
+    {
+      "href": "https://zicosur.co/",
+      "texto": ""
+    },
+    {
+      "href": "https://portal.uems.br/unirila/",
+      "texto": ""
+    },
+    {
+      "href": "https://aiesad.org/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.acnur.org/portugues/catedra-sergio-vieira-de-mello/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://sistemas.ufms.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://sistemas.ufms.br/index.php?page=telefones",
+      "texto": ""
+    },
+    {
+      "href": "https://falabr.cgu.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufms.br/universidade/localizacao/",
+      "texto": ""
+    },
+    {
+      "href": "https://falabr.cgu.gov.br/",
+      "texto": "Fala.BR – Plataforma Integrada de Ouvidoria e Acesso à Informação"
+    },
+    {
+      "href": "http://www.agetic.ufms.br/",
+      "texto": "Agência de Tecnologia da Informação e Comunicação"
+    }
+  ],
+  "url_final": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/",
+  "erro": null
+}

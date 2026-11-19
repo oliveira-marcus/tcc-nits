@@ -1,0 +1,31 @@
+{
+  "url": "https://prpi.ufj.edu.br/vitrine-tecnologica/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:43:49",
+  "execucoes": [
+    {
+      "performance": 85,
+      "acessibilidade": 87,
+      "boas_praticas": 69,
+      "seo": 85,
+      "lcp_ms": 1742.1422799999998,
+      "cls": 0.003980141737495607,
+      "tbt_ms": 17,
+      "versao": "13.6.0",
+      "tempo_s": 19.09
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 19.09,
+  "performance": 85,
+  "acessibilidade": 87,
+  "boas_praticas": 69,
+  "seo": 85,
+  "lcp_ms": 1742.1422799999998,
+  "cls": 0.003980141737495607,
+  "tbt_ms": 17,
+  "universidade": "Universidade Federal de Jataí",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

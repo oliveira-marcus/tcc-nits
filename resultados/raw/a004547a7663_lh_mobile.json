@@ -1,0 +1,31 @@
+{
+  "url": "http://cinttec.ufs.br/pagina/33144-vitrine-tecnologica-da-ufs-muraltech",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:49:11",
+  "execucoes": [
+    {
+      "performance": 99,
+      "acessibilidade": 84,
+      "boas_praticas": 74,
+      "seo": 83,
+      "lcp_ms": 1665.8115,
+      "cls": 0,
+      "tbt_ms": 54.5,
+      "versao": "13.6.0",
+      "tempo_s": 11.43
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.43,
+  "performance": 99,
+  "acessibilidade": 84,
+  "boas_praticas": 74,
+  "seo": 83,
+  "lcp_ms": 1665.8115,
+  "cls": 0,
+  "tbt_ms": 54.5,
+  "universidade": "Universidade Federal de Sergipe",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

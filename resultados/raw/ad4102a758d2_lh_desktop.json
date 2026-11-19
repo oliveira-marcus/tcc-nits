@@ -1,0 +1,31 @@
+{
+  "url": "https://www.uft.edu.br/inovacao/portfolio-de-patentes",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:03:09",
+  "execucoes": [
+    {
+      "performance": 29,
+      "acessibilidade": 82,
+      "boas_praticas": 73,
+      "seo": 77,
+      "lcp_ms": 9018.048999999999,
+      "cls": 1.088839316620421,
+      "tbt_ms": 141,
+      "versao": "13.6.0",
+      "tempo_s": 16.22
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 16.22,
+  "performance": 29,
+  "acessibilidade": 82,
+  "boas_praticas": 73,
+  "seo": 77,
+  "lcp_ms": 9018.048999999999,
+  "cls": 1.088839316620421,
+  "tbt_ms": 141,
+  "universidade": "Universidade Federal do Tocantins",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://www.unirio.br/propgpi/dit/propriedade-intelectual",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T07:31:14",
+  "execucoes": [
+    {
+      "performance": 99,
+      "acessibilidade": 79,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 770.67,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.47
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 10.47,
+  "performance": 99,
+  "acessibilidade": 79,
+  "boas_praticas": 96,
+  "seo": 85,
+  "lcp_ms": 770.67,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Estado do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

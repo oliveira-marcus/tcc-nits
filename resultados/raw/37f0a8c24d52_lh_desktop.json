@@ -1,0 +1,53 @@
+{
+  "url": "https://www2.ufjf.br/critt/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:10:28",
+  "execucoes": [
+    {
+      "performance": 93,
+      "acessibilidade": 88,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 1238.0249999999999,
+      "cls": 0.04721563586844438,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.58
+    },
+    {
+      "performance": 93,
+      "acessibilidade": 88,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 1239.936,
+      "cls": 0.04721563586844438,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.52
+    },
+    {
+      "performance": 93,
+      "acessibilidade": 88,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 1242.8350000000003,
+      "cls": 0.04721563586844438,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.49
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 37.59,
+  "performance": 93,
+  "acessibilidade": 88,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 1239.936,
+  "cls": 0.04721563586844438,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Juiz de Fora",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

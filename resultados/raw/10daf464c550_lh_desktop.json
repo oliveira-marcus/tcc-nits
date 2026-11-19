@@ -1,0 +1,31 @@
+{
+  "url": "https://sites.unipampa.edu.br/nit/vitrine/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:59:50",
+  "execucoes": [
+    {
+      "performance": 87,
+      "acessibilidade": 89,
+      "boas_praticas": 88,
+      "seo": 83,
+      "lcp_ms": 1471.0545,
+      "cls": 0.17208621204876884,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.95
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.95,
+  "performance": 87,
+  "acessibilidade": 89,
+  "boas_praticas": 88,
+  "seo": 83,
+  "lcp_ms": 1471.0545,
+  "cls": 0.17208621204876884,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Pampa",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

@@ -1,0 +1,364 @@
+{
+  "url": "https://ufpi.br/patentes-nintec",
+  "coletado_em": "2026-11-13T04:36:15",
+  "tempos_s": {
+    "seguranca": 1.2,
+    "carregamento": 18.41,
+    "axe": 0.25,
+    "links": 11.25,
+    "total_base": 31.11
+  },
+  "seguranca": {
+    "url_final": "https://ufpi.br/patentes-nintec",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": false,
+    "cert_expira_em": null,
+    "cert_erro": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)",
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-hidden-focus",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "ARIA hidden element must not be focusable or contain focusable elements",
+      "elementos": 3
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 18
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 28,
+  "links": {
+    "links_unicos": 85,
+    "links_testados": 60,
+    "links_quebrados": 51,
+    "detalhe_quebrados": [
+      {
+        "link": "https://ufpi.br/patentes-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/acesso-a-informacao",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/conecta",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sipac.ufpi.br/public/jsp/portal.jsf",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.gov.br/governodigital/pt-br/acessibilidade-digital",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufpi.br/nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/quem-somos-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/equipe-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/contato-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/marcas-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/programas-computador-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/cultivar-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/desenho-industrial-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/formularios-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/legislacao-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/politica-pi-na-ufpi-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/links-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/palestras-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/oquee-incubadora-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/tipos-de-incubadoras-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/conheca-a-ej-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/ej-na-ufpi-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/servicos-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/processo-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/formularios-valoracao-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/documentos-valoracao-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/portfolio-de-tecnologias-nintec",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.facebook.com/ufpioficial",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/Dados%20dos%20Inventores_alt.doc",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/Formulario%20Relatorio%20Descritivo_15_12_25.doc",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/Desenhos.doc",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/Formulario%20Reivindicaes.doc",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/Formulario%20Resumo.doc",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/Alt_Requerimento%204%203.doc",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/declarao%20de%20livre%20vontade.doc",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/Declarao%20de%20perodo%20de%20graa.doc",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/Formulario%20Relatorio%20Descritivo%20modelo%20de%20utilidade.doc",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/TERMO%20DE%20CINCIA.docx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/Dados%20dos%20Titulares.docx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/Quadro%20Geral%20de%20Unidades%20de%20Medida%20no%20Brasil.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/Lei%20n%2011.196.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/Comunicados2800-2.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufpi.br/images/Nintec/OPERADORESLgicos_MduloBsicoComplementarII_Tutorialdebusca_ago2023.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://ufpi.br/parfor/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://ufpi.br/pibid",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://www.leg.ufpi.br/prodocencia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://leg.ufpi.br/lapetro/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://ufpi.br/desconecta.php",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://leg2.ufpi.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://ufpi.br/ensino",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Piauí",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

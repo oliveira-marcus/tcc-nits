@@ -1,0 +1,31 @@
+{
+  "url": "https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=74&Itemid=132",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T05:46:31",
+  "execucoes": [
+    {
+      "performance": 82,
+      "acessibilidade": 75,
+      "boas_praticas": 65,
+      "seo": 83,
+      "lcp_ms": 4588.909,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.55
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.55,
+  "performance": 82,
+  "acessibilidade": 75,
+  "boas_praticas": 65,
+  "seo": 83,
+  "lcp_ms": 4588.909,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal Rural da Amazônia",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

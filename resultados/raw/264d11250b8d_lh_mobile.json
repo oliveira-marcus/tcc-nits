@@ -1,0 +1,31 @@
+{
+  "url": "https://institucional.ufrrj.br/nit/resolucoes/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:29:45",
+  "execucoes": [
+    {
+      "performance": 74,
+      "acessibilidade": 78,
+      "boas_praticas": 46,
+      "seo": 100,
+      "lcp_ms": 5550.152499999998,
+      "cls": 0,
+      "tbt_ms": 45.02099999999973,
+      "versao": "13.6.0",
+      "tempo_s": 14.08
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 14.08,
+  "performance": 74,
+  "acessibilidade": 78,
+  "boas_praticas": 46,
+  "seo": 100,
+  "lcp_ms": 5550.152499999998,
+  "cls": 0,
+  "tbt_ms": 45.02099999999973,
+  "universidade": "Universidade Federal Rural do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

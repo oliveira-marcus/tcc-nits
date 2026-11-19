@@ -1,0 +1,31 @@
+{
+  "url": "https://inovacao.ufrj.br/propriedade-intelectual/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:24:12",
+  "execucoes": [
+    {
+      "performance": 58,
+      "acessibilidade": 78,
+      "boas_praticas": 73,
+      "seo": 92,
+      "lcp_ms": 10504.138999999996,
+      "cls": 0,
+      "tbt_ms": 65.5,
+      "versao": "13.6.0",
+      "tempo_s": 15.15
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 15.15,
+  "performance": 58,
+  "acessibilidade": 78,
+  "boas_praticas": 73,
+  "seo": 92,
+  "lcp_ms": 10504.138999999996,
+  "cls": 0,
+  "tbt_ms": 65.5,
+  "universidade": "Universidade Federal do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

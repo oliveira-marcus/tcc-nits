@@ -1,0 +1,31 @@
+{
+  "url": "https://inovacao.ufrj.br/vitrine/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T07:23:09",
+  "execucoes": [
+    {
+      "performance": 75,
+      "acessibilidade": 85,
+      "boas_praticas": 73,
+      "seo": 92,
+      "lcp_ms": 2473.584500000001,
+      "cls": 0.005800882786667275,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 17.72
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 17.72,
+  "performance": 75,
+  "acessibilidade": 85,
+  "boas_praticas": 73,
+  "seo": 92,
+  "lcp_ms": 2473.584500000001,
+  "cls": 0.005800882786667275,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://site.unifesp.br/agits/vitrine-tecnologica/tecnologias-ativas",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T08:08:48",
+  "execucoes": [
+    {
+      "performance": 74,
+      "acessibilidade": 85,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 3626.9179999999997,
+      "cls": 0,
+      "tbt_ms": 274,
+      "versao": "13.6.0",
+      "tempo_s": 12.27
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.27,
+  "performance": 74,
+  "acessibilidade": 85,
+  "boas_praticas": 96,
+  "seo": 83,
+  "lcp_ms": 3626.9179999999997,
+  "cls": 0,
+  "tbt_ms": 274,
+  "universidade": "Universidade Federal de São Paulo",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

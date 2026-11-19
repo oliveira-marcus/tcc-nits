@@ -1,0 +1,31 @@
+{
+  "url": "https://ufpr.br/prpi/legislacao-transparencia/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T08:14:13",
+  "execucoes": [
+    {
+      "performance": 61,
+      "acessibilidade": 81,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 12438.135519999998,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.75
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.75,
+  "performance": 61,
+  "acessibilidade": 81,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 12438.135519999998,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Paraná",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

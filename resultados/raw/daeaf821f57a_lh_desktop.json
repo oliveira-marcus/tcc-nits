@@ -1,0 +1,31 @@
+{
+  "url": "https://propp.ufu.br/agencia-intelecto/vitrine-tecnologica",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:59:13",
+  "execucoes": [
+    {
+      "performance": 76,
+      "acessibilidade": 84,
+      "boas_praticas": 65,
+      "seo": 85,
+      "lcp_ms": 2377.288,
+      "cls": 0.009491809988739273,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.99
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.99,
+  "performance": 76,
+  "acessibilidade": 84,
+  "boas_praticas": 65,
+  "seo": 85,
+  "lcp_ms": 2377.288,
+  "cls": 0.009491809988739273,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Uberlândia",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

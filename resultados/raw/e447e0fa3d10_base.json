@@ -1,0 +1,60 @@
+{
+  "url": "https://wp.ufpel.edu.br/epitte/draft/",
+  "coletado_em": "2026-11-13T08:44:08",
+  "tempos_s": {
+    "seguranca": 0.88,
+    "carregamento": 2.88,
+    "axe": 0.3,
+    "links": 4.29,
+    "total_base": 8.35
+  },
+  "seguranca": {
+    "url_final": "https://wp.ufpel.edu.br/epitte/draft/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-18",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 3
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 25,
+  "links": {
+    "links_unicos": 34,
+    "links_testados": 34,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal de Pelotas",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

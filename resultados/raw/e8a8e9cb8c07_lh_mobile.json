@@ -1,0 +1,31 @@
+{
+  "url": "http://institucional.ufrrj.br/nit/contato",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:29:04",
+  "execucoes": [
+    {
+      "performance": 70,
+      "acessibilidade": 78,
+      "boas_praticas": 48,
+      "seo": 100,
+      "lcp_ms": 5908.98,
+      "cls": 0,
+      "tbt_ms": 44.29100000000017,
+      "versao": "13.6.0",
+      "tempo_s": 14.83
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 14.83,
+  "performance": 70,
+  "acessibilidade": 78,
+  "boas_praticas": 48,
+  "seo": 100,
+  "lcp_ms": 5908.98,
+  "cls": 0,
+  "tbt_ms": 44.29100000000017,
+  "universidade": "Universidade Federal Rural do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

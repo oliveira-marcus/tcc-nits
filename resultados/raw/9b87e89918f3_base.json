@@ -1,0 +1,59 @@
+{
+  "url": "https://nitt.ufcg.edu.br/nosso-portfolio/",
+  "coletado_em": "2026-11-13T04:04:24",
+  "tempos_s": {
+    "seguranca": 1.17,
+    "carregamento": 2.65,
+    "axe": 0.35,
+    "links": 0.95,
+    "total_base": 5.12
+  },
+  "seguranca": {
+    "url_final": "https://nitt.ufcg.edu.br/nosso-portfolio/",
+    "https_final": true,
+    "http_redireciona_https": false,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-07",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 7
+    },
+    {
+      "regra": "nested-interactive",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Interactive controls must not be nested",
+      "elementos": 3
+    }
+  ],
+  "axe_incompletos": 0,
+  "axe_regras_aprovadas": 30,
+  "links": {
+    "links_unicos": 12,
+    "links_testados": 12,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal de Campina Grande",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

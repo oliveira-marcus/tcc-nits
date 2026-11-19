@@ -1,0 +1,615 @@
+{
+  "url": "https://ufcinova.ufc.br/pt",
+  "ancoras": [
+    {
+      "href": "https://ufcinova.ufc.br/pt#content",
+      "texto": "Ir para o conteúdo"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#header",
+      "texto": "Ir para o menu"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#footer",
+      "texto": "Ir para o rodapé"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#s",
+      "texto": "Ir para a busca"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Painel"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Configurações"
+    },
+    {
+      "href": "https://www.ufc.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufc.br/quem-somos",
+      "texto": "QUEM SOMOS"
+    },
+    {
+      "href": "https://www.ufc.br/reitoria",
+      "texto": "REITORIA"
+    },
+    {
+      "href": "https://www.ufc.br/administrativo",
+      "texto": "ADMINISTRATIVO"
+    },
+    {
+      "href": "https://www.ufc.br/unidades-academicas",
+      "texto": "UNIDADES ACADÊMICAS"
+    },
+    {
+      "href": "https://www.ufc.br/sistemas",
+      "texto": "SISTEMAS"
+    },
+    {
+      "href": "https://www.ufc.br/contatos",
+      "texto": "CONTATOS"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt",
+      "texto": "INÍCIO"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/noticias",
+      "texto": "NOTÍCIAS E EVENTOS"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/biblioteca",
+      "texto": "BIBLIOTECA"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/a-ufc-inova",
+      "texto": "A UFC INOVA"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "SERVIÇOS"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/servicos/parcerias-e-transferencia-de-tecnologia",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/servicos/propriedade-intelectual",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/servicos/empreendedorismo-na-ufc",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/servicos/parque-tecnologico",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/servicos/vitrines",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/editais-e-resultados",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/contatos",
+      "texto": "CONTATOS"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt",
+      "texto": "Voltar ao Início"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/noticias",
+      "texto": "Notícias e Eventos"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/biblioteca",
+      "texto": "Biblioteca"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/a-ufc-inova",
+      "texto": "A UFC Inova"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Serviços"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/contatos",
+      "texto": "Contatos"
+    },
+    {
+      "href": "https://www.ufc.br/quem-somos",
+      "texto": "QUEM SOMOS"
+    },
+    {
+      "href": "https://www.ufc.br/reitoria",
+      "texto": "REITORIA"
+    },
+    {
+      "href": "https://www.ufc.br/administrativo",
+      "texto": "ADMINISTRATIVO"
+    },
+    {
+      "href": "https://www.ufc.br/unidades-academicas",
+      "texto": "UNIDADES ACADÊMICAS"
+    },
+    {
+      "href": "https://www.ufc.br/sistemas",
+      "texto": "SISTEMAS"
+    },
+    {
+      "href": "https://www.ufc.br/contatos",
+      "texto": "CONTATOS"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt",
+      "texto": "Agência de Inovação da UFC"
+    },
+    {
+      "href": "https://ufcinforma.ufc.br/pt/noticias/professores-estudantes-e-tecnicos-administrativos-da-ufc-devem-participar-ate-11-de-dezembro",
+      "texto": "AVALIAÇÃO INSTITUCIONAL\nProfessores e alunos da graduação, pós-graduação e Casas de Cultura devem participar até 11 de dezembro"
+    },
+    {
+      "href": "https://ufcinforma.ufc.br/pt/noticias/ufc-conquista-primeiro-lugar-nas-categorias-universidade-empreendedora-e-professora-empreendedora-do-ceara-awards-2026",
+      "texto": "FEIRA DO CONHECIMENTO\nUFC conquista primeiro lugar nas categorias Universidade Empreendedora e Professora Empreendedora do Ceará Awards"
+    },
+    {
+      "href": "https://ufcinforma.ufc.br/pt/noticias/ufc-e-iab-ce-apresentam-diretrizes-e-fundamentos-para-selecao-do-projeto-arquitetonico-do-futuro-centro-de-artes-cultura-e-eventos",
+      "texto": "CONCURSO DE ARQUITETURA\nUFC e IAB-CE apresentam diretrizes e fundamentos para seleção do projeto arquitetônico do futuro Centro de Artes, Cultura e Eventos"
+    },
+    {
+      "href": "https://ufcinforma.ufc.br/pt/noticias/ufc-aprova-calendario-universitario-2027-semestre-letivo-20271-tera-inicio-no-dia-1o-de-marco",
+      "texto": "DECISÃO DO CEPE\nUFC aprova Calendário Universitário 2027; semestre letivo 2027.1 terá início no dia 1º de março"
+    },
+    {
+      "href": "https://ufcinforma.ufc.br/",
+      "texto": "Acesse outras notícias no site ufcinforma.ufc.br"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-empresa",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-empresa",
+      "texto": "EMPRESA"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-empresa",
+      "texto": "Colaboração público-privada que busca resultados."
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-servidorapesquisadora",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-servidorapesquisadora",
+      "texto": "SERVIDOR(A)/PESQUISADOR(A)"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-servidorapesquisadora",
+      "texto": "Clique e veja como a UFC Inova pode ajudar você!"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-estudante",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-estudante",
+      "texto": "ESTUDANTE"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-estudante",
+      "texto": "Veja como a Universidade pode colaborar com você."
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-empresa",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-empresa",
+      "texto": "Empresa\n                            Colaboração público-privada que busca resultados."
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-servidorapesquisadora",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-servidorapesquisadora",
+      "texto": "Servidor(a)/Pesquisador(a)\n                            Clique e veja como a UFC Inova pode ajudar você!"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-estudante",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/perfil-estudante",
+      "texto": "Estudante\n                            Veja como a Universidade pode colaborar com você."
+    },
+    {
+      "href": "https://vitrinetecnologicaufc.vercel.app/",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://vitrinetecnologicaufc.vercel.app/",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Vitrine de Startups"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Vitrine de Startups"
+    },
+    {
+      "href": "https://selinka.ufc.br/vitrines/laboratorios",
+      "texto": "Vitrine de Laboratórios"
+    },
+    {
+      "href": "https://selinka.ufc.br/vitrines/laboratorios",
+      "texto": "Vitrine de Laboratórios"
+    },
+    {
+      "href": "https://vitrinetecnologicaufc.vercel.app/",
+      "texto": ""
+    },
+    {
+      "href": "https://vitrinetecnologicaufc.vercel.app/",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Vitrine de Startups"
+    },
+    {
+      "href": "https://selinka.ufc.br/vitrines/laboratorios",
+      "texto": ""
+    },
+    {
+      "href": "https://selinka.ufc.br/vitrines/laboratorios",
+      "texto": "Vitrine de Laboratórios"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/noticias/a-ufc-inova-abre-selecao-para-bolsista-de-comunicacao",
+      "texto": "OPORTUNIDADE DE BOLSA\nA UFC Inova abre seleção para bolsista de Comunicação"
+    },
+    {
+      "href": "https://selinka.ufc.br/",
+      "texto": "Acessar SeLinka"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "IAs da UFC Inova"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "IAs da UFC Inova"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Cursos e Capacitações"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Cursos e Capacitações"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/biblioteca/guia-de-entendimento-e-notas-tecnicas",
+      "texto": "Guias e Manuais"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/biblioteca/guia-de-entendimento-e-notas-tecnicas",
+      "texto": "Guias e Manuais"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Empresas Juniores"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Empresas Juniores"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "UFC Inova em números"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "UFC Inova em números"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/servicos/vitrines",
+      "texto": "Vitrines"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/servicos/vitrines",
+      "texto": "Vitrines"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/biblioteca/legislacao",
+      "texto": "Normativos"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/biblioteca/legislacao",
+      "texto": "Normativos"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Fale com a UFC Inova"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Fale com a UFC Inova"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "IAs da UFC Inova"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Cursos e Capacitações"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/biblioteca/guia-de-entendimento-e-notas-tecnicas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/biblioteca/guia-de-entendimento-e-notas-tecnicas",
+      "texto": "Guias e Manuais"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Empresas Juniores"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "UFC Inova em números"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/servicos/vitrines",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/servicos/vitrines",
+      "texto": "Vitrines"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/biblioteca/legislacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/biblioteca/legislacao",
+      "texto": "Normativos"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "Fale com a UFC Inova"
+    },
+    {
+      "href": "https://www.youtube.com/watch?v=4l0wF_L7kR8",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/citted-embrapii",
+      "texto": "Ver mais informações"
+    },
+    {
+      "href": "https://parquetecnologico.ufc.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "R$4,6+ Milhões em Transferência de Tecnologia"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "R$4,6+ Milhões em Transferência de Tecnologia"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "600+ Ativos Depositados"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "600+ Ativos Depositados"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "100+ Patentes Deferidas"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "100+ Patentes Deferidas"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "R$ 478+ Milhões em Contratos de Inovação"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "R$ 478+ Milhões em Contratos de Inovação"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "190+ Contratos Firmados"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "190+ Contratos Firmados"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "R$4,6+ Milhões em Transferência de Tecnologia"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "600+ Ativos Depositados"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "100+ Patentes Deferidas"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "R$ 478+ Milhões em Contratos de Inovação"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": "190+ Contratos Firmados"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcinova.ufc.br/pt/conheca-nossos-servicos/nossos-servicos",
+      "texto": "Acesse nossos serviços"
+    },
+    {
+      "href": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTgz",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufc.br/",
+      "texto": "UFC.BR"
+    },
+    {
+      "href": "https://www.instagram.com/ufcinforma",
+      "texto": "UFCINFORMA NO INSTAGRAM"
+    },
+    {
+      "href": "https://www.tiktok.com/@ufcinforma",
+      "texto": "UFCINFORMA NO TIKTOK"
+    },
+    {
+      "href": "https://www.youtube.com/channel/UCY85wHK1Z3LJyKB7XQ-pJ0g",
+      "texto": "UFCINFORMA NO YOUTUBE"
+    },
+    {
+      "href": "https://www.linkedin.com/school/ufcinforma",
+      "texto": "UFCINFORMA NO LINKEDIN"
+    },
+    {
+      "href": "https://www.flickr.com/photos/ufc-informa",
+      "texto": "UFCINFORMA NO FLICKR"
+    },
+    {
+      "href": "https://whatsapp.com/channel/0029Vaevy6z6BIEhLbizvx3T",
+      "texto": "UFCINFORMA NO WHATSAPP"
+    },
+    {
+      "href": "https://ufcinova.ufc.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufc.br/",
+      "texto": "FORTALEZA"
+    },
+    {
+      "href": "https://sobral.ufc.br/",
+      "texto": "SOBRAL"
+    },
+    {
+      "href": "https://quixada.ufc.br/",
+      "texto": "QUIXADÁ"
+    },
+    {
+      "href": "https://crateus.ufc.br/",
+      "texto": "CRATEÚS"
+    },
+    {
+      "href": "https://russas.ufc.br/",
+      "texto": "RUSSAS"
+    },
+    {
+      "href": "https://itapaje.ufc.br/",
+      "texto": "ITAPAJÉ"
+    }
+  ],
+  "url_final": "https://ufcinova.ufc.br/pt",
+  "erro": null
+}

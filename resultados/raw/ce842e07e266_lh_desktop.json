@@ -1,0 +1,31 @@
+{
+  "url": "https://www2.unifap.br/nitt/formularios/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T05:09:20",
+  "execucoes": [
+    {
+      "performance": 85,
+      "acessibilidade": 83,
+      "boas_praticas": 69,
+      "seo": 85,
+      "lcp_ms": 2387.9404999999997,
+      "cls": 0.00016340055596294727,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 56.27
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 56.27,
+  "performance": 85,
+  "acessibilidade": 83,
+  "boas_praticas": 69,
+  "seo": 85,
+  "lcp_ms": 2387.9404999999997,
+  "cls": 0.00016340055596294727,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Amapá",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

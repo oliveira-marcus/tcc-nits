@@ -1,0 +1,31 @@
+{
+  "url": "https://www.uffs.edu.br/uffs/residencias-medicas/regimento-interno-e-normas",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T09:05:47",
+  "execucoes": [
+    {
+      "performance": 96,
+      "acessibilidade": 89,
+      "boas_praticas": 69,
+      "seo": 82,
+      "lcp_ms": 950.6035,
+      "cls": 0.059561785646706854,
+      "tbt_ms": 8,
+      "versao": "13.6.0",
+      "tempo_s": 12.52
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.52,
+  "performance": 96,
+  "acessibilidade": 89,
+  "boas_praticas": 69,
+  "seo": 82,
+  "lcp_ms": 950.6035,
+  "cls": 0.059561785646706854,
+  "tbt_ms": 8,
+  "universidade": "Universidade Federal da Fronteira Sul",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

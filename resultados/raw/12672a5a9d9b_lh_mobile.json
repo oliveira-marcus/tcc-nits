@@ -1,0 +1,31 @@
+{
+  "url": "https://agir.uff.br/contatos/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:20:45",
+  "execucoes": [
+    {
+      "performance": 72,
+      "acessibilidade": 86,
+      "boas_praticas": 54,
+      "seo": 92,
+      "lcp_ms": 6286.156299999999,
+      "cls": 0,
+      "tbt_ms": 39,
+      "versao": "13.6.0",
+      "tempo_s": 13.83
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.83,
+  "performance": 72,
+  "acessibilidade": 86,
+  "boas_praticas": 54,
+  "seo": 92,
+  "lcp_ms": 6286.156299999999,
+  "cls": 0,
+  "tbt_ms": 39,
+  "universidade": "Universidade Federal Fluminense",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

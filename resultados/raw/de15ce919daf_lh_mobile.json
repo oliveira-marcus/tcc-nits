@@ -1,0 +1,31 @@
+{
+  "url": "https://proiti.furg.br/telefones",
+  "modo": "mobile",
+  "coletado_em": "2026-11-16T15:34:49",
+  "execucoes": [
+    {
+      "performance": 73,
+      "acessibilidade": 97,
+      "boas_praticas": 96,
+      "seo": 100,
+      "lcp_ms": 7123.433999999999,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.25
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.25,
+  "performance": 73,
+  "acessibilidade": 97,
+  "boas_praticas": 96,
+  "seo": 100,
+  "lcp_ms": 7123.433999999999,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Rio Grande",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://www2.ufjf.br/critt/setores/vitrine-tecnologica-2/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:11:32",
+  "execucoes": [
+    {
+      "performance": 84,
+      "acessibilidade": 83,
+      "boas_praticas": 92,
+      "seo": 85,
+      "lcp_ms": 2308.7799999999993,
+      "cls": 0.07033716035388467,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.22
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.22,
+  "performance": 84,
+  "acessibilidade": 83,
+  "boas_praticas": 92,
+  "seo": 85,
+  "lcp_ms": 2308.7799999999993,
+  "cls": 0.07033716035388467,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Juiz de Fora",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

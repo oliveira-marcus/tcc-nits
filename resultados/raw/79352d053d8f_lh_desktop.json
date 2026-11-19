@@ -1,0 +1,53 @@
+{
+  "url": "https://www.inovacao.ufscar.br/pt-br/sobre-nos/relatorios-ain",
+  "modo": "desktop",
+  "coletado_em": "2026-11-15T17:56:06",
+  "execucoes": [
+    {
+      "performance": 72,
+      "acessibilidade": 79,
+      "boas_praticas": 100,
+      "seo": 46,
+      "lcp_ms": 2753.4659999999994,
+      "cls": 0.0012484278855351442,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.23
+    },
+    {
+      "performance": 75,
+      "acessibilidade": 79,
+      "boas_praticas": 100,
+      "seo": 46,
+      "lcp_ms": 2880.7709999999997,
+      "cls": 0.0006632115030429033,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.13
+    },
+    {
+      "performance": 72,
+      "acessibilidade": 79,
+      "boas_praticas": 100,
+      "seo": 46,
+      "lcp_ms": 2714.8890000000006,
+      "cls": 0.00067015857762664,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.01
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 36.37,
+  "performance": 72,
+  "acessibilidade": 79,
+  "boas_praticas": 100,
+  "seo": 46,
+  "lcp_ms": 2753.4659999999994,
+  "cls": 0.00067015857762664,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de São Carlos",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

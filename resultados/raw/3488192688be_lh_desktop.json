@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufpe.br/ppgd/normas-e-formularios",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:16:27",
+  "execucoes": [
+    {
+      "performance": 96,
+      "acessibilidade": 70,
+      "boas_praticas": 88,
+      "seo": 85,
+      "lcp_ms": 1077.8449999999998,
+      "cls": 0.019238359622586375,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 14.59
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 14.59,
+  "performance": 96,
+  "acessibilidade": 70,
+  "boas_praticas": 88,
+  "seo": 85,
+  "lcp_ms": 1077.8449999999998,
+  "cls": 0.019238359622586375,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Pernambuco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

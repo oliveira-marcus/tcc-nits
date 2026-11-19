@@ -1,0 +1,31 @@
+{
+  "url": "http://www.propp.ufu.br/procedimento/propriedade-intelectual",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:59:52",
+  "execucoes": [
+    {
+      "performance": 74,
+      "acessibilidade": 85,
+      "boas_praticas": 74,
+      "seo": 85,
+      "lcp_ms": 2573.9999999999995,
+      "cls": 0.009524976604817728,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.95
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.95,
+  "performance": 74,
+  "acessibilidade": 85,
+  "boas_praticas": 74,
+  "seo": 85,
+  "lcp_ms": 2573.9999999999995,
+  "cls": 0.009524976604817728,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Uberlândia",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

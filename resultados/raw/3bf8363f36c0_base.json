@@ -1,0 +1,103 @@
+{
+  "url": "https://www.ufgd.edu.br/setor/nipi/documentos-baixar",
+  "coletado_em": "2026-11-13T02:53:21",
+  "tempos_s": {
+    "seguranca": 1.75,
+    "carregamento": 3.65,
+    "axe": 0.36,
+    "links": 11.55,
+    "total_base": 17.31
+  },
+  "seguranca": {
+    "url_final": "https://www.ufgd.edu.br/setor/nipi/documentos-baixar",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-05-24",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 41
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 3
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 3
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 28,
+  "links": {
+    "links_unicos": 213,
+    "links_testados": 60,
+    "links_quebrados": 4,
+    "detalhe_quebrados": [
+      {
+        "link": "https://gov.br/",
+        "status": 500,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.facebook.com/ufgdoficial",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "http://hu-ufgd.ebserh.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal da Grande Dourados",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

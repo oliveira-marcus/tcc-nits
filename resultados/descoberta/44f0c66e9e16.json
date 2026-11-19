@@ -1,0 +1,675 @@
+{
+  "url": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica",
+  "ancoras": [
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica#acontent",
+      "texto": "Ir para o conteúdo 1"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica#anavigation",
+      "texto": "Ir para o menu 2"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica#SearchableText",
+      "texto": "Ir para a busca 3"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica#afooter",
+      "texto": "Ir para o rodapé 4"
+    },
+    {
+      "href": "https://portal.unila.edu.br/acessibilidade",
+      "texto": "ACESSIBILIDADE"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica#",
+      "texto": "ALTO CONTRASTE"
+    },
+    {
+      "href": "https://portal.unila.edu.br/mapadosite",
+      "texto": "MAPA DO SITE"
+    },
+    {
+      "href": "https://portal.unila.edu.br/site-feed/RSS?set_language=pt-br",
+      "texto": "RSS"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "BRASIL"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique",
+      "texto": "Simplifique!"
+    },
+    {
+      "href": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+      "texto": "Comunica BR"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "Participe"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "http://www.planalto.gov.br/legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://gov.br/pt-br/canais-do-executivo-federal",
+      "texto": "Canais"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://portal.unila.edu.br/",
+      "texto": "Universidade Federal da Integração Latino-Americana\nMINISTÉRIO DA EDUCAÇÃO"
+    },
+    {
+      "href": "http://youtube.com/unila",
+      "texto": "YouTube"
+    },
+    {
+      "href": "http://facebook.com/unila.oficial",
+      "texto": "Facebook"
+    },
+    {
+      "href": "http://flickr.com/unila",
+      "texto": "Flickr"
+    },
+    {
+      "href": "http://instagram.com/unila.oficial",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://portal.unila.edu.br/contato",
+      "texto": "Fale Conosco"
+    },
+    {
+      "href": "https://portal.unila.edu.br/unidades",
+      "texto": "Endereços"
+    },
+    {
+      "href": "https://portal.unila.edu.br/secom/imprensa/assessoria",
+      "texto": "Sala de Imprensa"
+    },
+    {
+      "href": "https://portal.unila.edu.br/servidores",
+      "texto": "Servidor"
+    },
+    {
+      "href": "https://portal.unila.edu.br/estudantes",
+      "texto": "Estudante"
+    },
+    {
+      "href": "https://portal.unila.edu.br/",
+      "texto": "PÁGINA INICIAL"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg",
+      "texto": "PRÓ-REITORIA DE PESQUISA E PÓS-GRADUAÇÃO - PRPPG"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao",
+      "texto": "DIVISÃO DE INOVAÇÃO TECNOLÓGICA E FUNDAÇÃO DE APOIO - DITEFA"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/gestao",
+      "texto": "Gestão"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/transparencia",
+      "texto": "Transparência"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/editais",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/comissoes-pesquisa",
+      "texto": "Comissões em Pesquisa"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/manuais-documentos-de-auxilio",
+      "texto": "Manuais/documentos de auxílio"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/stela-experta",
+      "texto": "Indicadores e informações"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/perguntas-frequentes",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/contato",
+      "texto": "Contatos"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/informes",
+      "texto": "Informes"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/materiais-de-divulgacao",
+      "texto": "Materiais de divulgação"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pos-graduacao/normas",
+      "texto": "Normas da Pós-Graduação"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pos-graduacao/calendario",
+      "texto": "Calendário Acadêmico"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pos-graduacao/passes-e-crachas-para-o-parquetec",
+      "texto": "Passes e Crachás para o Parquetec"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pos-graduacao/bolsas",
+      "texto": "Bolsas"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pos-graduacao/forum-permanente-focopg",
+      "texto": "FOCOPG - Fórum de Coordenadores/as dos PPGs Stricto Sensu"
+    },
+    {
+      "href": "https://portal.unila.edu.br/especializacao",
+      "texto": "Especialização (lato sensu)"
+    },
+    {
+      "href": "https://portal.unila.edu.br/especializacao/residencia/",
+      "texto": "Residência (lato sensu)"
+    },
+    {
+      "href": "https://portal.unila.edu.br/programas-pos-graduacao/programas-pos",
+      "texto": "Mestrado e Doutorado (stricto sensu)"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pesquisa/normas",
+      "texto": "Normas da Pesquisa"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pesquisa/estagio-de-pos-doutorado",
+      "texto": "Estágio de Pós Doutorado"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pesquisa/grupos",
+      "texto": "Grupos de Pesquisa"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pesquisa/projetos",
+      "texto": "Projetos de Pesquisa"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pesquisa/fomento",
+      "texto": "Fomento à Pesquisa"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pesquisa/agencias",
+      "texto": "Fomento Externo"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pesquisa/processos-seletivos",
+      "texto": "Processos Seletivos"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/pesquisa/bolsas-2",
+      "texto": "Bolsas"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/fundacoes-de-apoio",
+      "texto": "Fundações de Apoio"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica",
+      "texto": "Inovação Tecnológica"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/apresentacao",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/noticias",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/espaco-do-inventor",
+      "texto": "Espaço do Inventor"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/politicas-de-inovacao",
+      "texto": "Políticas de Inovação"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/copy_of_propriedade-intelectual",
+      "texto": "Propriedade Intelectual"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/transferencia-de-tecnologia",
+      "texto": "Transferência de Tecnologia"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/vitrine-tecnologica",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/empreendedorismo-e-incubacao",
+      "texto": "Empreendedorismo e Incubação"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/empresas-juniores",
+      "texto": "Empresas Juniores"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/prestacao-de-servicos-remunerados",
+      "texto": "Prestação de Serviços Remunerados"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/uso-compartilhado-de-infraestrutura",
+      "texto": "Uso compartilhado de infraestrutura"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/oportunidade-e-editais",
+      "texto": "Editais e Oportunidade"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/perguntas-frequentes",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/apresentacao",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=NIT%20UNILA",
+      "texto": "NIT UNILA"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=inova%C3%A7%C3%A3o",
+      "texto": "inovação"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=tecnologia",
+      "texto": "tecnologia"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=portf%C3%B3lio",
+      "texto": "portfólio"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/noticias",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=noticias",
+      "texto": "noticias"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/espaco-do-inventor",
+      "texto": "Espaço do Inventor"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Inventor",
+      "texto": "Inventor"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=patente",
+      "texto": "patente"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=prote%C3%A7%C3%A3o",
+      "texto": "proteção"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=propriedade%20intelectual",
+      "texto": "propriedade intelectual"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/politicas-de-inovacao",
+      "texto": "Políticas de Inovação"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Pol%C3%ADtica",
+      "texto": "Política"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Inova%C3%A7%C3%A3o",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Legisla%C3%A7%C3%A3o",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/copy_of_propriedade-intelectual",
+      "texto": "Propriedade Intelectual"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Patente",
+      "texto": "Patente"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Propriedade%20Intelectual",
+      "texto": "Propriedade Intelectual"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/transferencia-de-tecnologia",
+      "texto": "Transferência de Tecnologia"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Transfer%C3%AAncia",
+      "texto": "Transferência"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Tecnologia",
+      "texto": "Tecnologia"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/vitrine-tecnologica",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Vitrine%20tecnol%C3%B3gica",
+      "texto": "Vitrine tecnológica"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Patente",
+      "texto": "Patente"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Inventor",
+      "texto": "Inventor"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/empreendedorismo-e-incubacao",
+      "texto": "Empreendedorismo e Incubação"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Empreendedorismo",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Incubadora",
+      "texto": "Incubadora"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Empresa",
+      "texto": "Empresa"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/empresas-juniores",
+      "texto": "Empresas Juniores"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Empresa%20Junior",
+      "texto": "Empresa Junior"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/prestacao-de-servicos-remunerados",
+      "texto": "Prestação de Serviços Remunerados"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Presta%C3%A7%C3%A3o%20de%20Servi%C3%A7o%20Remunerado",
+      "texto": "Prestação de Serviço Remunerado"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/uso-compartilhado-de-infraestrutura",
+      "texto": "Uso compartilhado de infraestrutura"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Laborat%C3%B3rio",
+      "texto": "Laboratório"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Compartilhamento",
+      "texto": "Compartilhamento"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/oportunidade-e-editais",
+      "texto": "Editais e Oportunidade"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Oportunidade",
+      "texto": "Oportunidade"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Edital",
+      "texto": "Edital"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Not%C3%ADcias",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/perguntas-frequentes",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Patente",
+      "texto": "Patente"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Marca",
+      "texto": "Marca"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Invento",
+      "texto": "Invento"
+    },
+    {
+      "href": "https://portal.unila.edu.br/@@busca?subject:list=Busca%20de%20anterioridade",
+      "texto": "Busca de anterioridade"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/arquivos",
+      "texto": "Arquivos"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica#wrapper",
+      "texto": "Voltar para o topo"
+    },
+    {
+      "href": "https://portal.unila.edu.br/reitoria",
+      "texto": "Reitoria"
+    },
+    {
+      "href": "https://portal.unila.edu.br/reitoria/vice-reitoria",
+      "texto": "Vice-Reitoria"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prefeitura-universitaria",
+      "texto": "Prefeitura Universitária"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prograd",
+      "texto": "PROGRAD"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prppg",
+      "texto": "PRPPG"
+    },
+    {
+      "href": "https://portal.unila.edu.br/proex",
+      "texto": "PROEX"
+    },
+    {
+      "href": "https://portal.unila.edu.br/proint",
+      "texto": "PROINT"
+    },
+    {
+      "href": "https://portal.unila.edu.br/prae",
+      "texto": "PRAE"
+    },
+    {
+      "href": "https://portal.unila.edu.br/progepe",
+      "texto": "PROGEPE"
+    },
+    {
+      "href": "https://portal.unila.edu.br/proagi",
+      "texto": "PROAGI"
+    },
+    {
+      "href": "https://portal.unila.edu.br/proplan",
+      "texto": "PROPLAN"
+    },
+    {
+      "href": "https://portal.unila.edu.br/secom",
+      "texto": "SECOM"
+    },
+    {
+      "href": "https://portal.unila.edu.br/sact",
+      "texto": "SACT"
+    },
+    {
+      "href": "https://portal.unila.edu.br/secafe",
+      "texto": "SECAFE"
+    },
+    {
+      "href": "https://portal.unila.edu.br/procuradoria",
+      "texto": "Procuradoria Federal junto à UNILA"
+    },
+    {
+      "href": "https://portal.unila.edu.br/corregedoria",
+      "texto": "Corregedoria Seccional"
+    },
+    {
+      "href": "https://portal.unila.edu.br/auditoria",
+      "texto": "Auditoria Interna"
+    },
+    {
+      "href": "https://portal.unila.edu.br/institutos/ilaach",
+      "texto": "ILAACH"
+    },
+    {
+      "href": "https://portal.unila.edu.br/institutos/ilaesp",
+      "texto": "ILAESP"
+    },
+    {
+      "href": "https://portal.unila.edu.br/institutos/ilacvn",
+      "texto": "ILACVN"
+    },
+    {
+      "href": "https://portal.unila.edu.br/institutos/ilatit",
+      "texto": "ILATIT"
+    },
+    {
+      "href": "https://portal.unila.edu.br/imea",
+      "texto": "IMEA"
+    },
+    {
+      "href": "https://portal.unila.edu.br/biunila",
+      "texto": "Biblioteca"
+    },
+    {
+      "href": "https://portal.unila.edu.br/editora",
+      "texto": "Editora"
+    },
+    {
+      "href": "https://portal.unila.edu.br/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://portal.unila.edu.br/deliberacao-superior",
+      "texto": "Órgãos de Deliberação Superior"
+    },
+    {
+      "href": "https://portal.unila.edu.br/comissoes/comissoes-institucionais",
+      "texto": "Comissões Institucionais"
+    },
+    {
+      "href": "https://servicos.unila.edu.br/",
+      "texto": "Central de Serviços"
+    },
+    {
+      "href": "https://email.unila.edu.br/",
+      "texto": "Correio UNILA"
+    },
+    {
+      "href": "https://portal.unila.edu.br/proagi/coinfra/catalogo-de-servicos/catalogo/horarios-intercampi",
+      "texto": "Intercampi"
+    },
+    {
+      "href": "https://portal.unila.edu.br/proagi/coinfra/catalogo-de-servicos/catalogo/servico-3",
+      "texto": "Malote"
+    },
+    {
+      "href": "https://sig.unila.edu.br/",
+      "texto": "SIG"
+    },
+    {
+      "href": "http://memo.unila.edu.br/",
+      "texto": "Memo"
+    },
+    {
+      "href": "http://inscreva.unila.edu.br/",
+      "texto": "Sistema Inscreva"
+    },
+    {
+      "href": "https://ead.unila.edu.br/",
+      "texto": "Portal EaD (Moodle)"
+    },
+    {
+      "href": "http://www.facebook.com/unila.oficial",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.instagram.com/unila.oficial",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://www.linkedin.com/school/unila-oficial",
+      "texto": "Linkedin"
+    },
+    {
+      "href": "http://youtube.com/unila",
+      "texto": "YouTube"
+    },
+    {
+      "href": "https://www.flickr.com/photos/unila/albums",
+      "texto": "Flickr"
+    },
+    {
+      "href": "https://www.tiktok.com/@unila.oficial",
+      "texto": "TikTok"
+    },
+    {
+      "href": "https://open.spotify.com/show/15W5KW9a5JvL49L3BXh08M",
+      "texto": "Spotify"
+    },
+    {
+      "href": "https://portal.unila.edu.br/contato",
+      "texto": "Mais>>"
+    },
+    {
+      "href": "https://portal.unila.edu.br/acessibilidade",
+      "texto": "Acessibilidade"
+    },
+    {
+      "href": "https://portal.unila.edu.br/mapadosite",
+      "texto": "Mapa do site"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": ""
+    },
+    {
+      "href": "http://plone.org/",
+      "texto": "Plone"
+    }
+  ],
+  "url_final": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica",
+  "erro": null
+}

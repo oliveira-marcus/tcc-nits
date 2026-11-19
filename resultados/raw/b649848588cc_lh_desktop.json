@@ -1,0 +1,53 @@
+{
+  "url": "https://ufvjm.edu.br/citec/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T07:03:30",
+  "execucoes": [
+    {
+      "performance": 96,
+      "acessibilidade": 93,
+      "boas_praticas": 62,
+      "seo": 92,
+      "lcp_ms": 1157.549,
+      "cls": 0.011901155905181279,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.57
+    },
+    {
+      "performance": 95,
+      "acessibilidade": 93,
+      "boas_praticas": 62,
+      "seo": 92,
+      "lcp_ms": 1240.9080000000001,
+      "cls": 0.011186131087112304,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.05
+    },
+    {
+      "performance": 97,
+      "acessibilidade": 93,
+      "boas_praticas": 62,
+      "seo": 92,
+      "lcp_ms": 1081.7950000000003,
+      "cls": 0.011901155905181279,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.98
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 38.6,
+  "performance": 96,
+  "acessibilidade": 93,
+  "boas_praticas": 62,
+  "seo": 92,
+  "lcp_ms": 1157.549,
+  "cls": 0.011901155905181279,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

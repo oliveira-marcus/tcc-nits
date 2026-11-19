@@ -1,0 +1,31 @@
+{
+  "url": "https://nitt.ufcg.edu.br/formularios/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:06:18",
+  "execucoes": [
+    {
+      "performance": 82,
+      "acessibilidade": 96,
+      "boas_praticas": 100,
+      "seo": 92,
+      "lcp_ms": 3598.089000000001,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.16
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.16,
+  "performance": 82,
+  "acessibilidade": 96,
+  "boas_praticas": 100,
+  "seo": 92,
+  "lcp_ms": 3598.089000000001,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Campina Grande",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

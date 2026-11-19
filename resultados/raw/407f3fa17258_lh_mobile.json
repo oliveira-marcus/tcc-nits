@@ -1,0 +1,31 @@
+{
+  "url": "https://www.uffs.edu.br/uffs/nit/propriedade-intelectual",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T09:04:42",
+  "execucoes": [
+    {
+      "performance": 65,
+      "acessibilidade": 87,
+      "boas_praticas": 69,
+      "seo": 91,
+      "lcp_ms": 3951.251999999999,
+      "cls": 0.07720064778073818,
+      "tbt_ms": 563.5,
+      "versao": "13.6.0",
+      "tempo_s": 12.82
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.82,
+  "performance": 65,
+  "acessibilidade": 87,
+  "boas_praticas": 69,
+  "seo": 91,
+  "lcp_ms": 3951.251999999999,
+  "cls": 0.07720064778073818,
+  "tbt_ms": 563.5,
+  "universidade": "Universidade Federal da Fronteira Sul",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

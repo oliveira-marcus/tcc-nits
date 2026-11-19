@@ -1,0 +1,18 @@
+{
+  "url": "https://www.ufmt.br/unidade/eit/pagina/portfolio-tecnologico/10079",
+  "modo": "desktop",
+  "coletado_em": "2026-11-16T14:32:52",
+  "execucoes": [
+    {
+      "erro": "Runtime error encountered: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)\n",
+      "tempo_s": 33.02
+    }
+  ],
+  "execucoes_ok": 0,
+  "tempo_total_s": 33.02,
+  "erro": "Runtime error encountered: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)\n",
+  "universidade": "Universidade Federal de Mato Grosso",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

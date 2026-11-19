@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufpb.br/inova/contato",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:09:20",
+  "execucoes": [
+    {
+      "performance": 90,
+      "acessibilidade": 85,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 1775.699,
+      "cls": 0.0018081390611723392,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.62
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.62,
+  "performance": 90,
+  "acessibilidade": 85,
+  "boas_praticas": 96,
+  "seo": 83,
+  "lcp_ms": 1775.699,
+  "cls": 0.0018081390611723392,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal da Paraíba",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

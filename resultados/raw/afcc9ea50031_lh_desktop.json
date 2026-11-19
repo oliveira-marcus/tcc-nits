@@ -1,0 +1,31 @@
+{
+  "url": "https://cdt.unb.br/pt-br/transferencia-de-tecnologia/modelos-de-documentos",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:34:35",
+  "execucoes": [
+    {
+      "performance": 99,
+      "acessibilidade": 88,
+      "boas_praticas": 92,
+      "seo": 83,
+      "lcp_ms": 811.9579999999999,
+      "cls": 0.02213583706925033,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.88
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 10.88,
+  "performance": 99,
+  "acessibilidade": 88,
+  "boas_praticas": 92,
+  "seo": 83,
+  "lcp_ms": 811.9579999999999,
+  "cls": 0.02213583706925033,
+  "tbt_ms": 0,
+  "universidade": "Universidade de Brasília",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

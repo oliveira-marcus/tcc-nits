@@ -1,0 +1,31 @@
+{
+  "url": "https://www.utfpr.edu.br/inovacao/propriedade-intelectual",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:24:54",
+  "execucoes": [
+    {
+      "performance": 82,
+      "acessibilidade": 74,
+      "boas_praticas": 69,
+      "seo": 83,
+      "lcp_ms": 2201.8669999999997,
+      "cls": 0.07546201487547091,
+      "tbt_ms": 164.14800000000014,
+      "versao": "13.6.0",
+      "tempo_s": 14.69
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 14.69,
+  "performance": 82,
+  "acessibilidade": 74,
+  "boas_praticas": 69,
+  "seo": 83,
+  "lcp_ms": 2201.8669999999997,
+  "cls": 0.07546201487547091,
+  "tbt_ms": 164.14800000000014,
+  "universidade": "Universidade Tecnológica Federal do Paraná",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

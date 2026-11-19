@@ -1,0 +1,31 @@
+{
+  "url": "https://vitrine.ufersa.edu.br/patentes/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:43:45",
+  "execucoes": [
+    {
+      "performance": 81,
+      "acessibilidade": 90,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 1822.693,
+      "cls": 0.005267721318946583,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 14.27
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 14.27,
+  "performance": 81,
+  "acessibilidade": 90,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 1822.693,
+  "cls": 0.005267721318946583,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal Rural do Semi-Árido",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

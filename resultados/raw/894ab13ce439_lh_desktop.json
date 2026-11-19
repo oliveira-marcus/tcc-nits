@@ -1,0 +1,18 @@
+{
+  "url": "https://www.ufac.br/site/contato/fale-conosco",
+  "modo": "desktop",
+  "coletado_em": "2026-11-15T17:27:41",
+  "execucoes": [
+    {
+      "erro": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 404)\n",
+      "tempo_s": 6.55
+    }
+  ],
+  "execucoes_ok": 0,
+  "tempo_total_s": 6.55,
+  "erro": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 404)\n",
+  "universidade": "Universidade Federal do Acre",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

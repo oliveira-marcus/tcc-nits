@@ -1,0 +1,795 @@
+{
+  "url": "https://cppg.catalao.ufg.br/p/39890-inovacao",
+  "ancoras": [
+    {
+      "href": "http://portais.ufg.br/login?back_url=https%3A%2F%2Fcppg.catalao.ufg.br%2Fp%2F39890-inovacao",
+      "texto": "Entrar"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "BRASIL"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique",
+      "texto": "Simplifique!"
+    },
+    {
+      "href": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+      "texto": "Comunica BR"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "Participe"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "http://www.planalto.gov.br/legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://gov.br/pt-br/canais-do-executivo-federal",
+      "texto": "Canais"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao#",
+      "texto": "[x]"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao#",
+      "texto": "Aumentar o tamanho da fonte"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao#",
+      "texto": "Tamanho padrão da fonte"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao#",
+      "texto": "Diminuir o tamanho da fonte"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao#",
+      "texto": "C"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao#",
+      "texto": "C"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao#",
+      "texto": "C"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao#",
+      "texto": "C"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao#content",
+      "texto": ""
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao#search",
+      "texto": ""
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/feedback",
+      "texto": ""
+    },
+    {
+      "href": "http://acessibilidade.ufg.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://baixe.net/download/1181/nitrous-voice-flux/",
+      "texto": "Nitrous Voice Flux"
+    },
+    {
+      "href": "http://intervox.nce.ufrj.br/dosvox/",
+      "texto": "Dosvox"
+    },
+    {
+      "href": "http://acessibilidade.ufg.br/",
+      "texto": "Núcleo de Acessibilidade UFG"
+    },
+    {
+      "href": "http://nta.medialab.ufg.br/",
+      "texto": "Núcleo de Tecnologias Assistivas UFG"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://catalao.ufg.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao?locale=pt-BR",
+      "texto": ""
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao?locale=en",
+      "texto": ""
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao?locale=es",
+      "texto": ""
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao?locale=fr",
+      "texto": ""
+    },
+    {
+      "href": "https://www.facebook.com/cppgrc/",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/",
+      "texto": "PROPESQ"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/9327-metas-e-acoes",
+      "texto": "Metas e Ações"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/9328-equipe-da-pro-reitoria-pro-tempore-de-pesquisa-pos-graduacao-e-inovacao-propesq",
+      "texto": "Equipe"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "CPPGI"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/9336-conselheiros-da-crppg",
+      "texto": "Representantes - CPPGI"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/9343-calendario-de-reunioes-cppgi",
+      "texto": "Calendário de reuniões - CPPGI"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/9369-camara-regional-de-pesquisa-e-pos-graduacao-crppg-atas",
+      "texto": "Atas"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/46622-editais",
+      "texto": "Editais"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Pesquisa"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Iniciação à Pesquisa"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/33446-iniciacao-a-pesquisa",
+      "texto": "O que é?"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/33449-programa-de-iniciacao-a-pesquisa-cientifica-tecnologica-e-em-inovacao-proip-da-ufcat",
+      "texto": "O programa da UFCAT (PROIP)"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/33448-perguntas-frequentes",
+      "texto": "Perguntas frequentes"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/49330-edital-proip-2024-2025",
+      "texto": "Edital PROIP - Vigente"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/33452-editais-proip-anteriores",
+      "texto": "Editais PROIP - Anteriores"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/34802-edicoes-do-seminario-interno-proip",
+      "texto": "Seminário Interno (PROIP)"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/45776-ciclo-cientifico-de-pesquisa",
+      "texto": "Ciclo Científico de Pesquisa"
+    },
+    {
+      "href": "https://sigaa.sistemas.ufcat.edu.br/sigaa/public/pesquisa/consulta_bolsistas.jsf",
+      "texto": "Consulta de Bolsistas de Iniciação Científica da UFCAT"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/49235-orientacoes-para-envio-dos-relatorios-parcial-e-final",
+      "texto": "Orientações para o envio dos relatórios parcial e final"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/50042-acompanhamento-dos-as-egressos-as-proip",
+      "texto": "Acompanhamento do/a Egresso/a"
+    },
+    {
+      "href": "https://sigaa.sistemas.ufcat.edu.br/sigaa/public/pesquisa/consulta_projetos.jsf",
+      "texto": "Quem pesquisa o que na UFCAT?"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/27747-coordenadores-de-pesquisas-e-comite-institucional-da-ufcat",
+      "texto": "Coordenadores de Pesquisa e Comitê Institucional PROIP"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/49259-atribuicoes-dos-as-coordenadores-as-e-vice-coordenadores-as-de-pesquisa",
+      "texto": "Atribuições dos(as) coordenadores(as) e Vice-Coordenadores(as) de Pesquisa"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/37834-grupos-de-pesquisa-cnpq-ufcat",
+      "texto": "Grupos de Pesquisa da UFCAT no DGP-CNPq"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/33450-resolucoes-e-portarias-pesquisa",
+      "texto": "Resoluções e Portarias"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/Resolucao_CONSEPEC_004_2024.docx.pdf",
+      "texto": "Regulamento das atividades de pesquisa na UFCAT"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/Resolucao_CONSEPEC_002_2024.docx.pdf",
+      "texto": "Resolução dos laboratórios de pesquisa e inovação da UFCAT"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/Portaria_PROIP_0003_2021_-__Diretrizes_Normativas_%281%29.pdf",
+      "texto": "Diretrizes Normativas do PROIP - Portaria nº 03/2021"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/Diretrizes_Grupos_de_Pesquisa_UFCAT_2021.pdf",
+      "texto": "Diretrizes para a Criação de Grupos de Pesquisa"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/OFICIO_CIRCULAR_SEINFRA-PROPESQ.html",
+      "texto": "Orientações para a Participação em Projetos Institucionais (com/sem SEINFRA)"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/Orientacao-Projeto-Pesquisa-UFCAT-2020.pdf",
+      "texto": "Orientações para o Cadastro, Alteração e Prorrogação de Projetos de Pesquisa"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Ética"
+    },
+    {
+      "href": "https://cep.catalao.ufg.br/",
+      "texto": "Comitê de Ética em Seres Humanos"
+    },
+    {
+      "href": "https://ceua.prpi.ufg.br/",
+      "texto": "Comissão de Ética no uso de Animais"
+    },
+    {
+      "href": "https://www.prpi.ufg.br/p/7758-integridade-em-pesquisa",
+      "texto": "Comitê de Integridade Acadêmica"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "SIGAA Pesquisa - Tutoriais"
+    },
+    {
+      "href": "https://portalsig.ufg.br/p/18870-cadastro-de-projeto-de-pesquisa",
+      "texto": "Cadastrar Projeto de Pesquisa"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/Tutorial-plano-trabalho-PROIP..pdf",
+      "texto": "Cadastrar Plano de Trabalho para o PROIP"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/Tutorial_para_envio_de_relat%C3%B3rio_parcial-final.pdf",
+      "texto": "Submeter Relatórios Parcial/Final para o PROIP"
+    },
+    {
+      "href": "https://portalsig.ufg.br/p/20304-importar-validar-e-editar-producoes",
+      "texto": "Produção Intelectual - Importar, validar e editar produções"
+    },
+    {
+      "href": "https://sites.google.com/view/bcqantiplagio",
+      "texto": "Ferramentas para Detecção de Plágio"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Pós-graduação"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Lato Sensu"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/5330-cursos-de-especializacao",
+      "texto": "Os Cursos"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/28016-orientacoes-lato-sensu",
+      "texto": "Orientações"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/46856-pos-graduacao-lato-sensu",
+      "texto": "Legislação Lato sensu"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/47096-expedicao-de-certificados",
+      "texto": "Expedição de certificados"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Stricto Sensu"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/46774-legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/5331-mestrados-e-doutorados",
+      "texto": "Programas"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/admin/pages/50177-expedicao-de-diploma",
+      "texto": "Expedição de Diploma"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/28064-coordenadores",
+      "texto": "Coordenadores de PPGs"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/45877-area-do-coordenador",
+      "texto": "Área do Coordenador"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/40989-bolsas",
+      "texto": "Bolsas"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/42798-moradia-universitaria-do-cerrado-muc",
+      "texto": "Moradia Universitária do Cerrado - MUC"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/40982-calendario-propesq-coleta-ano-base-2021-dav-capes",
+      "texto": "Coleta CAPES"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/42660-editais",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/42844-mai-dai",
+      "texto": "MAI/DAI"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/40985-apcn",
+      "texto": "APCN"
+    },
+    {
+      "href": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/10062019-autoavaliacao-de-programas-de-pos-graduacao-pdf",
+      "texto": "Autoavaliação"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/up/522/o/Confer%C3%AAncia_Web_-_RNP.pdf",
+      "texto": "Conferência Web - RNP"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://athenas.catalao.ufg.br/",
+      "texto": "Centro de Empreendedorismo e Incubação Athenas"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/PORTARIA_1429227_Portaria_N__330_2020_Designacao_Represent_CNPq___Lorena_Ramos.pdf",
+      "texto": "Representante desta Universidade junto ao Programa de Mestrado e Doutorado Acadêmico para a Inovação (MAI/DAI/CNPq)"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/Resolu%C3%A7%C3%A3o_CONSEPEC_014-2023_%28com_anexo%29.pdf",
+      "texto": "RESOLUÇÃO CONSEPEC UFCAT N.º 014/2023"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/Resolu%C3%A7%C3%A3o_CONSEPEC_015-2023_%28com_anexo%29.pdf",
+      "texto": "RESOLUÇÃO CONSEPEC UFCAT N.º 015/2023"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/38439-certificados-propesq-ufcat",
+      "texto": "Certificados"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/50893-vi-seminario-de-iniciacao-a-pesquisa-cientifica-tecnologica-e-em-inovacao-ufcat-2024",
+      "texto": "VI Seminário de Iniciação à Pesquisa Científica, Tecnológica e em Inovação - UFCAT 2024"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/46817-v-seminario-de-iniciacao-a-pesquisa-cientifica-tecnologica-e-em-inovacao-ufcat-2023",
+      "texto": "V Seminário de Iniciação à Pesquisa Científica, Tecnológica e em Inovação - UFCAT 2023"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/42893-iv-seminario-de-iniciacao-a-pesquisa-cientifica-tecnologica-e-em-inovacao-ufcat-2022",
+      "texto": "IV Seminário de Iniciação à Pesquisa Científica, Tecnológica e em Inovação - UFCAT 2022"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39332-iii-seminario-interno-de-iniciacao-a-pesquisa-cientifica-tecnologica-e-em-inovacao-ufcat-2021",
+      "texto": "III Seminário Interno de Iniciação à Pesquisa Científica, Tecnológica e em Inovação - UFCAT 2021"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/34801-ii-seminario-interno-de-iniciacao-a-pesquisa-cientifica-tecnologica-e-em-inovacao-ufcat-2020",
+      "texto": "II Seminário Interno de Iniciação à Pesquisa Científica, Tecnológica e em Inovação - UFCAT 2020"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/44159-sppgi",
+      "texto": "SPPGI"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/16704-pic-programa-inovar-ciencia",
+      "texto": "PìC"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/44162-ii-forum-de-pos-graduacao-da-regional-catalao-da-ufg",
+      "texto": "II Fórum de Pós-Graduação da Regional Catalão da UFG"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/44164-conpeex-2015",
+      "texto": "CONPEEX (2015)"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/13135-i-workshop-de-producao-cientifica-em-pesquisa-e-inovacao",
+      "texto": "Workshop de Produção Científica em Pesquisa e Inovação"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/44163-i-africanidades",
+      "texto": "I Africanidades"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/22514-publicacoes-da-cppg",
+      "texto": "Publicações"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/19210-caderno-de-resumos-do-i-seminario-de-africanidades-da-ufg-rc",
+      "texto": "Caderno de resumos do I Seminário de Africanidades 2017 - Regional Catalão/UFG"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/20237-e-books-do-iv-sppgi",
+      "texto": "E-books  do IV SPPGI 2016 - Regional Catalão/UFG"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/17483-e-books-do-iii-sppgi",
+      "texto": "E-books III SPPGI 2015 - Regional Catalão/UFG"
+    },
+    {
+      "href": "https://conpeex.catalao.ufg.br/p/12092-edicao-atual",
+      "texto": "Anais do I Conpeex 2015 - Regional Catalão/UFG"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/20481-reservas-miniauditorio-congadas-e-sala-de-reunioes-n-104-espacos-do-bloco-l",
+      "texto": "Reservas  - Espaços do Bloco L"
+    },
+    {
+      "href": "https://forms.gle/o3oNNCA8Vyr8b8Ta9",
+      "texto": "Relatório Lattes"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Links Úteis"
+    },
+    {
+      "href": "https://prpg.ufg.br/",
+      "texto": "PRPG"
+    },
+    {
+      "href": "https://www.prpi.ufg.br/",
+      "texto": "PRPI"
+    },
+    {
+      "href": "http://www.capes.gov.br/",
+      "texto": "CAPES"
+    },
+    {
+      "href": "http://www.fapeg.go.gov.br/",
+      "texto": "FAPEG"
+    },
+    {
+      "href": "http://www.cnpq.br/#void",
+      "texto": "CNPq"
+    },
+    {
+      "href": "http://www.finep.gov.br/",
+      "texto": "Finep"
+    },
+    {
+      "href": "http://www.funape.org.br/site/",
+      "texto": "FUNAPE"
+    },
+    {
+      "href": "http://www.mct.gov.br/new/index.html",
+      "texto": "MCTI"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/",
+      "texto": "Página inicial"
+    },
+    {
+      "href": "http://ufgnet.ufg.br/",
+      "texto": "Portal UFGNet"
+    },
+    {
+      "href": "http://mail.ufg.br/",
+      "texto": "Webmail"
+    },
+    {
+      "href": "https://sigaa.sistemas.ufg.br/",
+      "texto": "Matrícula"
+    },
+    {
+      "href": "http://sistemas.ufg.br/CONCURSOS_WEB/",
+      "texto": "Concursos"
+    },
+    {
+      "href": "http://portalsig.ufg.br/",
+      "texto": "Portal SIG"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/39890-inovacao",
+      "texto": "INOVAÇÃO"
+    },
+    {
+      "href": "mailto:andrebarra@ufcat.edu.br",
+      "texto": "andrebarra@ufcat.edu.br"
+    },
+    {
+      "href": "mailto:brunogarcia@ufcat.edu.br",
+      "texto": "brunogarcia@ufcat.edu.br"
+    },
+    {
+      "href": "mailto:iago.ferreira@ufcat.edu.br",
+      "texto": "iago.ferreira@ufcat"
+    },
+    {
+      "href": "mailto:iago.ferreira@ufcat.edu.br",
+      "texto": ".edu.br"
+    },
+    {
+      "href": "mailto:inovacao.propesq@ufcat.edu.br",
+      "texto": "inovacao.propesq@ufcat.edu.br"
+    },
+    {
+      "href": "mailto:inovacao.propesq@ufcat.edu.br",
+      "texto": "inovacao.propesq@ufcat.edu.br"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/519/o/Estatuto_da_UFCAT.pdf",
+      "texto": "Estatuto da UFCAT"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/519/o/Regimento_UFCAT_-_Resolu%C3%A7%C3%A3o_Conjunta_001-2022.pdf",
+      "texto": "Regimento Geral da UFCAT"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/519/o/Resolu%C3%A7%C3%A3o_CONSUNI-CEPEC_002_-_Regimento_CONSEPEC.pdf",
+      "texto": "Regimento do CONSEPEC da UFCAT"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/Resolu%C3%A7%C3%A3o_CONSEPEC_015-2023_%28com_anexo%29.pdf",
+      "texto": "RESOLUÇÃO CONSEPEC UFCAT N.º 015/2023"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/522/o/Resolu%C3%A7%C3%A3o_CONSEPEC_014-2023_%28com_anexo%29.pdf",
+      "texto": "RESOLUÇÃO CONSEPEC UFCAT N.º 014/2023"
+    },
+    {
+      "href": "https://files.cercomp.ufg.br/weby/up/872/o/Resolu%C3%A7%C3%A3o_012.pdf",
+      "texto": "Resolução CONSUNI Nº 012/2020 UFCAT"
+    },
+    {
+      "href": "https://athenas.catalao.ufg.br/p/46408-edital-01-2023",
+      "texto": "EDITAL DE APOIO A EMPRESAS E IDEIAS DE NEGÓCIOS - CEI ATHENAS - UFCAT"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/p/44626-edital-para-inscricao-selecao-e-matricula-no-programa-de-mestrado-e-doutorado-academico-para-inovacao-mai-dai-01-2023-da-ufcat",
+      "texto": "PROCESSO SELETIVO PROGRAMA DE MESTRADO E DOUTORADO ACADÊMICO PARA INOVAÇÃO – MAI/DAI – 01/2023-UFCAT"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/n/168890-conheca-e-participe-do-programa-de-iniciacao-a-pesquisa-proip-da-ufcat",
+      "texto": "PROGRAMA DE INICIAÇÃO À PESQUISA CIENTÍFICA, TECNOLÓGICA E EM INOVAÇÃO (PROIP) - UFCAT"
+    },
+    {
+      "href": "https://athenas.catalao.ufg.br/n/164570-selecao-de-cursos-como-base-para-iniciar-na-area-do-empreendedorismo",
+      "texto": "Seleção de cursos online como base para iniciar na área do empreendedorismo"
+    },
+    {
+      "href": "https://athenas.catalao.ufg.br/n/159460-cursos-online-do-sebrae-na-area-de-inovacao",
+      "texto": "Cursos online do SEBRAE na área de Inovação"
+    },
+    {
+      "href": "https://athenas.catalao.ufg.br/n/159461-cursos-online-do-senar-na-area-de-inovacao",
+      "texto": "Cursos online do SENAR na área de Inovação"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2005/Lei/L11196.htm",
+      "texto": "Lei do Bem"
+    },
+    {
+      "href": "http://www.gabinetecivil.goias.gov.br/pagina_leis.php?id=9286",
+      "texto": "Lei Goiana de Inovação"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13243.htm",
+      "texto": "M"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13243.htm",
+      "texto": "arco"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13243.htm",
+      "texto": "Legal da Inovação"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp182.htm",
+      "texto": "Marco Legal das Startups"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+      "texto": "Regulação de Patentes, Marcas, Desenho Industrial e Indicação Geográfica"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/leis/l9609.htm",
+      "texto": "Normas para Programa de Computador"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11484.htm",
+      "texto": "Regulamentação de Topografia de Circuito Integrado"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "texto": "Regulação de Direitos Autorais"
+    },
+    {
+      "href": "https://anprotec.org.br/site/#A%20Anprotec",
+      "texto": "Associação Nacional de Entidades Promotoras de Empreendimentos Inovadores (Anprotec)"
+    },
+    {
+      "href": "https://abpi.org.br/",
+      "texto": "Associação Brasileira da Propriedade Intelectual (ABPI)"
+    },
+    {
+      "href": "https://www.wipo.int/academy/pt/",
+      "texto": "Academia da OMPI"
+    },
+    {
+      "href": "https://athenas.catalao.ufg.br/",
+      "texto": "Centro de Empreendedorismo e Incubação Athenas (CEI ATHENAS)"
+    },
+    {
+      "href": "https://www.gov.br/cnpq/pt-br",
+      "texto": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPQ)"
+    },
+    {
+      "href": "https://www.gov.br/capes/pt-br",
+      "texto": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)"
+    },
+    {
+      "href": "https://funape.org.br/novo/index.php",
+      "texto": "Fundação de Apoio à Pesquisa (FUNAPE)"
+    },
+    {
+      "href": "http://www.fapeg.go.gov.br/",
+      "texto": "Fundação de Amparo à Pesquisa do Estado de Goiás (FAPEG)"
+    },
+    {
+      "href": "http://www.fapeg.go.gov.br/",
+      "texto": "Fundação de Apoio Universitário (FAU)"
+    },
+    {
+      "href": "https://gru.inpi.gov.br/pag/",
+      "texto": "Guia de Recolhimento da União (GRU)"
+    },
+    {
+      "href": "https://www.gov.br/inpi/pt-br",
+      "texto": "Instituto Nacional da Propriedade Industrial (INPI)"
+    },
+    {
+      "href": "http://portal.iphan.gov.br/",
+      "texto": "Instituto de Patrimônio Histórico e Artístico Nacional (IPHAN)"
+    },
+    {
+      "href": "https://www.gov.br/mcti/pt-br",
+      "texto": "Ministério da Ciência, Tecnologia e Inovações (MCTI)"
+    },
+    {
+      "href": "http://www.gov.br/agricultura/pt-br",
+      "texto": "Ministério da Agricultura, Pecuária e Abastecimento (MAPA)"
+    },
+    {
+      "href": "https://www.goiaspelainovacao.org.br/pacto-goias",
+      "texto": "Pacto Goiás Pela Inovação"
+    },
+    {
+      "href": "https://www.desenvolvimento.go.gov.br/ciencia-tecnologia-e-inovacao/radar-de-editais.html",
+      "texto": "Radar de Editais"
+    },
+    {
+      "href": "https://www.desenvolvimento.go.gov.br/",
+      "texto": "Secretaria de Estado de Desenvolvimento e Inovação do Estado de Goiás (SECTI/GO)"
+    },
+    {
+      "href": "https://ead.senargo.org.br/",
+      "texto": "Serviço Nacional de Aprendizagem Rural (SENAR/GO)"
+    },
+    {
+      "href": "https://www.sebrae.com.br/sites/PortalSebrae",
+      "texto": "Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (SEBRAE)"
+    },
+    {
+      "href": "https://www.gov.br/turismo/pt-br/secretaria-especial-da-cultura/acesso-a-informacao/acoes-e-programas-1/secretaria-nacional-de-direitos-autorais-e-propriedade-intelectual",
+      "texto": "Secretaria Nacional de Direitos Autorais e Propriedade Intelectual"
+    },
+    {
+      "href": "https://portal.ufcat.edu.br/",
+      "texto": "Universidade Federal de Catalão (UFCAT)"
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/pages",
+      "texto": "Listar Todas"
+    },
+    {
+      "href": "javascript:history.back()",
+      "texto": "Voltar"
+    },
+    {
+      "href": "https://catalao.ufg.br/p/11106-marca-da-ufcat",
+      "texto": ""
+    },
+    {
+      "href": "https://cppg.catalao.ufg.br/feedback",
+      "texto": "Fale conosco"
+    },
+    {
+      "href": "http://www.ufg.br/n/63495-direitos-autorais",
+      "texto": "Direitos Autorais"
+    },
+    {
+      "href": "http://www.ufg.br/n/63497-politica-de-privacidade",
+      "texto": "Políticas de Privacidade"
+    },
+    {
+      "href": "http://www.ufg.br/n/63398-processos",
+      "texto": "Processos"
+    },
+    {
+      "href": "http://www.ufg.br/n/63397-resolucoes",
+      "texto": "Resoluções"
+    },
+    {
+      "href": "http://www.ufg.br/n/63494-creditos-portal-ufg",
+      "texto": "Créditos"
+    },
+    {
+      "href": "https://sic.ufg.br/",
+      "texto": ""
+    }
+  ],
+  "url_final": "https://cppg.catalao.ufg.br/p/39890-inovacao",
+  "erro": null
+}

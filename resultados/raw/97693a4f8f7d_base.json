@@ -1,0 +1,60 @@
+{
+  "url": "https://nitt.ufcg.edu.br/formularios/",
+  "coletado_em": "2026-11-13T04:05:50",
+  "tempos_s": {
+    "seguranca": 1.2,
+    "carregamento": 2.62,
+    "axe": 0.33,
+    "links": 1.69,
+    "total_base": 5.84
+  },
+  "seguranca": {
+    "url_final": "https://nitt.ufcg.edu.br/formularios/",
+    "https_final": true,
+    "http_redireciona_https": false,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-07",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-in-text-block",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.1"
+      ],
+      "nivel": "A",
+      "descricao": "Links must be distinguishable without relying on color",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 22,
+  "links": {
+    "links_unicos": 32,
+    "links_testados": 32,
+    "links_quebrados": 2,
+    "detalhe_quebrados": [
+      {
+        "link": "http://www.inpi.gov.br/menu-servicos/patente/in_31_in_17_2013_administrativo_versao_03_12_2013_0.pdf",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.inpi.gov.br/menu-servicos/patente/in_030_in_17_2013_exame_tecnico_versao_final_03_12_2013-1-_1_0.pdf",
+        "status": 404,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Campina Grande",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

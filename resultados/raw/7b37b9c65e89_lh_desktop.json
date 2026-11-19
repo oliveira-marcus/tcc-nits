@@ -1,0 +1,31 @@
+{
+  "url": "https://sinova.sites.ufsc.br/2023/05/09/politica-de-inovacao-e-empreendedorismo-da-ufsc-completa-um-ano/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T09:18:11",
+  "execucoes": [
+    {
+      "performance": 60,
+      "acessibilidade": 79,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 15823.056000000004,
+      "cls": 0.0840158861905525,
+      "tbt_ms": 13,
+      "versao": "13.6.0",
+      "tempo_s": 34.43
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 34.43,
+  "performance": 60,
+  "acessibilidade": 79,
+  "boas_praticas": 96,
+  "seo": 85,
+  "lcp_ms": 15823.056000000004,
+  "cls": 0.0840158861905525,
+  "tbt_ms": 13,
+  "universidade": "Universidade Federal de Santa Catarina",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

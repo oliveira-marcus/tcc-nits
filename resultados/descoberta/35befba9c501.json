@@ -1,0 +1,667 @@
+{
+  "url": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa",
+  "ancoras": [
+    {
+      "href": "https://gov.br/",
+      "texto": "BRASIL"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique",
+      "texto": "Simplifique!"
+    },
+    {
+      "href": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+      "texto": "Comunica BR"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "Participe"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "http://www.planalto.gov.br/legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://gov.br/pt-br/canais-do-executivo-federal",
+      "texto": "Canais"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcspa.edu.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa#",
+      "texto": "Contraste"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa#",
+      "texto": "A+"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa#",
+      "texto": "A-"
+    },
+    {
+      "href": "https://ufcspa.edu.br/carta-de-servicos/",
+      "texto": "Carta de Serviços"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/introducao",
+      "texto": "Introdução"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/conteudo-da-carta-de-servicos",
+      "texto": "Conteúdo da carta de serviços"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/informacoes-gerais",
+      "texto": "Informações gerais"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/direcionamento-estrategico",
+      "texto": "Direcionamento estratégico"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/areas-de-atuacao-academica",
+      "texto": "Áreas de atuação acadêmica"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/horarios-de-funcionamento-e-compromisso-de-atendimento",
+      "texto": "Horários de funcionamento"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/canais-de-comunicacao",
+      "texto": "Canais de comunicação"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/estrutura-organizacional",
+      "texto": "Estrutura organizacional"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/formas-de-ingresso",
+      "texto": "Formas de ingresso"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/cursos-de-graduacao",
+      "texto": "Cursos de graduação"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/programas-de-pos-graduacao",
+      "texto": "Programas de pós-graduação"
+    },
+    {
+      "href": "https://ufcspa.edu.br/trabalhe-na-ufcspa",
+      "texto": "Concursos"
+    },
+    {
+      "href": "https://ufcspa.edu.br/english/",
+      "texto": "English"
+    },
+    {
+      "href": "https://ufcspa.edu.br/eu-sou/",
+      "texto": "Meu perfil"
+    },
+    {
+      "href": "https://ufcspa.edu.br/eu-sou/estudante",
+      "texto": "Estudante"
+    },
+    {
+      "href": "https://ufcspa.edu.br/eu-sou/tae",
+      "texto": "Técnico Administrativo"
+    },
+    {
+      "href": "https://ufcspa.edu.br/eu-sou/docente",
+      "texto": "Docente"
+    },
+    {
+      "href": "https://ufcspa.edu.br/eu-sou/egresso",
+      "texto": "Egresso"
+    },
+    {
+      "href": "https://ufcspa.edu.br/eu-sou/imprensa",
+      "texto": "Imprensa"
+    },
+    {
+      "href": "https://ufcspa.edu.br/eu-sou/fornecedor",
+      "texto": "Fornecedor"
+    },
+    {
+      "href": "https://ufcspa.edu.br/eu-sou/governo-e-sociedade",
+      "texto": "Governo e sociedade"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa#",
+      "texto": "Sobre a UFCSPA"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/quem-somos",
+      "texto": "Quem somos"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/relatorio-social",
+      "texto": "Relatório Social"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/sustentabilidade",
+      "texto": "Sustentabilidade"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/visite",
+      "texto": "Visite a universidade"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/ufcspa-em-numeros",
+      "texto": "UFCSPA em números"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/desenvolvimento-institucional",
+      "texto": "Desenvolvimento institucional"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas",
+      "texto": "Transparência e prestações de contas"
+    },
+    {
+      "href": "https://ufcspa.edu.br/trabalhe-na-ufcspa",
+      "texto": "Concursos e seleções"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/normas",
+      "texto": "Normas e regulamentos"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/internacional",
+      "texto": "Internacional"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/inovacao-pedagogica",
+      "texto": "Inovação pedagógica"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/alumni",
+      "texto": "Alumni UFCSPA"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa#",
+      "texto": "Estude na UFCSPA"
+    },
+    {
+      "href": "https://ufcspa.edu.br/estude-na-ufcspa/graduacao",
+      "texto": "Graduação"
+    },
+    {
+      "href": "https://ufcspa.edu.br/estude-na-ufcspa/especializacao",
+      "texto": "Especialização"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-academica/pos-graduacao/mestrado-e-doutorado",
+      "texto": "Mestrado e doutorado"
+    },
+    {
+      "href": "https://ufcspa.edu.br/estude-na-ufcspa/residencia-medica",
+      "texto": "Residência Médica"
+    },
+    {
+      "href": "https://ufcspa.edu.br/estude-na-ufcspa/raps",
+      "texto": "Residências em Área Profissional da Saúde"
+    },
+    {
+      "href": "https://ufcspa.edu.br/estude-na-ufcspa/educacao-a-distancia",
+      "texto": "Educação a distância"
+    },
+    {
+      "href": "https://ufcspa.edu.br/estude-na-ufcspa/pos-doutorado",
+      "texto": "Pós-doutorado"
+    },
+    {
+      "href": "https://ufcspa.edu.br/estude-na-ufcspa/mobilidade-nacional",
+      "texto": "Mobilidade nacional"
+    },
+    {
+      "href": "https://ufcspa.edu.br/estude-na-ufcspa/estudante-internacional",
+      "texto": "Estudante internacional"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa#",
+      "texto": "Vida Acadêmica"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-academica/graduacao",
+      "texto": "Na graduação"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-academica/pos-graduacao",
+      "texto": "Na pós-graduação"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-academica/extensao",
+      "texto": "Na extensão"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-academica/assuntos-estudantis",
+      "texto": "Assuntos estudantis"
+    },
+    {
+      "href": "https://ufcspa.edu.br/eu-sou/docente/mais/nucleo-de-educacao-a-distancia",
+      "texto": "Educação a distância"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-academica/biblioteca",
+      "texto": "Biblioteca"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-no-campus/agenda",
+      "texto": "Calendário acadêmico"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-academica/saude-e-bem-estar",
+      "texto": "Saúde e bem-estar"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/infraestrutura-de-pesquisa/laboratorios-institucionais",
+      "texto": "Laboratórios Institucionais"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-academica/mostras-ufcspa",
+      "texto": "Mostras UFCSPA"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa#",
+      "texto": "Pesquisa e Inovação"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/pesquisadores",
+      "texto": "Pesquisadores"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/narrativas-da-ciencia",
+      "texto": "Narrativas da Ciência"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/iniciacao-cientifica",
+      "texto": "Iniciação científica"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/apoio-a-pesquisa",
+      "texto": "Apoio à pesquisa"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa",
+      "texto": "INOVA UFCSPA"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/integridade-na-pesquisa",
+      "texto": "Integridade na Pesquisa"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/projetos-institucionais",
+      "texto": "Projetos Institucionais"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/infraestrutura-de-pesquisa",
+      "texto": "Infraestrutura de Pesquisa"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/grupos-de-pesquisa",
+      "texto": "Grupos de Pesquisa"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/prestacao-de-servico",
+      "texto": "Prestação de Serviço"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/normas/proppgi",
+      "texto": "Normas e documentos"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/proppgi-em-numeros",
+      "texto": "PROPPGI em números"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/ceua",
+      "texto": "CEUA - Comissão de Ética no Uso de Animais"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/cep",
+      "texto": "CEP - Comitê de Ética em Pesquisa com Seres Humanos"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa#",
+      "texto": "Vida no campus"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-no-campus/cultura",
+      "texto": "Cultura"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-no-campus/agenda",
+      "texto": "Agenda"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-no-campus/editora-da-ufcspa",
+      "texto": "Editora da UFCSPA"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-no-campus/emergencias",
+      "texto": "Emergências"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-no-campus/diversidade-e-inclusao",
+      "texto": "Diversidade e inclusão"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-no-campus/doacao-de-corpos",
+      "texto": "Doação de corpos"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-no-campus/servicos-no-campus",
+      "texto": "Serviços no campus"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-no-campus/telefones",
+      "texto": "Telefones"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-no-campus/restaurante-universitario",
+      "texto": "Restaurante Universitário"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-no-campus/museu-de-anatomia",
+      "texto": "Museu de Anatomia"
+    },
+    {
+      "href": "https://ufcspa.edu.br/eu-sou/imprensa",
+      "texto": "Comunicação"
+    },
+    {
+      "href": "https://ufcspa.edu.br/vida-no-campus/enfrentamento-ao-assedio",
+      "texto": "Enfrentamento ao assédio"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa#",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/institucional",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/acoes-e-programas",
+      "texto": "Ações e programas"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/supervisao-controle-e-correicao/auditoria-interna",
+      "texto": "Auditorias"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/convenios-e-transferencias",
+      "texto": "Convênios e Transferências"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/demonstracoes-contabeis",
+      "texto": "Demonstrações contábeis"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/licitacoes-e-contratos",
+      "texto": "Licitações e Contratos"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/participacao-social",
+      "texto": "Participação Social"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/plano-de-dados-abertos",
+      "texto": "Plano de Dados Abertos"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/receitas-e-despesas",
+      "texto": "Receitas e Despesas"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/servidores",
+      "texto": "Servidores"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/perguntas-frequentes",
+      "texto": "Perguntas frequentes"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/sobre-a-lai",
+      "texto": "Sobre a Lei de Acesso à Informação"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/servico-de-informacao-ao-cidadao",
+      "texto": "Serviço de Informação ao Cidadão"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/informacoes-classificadas",
+      "texto": "Informações classificadas"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/lei-geral-de-protecao-de-dados-pessoais-lgpd",
+      "texto": "Lei Geral de Proteção de Dados Pessoais"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/quem-somos/procuradoria-federal",
+      "texto": "Procuradoria Federal"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/divisao-de-arquivo",
+      "texto": "Divisão de Arquivo"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/premios-e-distincoes",
+      "texto": "Prêmios e distinções"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/supervisao-controle-e-correicao/aps",
+      "texto": "Unidade de Correição"
+    },
+    {
+      "href": "https://ufcspa.edu.br/",
+      "texto": "Início"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao",
+      "texto": "Pesquisa e Inovação"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa/documentos",
+      "texto": "Documentos"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa/empresas-juniores",
+      "texto": "Empresas juniores"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa/programa-ufcspa-emerge",
+      "texto": "Programa UFCSPA EMERGE"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa/desafio-de-inovacao-em-saude-ufcspa",
+      "texto": "Desafio de Inovação em Saúde UFCSPA"
+    },
+    {
+      "href": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa/servicos-internos",
+      "texto": "Serviços internos"
+    },
+    {
+      "href": "https://ufcspa.edu.br/documentos/nite/Inova/PORTARIA_PROPPGI_REITORIA_UFCSPA_N_347_DE_27_DE_AGOSTO_DE_2025.pdf",
+      "texto": "Portaria ProPPGI Reitoria UFCSPA nº 347 de 27 de agosto de 2025"
+    },
+    {
+      "href": "mailto:inova@ufcspa.edu.br",
+      "texto": "inova@ufcspa.edu.br"
+    },
+    {
+      "href": "mailto:inova@ufcspa.edu.br",
+      "texto": "inova@ufcspa.edu.br"
+    },
+    {
+      "href": "mailto:inova@ufcspa.edu.br",
+      "texto": "inova@ufcspa.edu.br"
+    },
+    {
+      "href": "mailto:inova@ufcspa.edu.br",
+      "texto": "inova@ufcspa.edu.br"
+    },
+    {
+      "href": "mailto:inova@ufcspa.edu.br",
+      "texto": "inova@ufcspa.edu.br"
+    },
+    {
+      "href": "mailto:inova@ufcspa.edu.br",
+      "texto": "inova@ufcspa.edu.br"
+    },
+    {
+      "href": "mailto:inova@ufcspa.edu.br",
+      "texto": "propriedadeintelectual@ufcspa.edu.br"
+    },
+    {
+      "href": "mailto:inova@ufcspa.edu.br",
+      "texto": "inova@ufcspa.edu.br"
+    },
+    {
+      "href": "mailto:inova@ufcspa.edu.br",
+      "texto": "propriedadeintelectual@ufcspa.edu.br"
+    },
+    {
+      "href": "mailto:inova@ufcspa.edu.br",
+      "texto": "empreendedorismo@ufcspa.edu.br"
+    },
+    {
+      "href": "mailto:inova@ufcspa.edu.br",
+      "texto": "prestserv@ufcspa.edu.br"
+    },
+    {
+      "href": "https://ufcspa.edu.br/component/banners/click/390",
+      "texto": "Situações meteorológicas adversas"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/visite/como-chegar",
+      "texto": "Como chegar"
+    },
+    {
+      "href": "http://mail.ufcspa.edu.br/",
+      "texto": "Webmail"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/quem-somos/identidade-visual",
+      "texto": "Identidade visual"
+    },
+    {
+      "href": "https://ufcspa.edu.br/trabalhe-na-ufcspa",
+      "texto": "Trabalhe na UFCSPA"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "https://ufcspa.edu.br/col-transparencia/unidade-de-correicao",
+      "texto": "Unidade de Correição"
+    },
+    {
+      "href": "https://dados.ufcspa.edu.br/",
+      "texto": "Dados Abertos"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/boletim-de-servico",
+      "texto": "Boletim de serviço"
+    },
+    {
+      "href": "https://ufcspa.edu.br/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/supervisao-controle-e-correicao/comissao-de-etica-da-ufcspa",
+      "texto": "Comissão de Ética"
+    },
+    {
+      "href": "https://ufcspa.edu.br/canais/app-ufcspa",
+      "texto": "Baixe o App UFCSPA"
+    },
+    {
+      "href": "https://ufcspa.edu.br/canais/panorama-ufcspa",
+      "texto": "Panorama UFCSPA"
+    },
+    {
+      "href": "https://ufcspa.edu.br/_static/flipbook/agenda-cultural/2026-2/index.htm",
+      "texto": "Revista Agenda Cultural"
+    },
+    {
+      "href": "https://ufcspa.edu.br/canais/fale-conosco",
+      "texto": "Fale conosco"
+    },
+    {
+      "href": "https://www.facebook.com/UFCSPA",
+      "texto": "Follow us on Facebook"
+    },
+    {
+      "href": "https://www.linkedin.com/company/ufcspa/",
+      "texto": "Follow us on Linkedin"
+    },
+    {
+      "href": "https://www.twitter.com/ufcspa",
+      "texto": "Follow us on Twitter"
+    },
+    {
+      "href": "https://youtube.com/ufcspa",
+      "texto": "Follow us on Youtube"
+    },
+    {
+      "href": "https://www.instagram.com/ufcspaoficial",
+      "texto": "Follow us on Instagram"
+    },
+    {
+      "href": "https://ufcspa.edu.br/acesso-a-informacao/",
+      "texto": ""
+    },
+    {
+      "href": "https://dados.ufcspa.edu.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.andifes.org.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcspa.edu.br/sei",
+      "texto": ""
+    },
+    {
+      "href": "https://siur.ufcspa.edu.br/validador/diploma",
+      "texto": ""
+    },
+    {
+      "href": "https://siur.ufcspa.edu.br/validador/historico",
+      "texto": ""
+    },
+    {
+      "href": "https://ufcspa.edu.br/privacidade",
+      "texto": "Política de privacidade"
+    },
+    {
+      "href": "https://ufcspa.edu.br/termo-uso-politica-privacidade",
+      "texto": "Termo de Uso e Política de Privacidade"
+    }
+  ],
+  "url_final": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa",
+  "erro": null
+}

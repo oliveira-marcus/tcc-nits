@@ -1,0 +1,31 @@
+{
+  "url": "https://www2.ufjf.br/critt/apresentacao/contato-2/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:12:50",
+  "execucoes": [
+    {
+      "performance": 95,
+      "acessibilidade": 80,
+      "boas_praticas": 92,
+      "seo": 85,
+      "lcp_ms": 1059.8704999999998,
+      "cls": 0.06545189995666426,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.89
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.89,
+  "performance": 95,
+  "acessibilidade": 80,
+  "boas_praticas": 92,
+  "seo": 85,
+  "lcp_ms": 1059.8704999999998,
+  "cls": 0.06545189995666426,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Juiz de Fora",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

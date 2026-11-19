@@ -1,0 +1,23 @@
+{
+  "url": "https://portal.ufvjm.edu.br/servicos/CITec/transferencia-de-tecnologia",
+  "ancoras": [
+    {
+      "href": "https://portal.ufvjm.edu.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://auth.dicom.ufvjm.edu.br/auth/ldap/login?back=&state=pdmh22wusbbkdxbw5zm57sb6i#",
+      "texto": "Alto Contraste"
+    },
+    {
+      "href": "https://www.gov.br/governodigital/pt-br/conta-gov-br/ajuda-da-conta-gov.br",
+      "texto": "Está com dúvidas e precisa de ajuda?"
+    },
+    {
+      "href": "https://cadastro.acesso.gov.br/termo-de-uso",
+      "texto": "Termo de Uso e Aviso de Privacidade"
+    }
+  ],
+  "url_final": "https://auth.dicom.ufvjm.edu.br/auth/ldap/login?back=&state=pdmh22wusbbkdxbw5zm57sb6i",
+  "erro": null
+}

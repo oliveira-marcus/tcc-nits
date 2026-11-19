@@ -1,0 +1,31 @@
+{
+  "url": "https://www2.unifap.br/nitt/coordenadoria-de-propriedade-intelectual/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T05:05:31",
+  "execucoes": [
+    {
+      "performance": 86,
+      "acessibilidade": 91,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 1784.5435000000002,
+      "cls": 0.0001418085106382979,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 54.6
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 54.6,
+  "performance": 86,
+  "acessibilidade": 91,
+  "boas_praticas": 96,
+  "seo": 83,
+  "lcp_ms": 1784.5435000000002,
+  "cls": 0.0001418085106382979,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Amapá",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

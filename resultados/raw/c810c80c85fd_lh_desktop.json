@@ -1,0 +1,31 @@
+{
+  "url": "https://inovacao.ufrj.br/contato/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T07:24:29",
+  "execucoes": [
+    {
+      "performance": 84,
+      "acessibilidade": 97,
+      "boas_praticas": 100,
+      "seo": 92,
+      "lcp_ms": 2041.3913199999997,
+      "cls": 0.001967884320430206,
+      "tbt_ms": 2.5,
+      "versao": "13.6.0",
+      "tempo_s": 12.56
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.56,
+  "performance": 84,
+  "acessibilidade": 97,
+  "boas_praticas": 100,
+  "seo": 92,
+  "lcp_ms": 2041.3913199999997,
+  "cls": 0.001967884320430206,
+  "tbt_ms": 2.5,
+  "universidade": "Universidade Federal do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

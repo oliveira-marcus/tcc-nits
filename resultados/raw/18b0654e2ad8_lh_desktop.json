@@ -1,0 +1,31 @@
+{
+  "url": "https://wp.ufpel.edu.br/epitte/propriedade-intelectual/deposito-de-patentes-e-registro-de-marcas-e-programas-de-computador/normas-reguladoras/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:44:57",
+  "execucoes": [
+    {
+      "performance": 96,
+      "acessibilidade": 94,
+      "boas_praticas": 100,
+      "seo": 85,
+      "lcp_ms": 1045.4900000000005,
+      "cls": 0.0006872198062247675,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.38
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.38,
+  "performance": 96,
+  "acessibilidade": 94,
+  "boas_praticas": 100,
+  "seo": 85,
+  "lcp_ms": 1045.4900000000005,
+  "cls": 0.0006872198062247675,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Pelotas",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

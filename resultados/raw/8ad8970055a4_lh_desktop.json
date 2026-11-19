@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ctit.ufmg.br/contato",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:19:23",
+  "execucoes": [
+    {
+      "performance": 83,
+      "acessibilidade": 96,
+      "boas_praticas": 100,
+      "seo": 100,
+      "lcp_ms": 2549.0165000000006,
+      "cls": 0.010001688997108862,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.2
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.2,
+  "performance": 83,
+  "acessibilidade": 96,
+  "boas_praticas": 100,
+  "seo": 100,
+  "lcp_ms": 2549.0165000000006,
+  "cls": 0.010001688997108862,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Minas Gerais",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

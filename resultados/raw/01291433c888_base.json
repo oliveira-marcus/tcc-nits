@@ -1,0 +1,223 @@
+{
+  "url": "https://www.ufrgs.br/vitrinetecnologica/?portfolioCats=48",
+  "coletado_em": "2026-11-13T08:49:13",
+  "tempos_s": {
+    "seguranca": 2.68,
+    "carregamento": 3.56,
+    "axe": 0.51,
+    "links": 44.09,
+    "total_base": 50.84
+  },
+  "seguranca": {
+    "url_final": "https://www.ufrgs.br/vitrinetecnologica/?portfolioCats=48",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-03-22",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "select-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Select element must have an accessible name",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 25,
+  "links": {
+    "links_unicos": 105,
+    "links_testados": 60,
+    "links_quebrados": 27,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/category/agronegocio/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/quimica/processo-para-reducao-do-teor-de-cloro-em-poeiras-de-aciaria/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/maquinas-e-equipamentos/maquina-de-solda-por-friccao-a-topo-em-elementos-tubulares/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/quimica/silicas-hibridas-aplicados-a-pre-concentracao-e-adsorcao-seletiva-de-especies-mercurio/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/biodiversidade-e-meio-ambiente/clonagem-de-plantas-adultas-selecionadas-de-eucalyptus-ssp-pelo-processo-de-regeneracao-in-vitro-por-embriogenese-somatica/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/category/biodiversidade-e-meio-ambiente/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/category/biotecnologia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/saude-e-bem-estar/extratos-de-pediastrum-boryanum-processo-de-obtencao-dos-mesmos-e-formulacoes-farmaceuticas-e-cosmeticas-contendo-biomassa-de-p-boryanum-extratos-ou-compostos-obtidos-a-partir-da-mesma/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/utilidades/luminaria-individual-para-assentos-poltronas-de-meios-de-transporte-e-de-salas-de-comando/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/category/utilidades/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/desenho-industrial/configuracao-aplicada-em-vaso-para-folhagens/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/category/desenho-industrial/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/category/utilidades/design/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/software/localisagro-busca-simplificada-de-dados-climaticos/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/page/2/?portfolioCats=48",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/page/3/?portfolioCats=48",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/category/alimentos/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/category/biocombustiveis/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/category/construcao-civil/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/category/cultivares/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/category/defesa-nacional-e-seguranca-publica/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/category/recursos-naturais/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/tag/acessorio/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/tag/anodizacao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/tag/catalisador/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/tag/concreto/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/vitrinetecnologica/tag/corrosion/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Rio Grande do Sul",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

@@ -1,0 +1,70 @@
+{
+  "url": "https://aguin.uftm.edu.br/",
+  "coletado_em": "2026-11-13T06:54:31",
+  "tempos_s": {
+    "seguranca": 0.35,
+    "carregamento": 1.65,
+    "axe": 0.22,
+    "links": 1.17,
+    "total_base": 3.39
+  },
+  "seguranca": {
+    "url_final": "https://aguin.uftm.edu.br/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-05-11",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-prohibited-attr",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Elements must only use permitted ARIA attributes",
+      "elementos": 8
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 6
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 26,
+  "links": {
+    "links_unicos": 21,
+    "links_testados": 21,
+    "links_quebrados": 2,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.linkedin.com/in/ag%C3%AAncia-uftm-de-inova%C3%A7%C3%A3o-464aa4266/",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.facebook.com/agenciauftm/?locale=ms_MY",
+        "status": 400,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Triângulo Mineiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

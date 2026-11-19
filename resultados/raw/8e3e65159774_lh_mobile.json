@@ -1,0 +1,31 @@
+{
+  "url": "https://ufpr.br/prpi/propriedade-intelectual/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T08:12:38",
+  "execucoes": [
+    {
+      "performance": 66,
+      "acessibilidade": 84,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 5493.277500000001,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 15.3
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 15.3,
+  "performance": 66,
+  "acessibilidade": 84,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 5493.277500000001,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Paraná",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

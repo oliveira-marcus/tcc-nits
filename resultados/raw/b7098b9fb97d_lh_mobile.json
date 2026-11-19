@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufac.br/site/unidades/ngctec",
+  "modo": "mobile",
+  "coletado_em": "2026-11-16T15:08:18",
+  "execucoes": [
+    {
+      "performance": 68,
+      "acessibilidade": 93,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 5545.949352500001,
+      "cls": 0,
+      "tbt_ms": 113,
+      "versao": "13.6.0",
+      "tempo_s": 12.72
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.72,
+  "performance": 68,
+  "acessibilidade": 93,
+  "boas_praticas": 92,
+  "seo": 77,
+  "lcp_ms": 5545.949352500001,
+  "cls": 0,
+  "tbt_ms": 113,
+  "universidade": "Universidade Federal do Acre",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

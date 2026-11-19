@@ -1,0 +1,31 @@
+{
+  "url": "https://ufcinova.ufc.br/pt/servicos/propriedade-intelectual",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T03:52:53",
+  "execucoes": [
+    {
+      "performance": 99,
+      "acessibilidade": 82,
+      "boas_praticas": 92,
+      "seo": 83,
+      "lcp_ms": 860.1129999999998,
+      "cls": 0.05924824399029959,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.97
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 10.97,
+  "performance": 99,
+  "acessibilidade": 82,
+  "boas_praticas": 92,
+  "seo": 83,
+  "lcp_ms": 860.1129999999998,
+  "cls": 0.05924824399029959,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Ceará",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

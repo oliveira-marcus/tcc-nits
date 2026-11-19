@@ -1,0 +1,31 @@
+{
+  "url": "https://ufsb.edu.br/nit/fale-conosco",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:48:47",
+  "execucoes": [
+    {
+      "performance": 89,
+      "acessibilidade": 82,
+      "boas_praticas": 92,
+      "seo": 83,
+      "lcp_ms": 3114.9989999999993,
+      "cls": 0,
+      "tbt_ms": 63.5,
+      "versao": "13.6.0",
+      "tempo_s": 14.37
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 14.37,
+  "performance": 89,
+  "acessibilidade": 82,
+  "boas_praticas": 92,
+  "seo": 83,
+  "lcp_ms": 3114.9989999999993,
+  "cls": 0,
+  "tbt_ms": 63.5,
+  "universidade": "Universidade Federal do Sul da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

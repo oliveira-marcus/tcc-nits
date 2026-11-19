@@ -1,0 +1,31 @@
+{
+  "url": "https://prpi.unifei.edu.br/design-paginas-de-vitrine/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:14:18",
+  "execucoes": [
+    {
+      "performance": 55,
+      "acessibilidade": 88,
+      "boas_praticas": 92,
+      "seo": 85,
+      "lcp_ms": 21704.114999999998,
+      "cls": 0.007213789411355314,
+      "tbt_ms": 99,
+      "versao": "13.6.0",
+      "tempo_s": 58.21
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 58.21,
+  "performance": 55,
+  "acessibilidade": 88,
+  "boas_praticas": 92,
+  "seo": 85,
+  "lcp_ms": 21704.114999999998,
+  "cls": 0.007213789411355314,
+  "tbt_ms": 99,
+  "universidade": "Universidade Federal de Itajubá",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

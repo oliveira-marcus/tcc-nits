@@ -1,0 +1,103 @@
+Páginas excluídas por não responderem como página válida (401, 404, 410, 5xx ou sem resposta): 4
+  Universidade Federal do Recôncavo da Bahia | inicial | https://www.ufrb.edu.br/ppgci/coordenacao-de-criacao-e-inovacao-cinova | ConnectTimeout
+  Universidade Federal de Mato Grosso | vitrine | https://www.ufmt.br/unidade/eit/pagina/portfolio-tecnologico/10079 | 504
+  Universidade Federal dos Vales do Jequitinhonha e Mucuri | contato | https://livre.ufvjm.edu.br/portal?r=universidade/contatos | ConnectionError
+  Universidade Federal do Vale do São Francisco | contato | http://portais.univasf.edu.br/nit/contato | 404
+Mantidas: fora do ar na reverificação, mas o Lighthouse completou na coleta: 4
+  Universidade Federal do Oeste do Pará | inicial | https://ait.ufopa.edu.br/ | ConnectTimeout
+  Universidade Federal dos Vales do Jequitinhonha e Mucuri | propriedade_intelectual | https://antigo.ufvjm.edu.br/citec/propriedade-intelectual.html | ConnectionError
+  Universidade Federal de Itajubá | inicial | https://prpi.unifei.edu.br/sobre-a-diretoria-de-desenvolvimento-tecnologico-e-inovacao/ | ConnectionError
+  Universidade Federal do Sul da Bahia | inicial | https://ufsb.edu.br/nit/ | ConnectionError
+Mantidas, mas com 403/429 para robô simples (conferir à mão): 2
+Páginas na lista: 288; analisadas: 276; fora da análise: 12
+Universidades: 68 na lista, 67 com ao menos uma página analisada
+Páginas por tipo (analisadas): inicial 67, normas 58, contato 54, propriedade_intelectual 52, vitrine 45
+Com Lighthouse (desktop e mobile): 272 páginas
+
+Páginas com ao menos uma violação: 260 (94.2%); sem nenhuma: 16 (5.8%)
+Violações por página: média 3.2, mediana 3, máx. 8
+Elementos afetados por página: mediana 16
+Ocorrências por impacto: serious 625, critical 223, moderate 26
+Ocorrências por nível WCAG: A 577, AA 297
+Páginas iniciais: 67; sem violação: 5
+Universidades em que nenhuma página analisada teve violação: 1
+
+Regras distintas violadas: 26
+Dez mais frequentes (% das páginas / n.º de universidades):
+  link-name               65.6%   54 univ.  [2.4.4;4.1.2, nível A, serious]
+  color-contrast          62.0%   53 univ.  [1.4.3, nível AA, serious]
+  target-size             36.2%   31 univ.  [2.5.8, nível AA, serious]
+  button-name             30.1%   20 univ.  [4.1.2, nível A, critical]
+  image-alt               28.6%   23 univ.  [1.1.1, nível A, critical]
+  link-in-text-block      13.4%   15 univ.  [1.4.1, nível A, serious]
+  frame-title              9.8%   16 univ.  [4.1.2, nível A, serious]
+  meta-viewport            9.4%    7 univ.  [1.4.4, nível AA, moderate]
+  aria-hidden-focus        9.1%    6 univ.  [4.1.2, nível A, serious]
+  aria-required-children   6.2%    8 univ.  [1.3.1, nível A, critical]
+
+Cinco universidades com menos violações por página (média):
+  Universidade Federal de Alagoas                     0.0
+  Universidade Federal de Ouro Preto                  0.2
+  Universidade Federal do Pará                        0.5
+  Universidade Federal de Pelotas                     0.6
+  Universidade Federal de Lavras                      0.7
+Cinco com mais:
+  Universidade Federal do Sul e Sudeste do Pará       6.2
+  Universidade Federal do Cariri                      6.0
+  Universidade Tecnológica Federal do Paraná          6.0
+  Universidade Federal Rural da Amazônia              6.0
+  Universidade Federal de Rondônia                    6.0
+
+Comparação por região (unidade: universidade; Kruskal-Wallis):
+  violacoes                  H =  2.19  p = 0.702
+  elementos                  H =  2.83  p = 0.587
+  lh_acess_desktop           H =  2.52  p = 0.642
+  lh_desemp_desktop          H =  1.51  p = 0.825
+  lh_desemp_mobile           H =  4.71  p = 0.318
+  lh_boas_praticas_desktop   H =  6.95  p = 0.138
+  lh_seo_desktop             H =  5.07  p = 0.280
+  links_quebrados            H =  1.31  p = 0.859
+  cabecalhos_seguranca       H =  5.26  p = 0.261
+
+Comparação por porte (unidade: universidade; Kruskal-Wallis):
+  violacoes                  H =  1.79  p = 0.409
+  elementos                  H =  2.78  p = 0.249
+  lh_acess_desktop           H =  1.17  p = 0.556
+  lh_desemp_desktop          H =  0.18  p = 0.914
+  lh_desemp_mobile           H =  0.34  p = 0.843
+  lh_boas_praticas_desktop   H =  0.43  p = 0.807
+  lh_seo_desktop             H =  0.30  p = 0.860
+  links_quebrados            H =  6.97  p = 0.031
+  cabecalhos_seguranca       H =  1.60  p = 0.450
+
+Lighthouse (média / mediana, páginas com medição):
+  desktop  Desempenho       84.5 /  88.0
+  desktop  Acessibilidade   85.2 /  85.0
+  desktop  Boas práticas    86.0 /  92.0
+  desktop  SEO              85.5 /  85.0
+  mobile   Desempenho       71.1 /  70.5
+  mobile   Acessibilidade   86.2 /  87.0
+  mobile   Boas práticas    84.6 /  92.0
+  mobile   SEO              85.9 /  85.0
+  LCP mobile mediano: 5.6 s; CLS mobile mediano: 0.000; TBT mobile mediano: 45 ms
+Correlação (Spearman) entre violações do axe e nota de acessibilidade do Lighthouse: -0.90
+
+Segurança (páginas analisadas):
+  certificado inválido: 23 páginas (8.3%); nas páginas iniciais: 5 de 67
+  não terminam em HTTPS: 3 páginas; HTTP sem redirecionamento para HTTPS: 21 páginas
+  cabeçalhos de segurança (de 5): média 1.8; páginas com nenhum: 87
+  links testados: 13441; marcados como quebrados: 2111 (15.7%); páginas com ao menos um: 216
+  Links marcados como quebrados na coleta (detalhe):
+    por erro registrado: SSLError (759), com status HTTP (614), ConnectTimeout (285), ReadTimeout (240), ConnectionError (210), TooManyRedirects (3)
+    em redes sociais 204; 404/410 162; 5xx 46; sem resposta 1497
+    domínios com mais ocorrências: ufpi.br (231), nit.ufra.edu.br (153), nite.ufop.br (145), gov.br (110), ctit.ufmg.br (107), ufrr.br (107)
+  Após reverificação (sem validar certificado, prazo maior):
+    funciona                        1290
+    sem resposta                     307
+    inexistente (404/410)            179
+    bloqueio ou acesso restrito      172
+    outro erro 4xx                   131
+    erro do servidor (5xx)            32
+    confirmados como quebrados: 342
+    funcionam, mas falharam só por certificado inválido no destino: 715 (28 domínios)
+  links confirmados como quebrados: 342 de 13441 testados (2.5%); páginas com ao menos um: 170

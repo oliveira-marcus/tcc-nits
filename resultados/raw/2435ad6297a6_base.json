@@ -1,0 +1,134 @@
+{
+  "url": "https://www.ufsm.br/pro-reitorias/proinova/equipe",
+  "coletado_em": "2026-11-13T08:56:46",
+  "tempos_s": {
+    "seguranca": 0.67,
+    "carregamento": 2.58,
+    "axe": 0.38,
+    "links": 10.87,
+    "total_base": 14.5
+  },
+  "seguranca": {
+    "url_final": "https://www.ufsm.br/pro-reitorias/proinova/equipe",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-08",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-hidden-focus",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "ARIA hidden element must not be focusable or contain focusable elements",
+      "elementos": 1
+    },
+    {
+      "regra": "link-in-text-block",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.1"
+      ],
+      "nivel": "A",
+      "descricao": "Links must be distinguishable without relying on color",
+      "elementos": 2
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 14
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 29,
+  "links": {
+    "links_unicos": 86,
+    "links_testados": 60,
+    "links_quebrados": 11,
+    "detalhe_quebrados": [
+      {
+        "link": "http://www.acessoainformacao.gov.br/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.casacivil.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.justica.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "http://www.economia.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.infraestrutura.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.integracao.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "http://www.mdh.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "http://www.secretariageral.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.secretariadegoverno.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.gsi.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.bcb.gov.br/",
+        "status": 404,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Santa Maria",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

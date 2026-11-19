@@ -1,0 +1,96 @@
+{
+  "url": "https://agir.ufrn.br/en",
+  "coletado_em": "2026-11-13T04:44:27",
+  "tempos_s": {
+    "seguranca": 1.31,
+    "carregamento": 2.31,
+    "axe": 0.18,
+    "links": 8.6,
+    "total_base": 12.4
+  },
+  "seguranca": {
+    "url_final": "https://agir.ufrn.br/en",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-27",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 4
+    },
+    {
+      "regra": "html-has-lang",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "3.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "<html> element must have a lang attribute",
+      "elementos": 1
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 11
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 5
+    },
+    {
+      "regra": "select-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Select element must have an accessible name",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 14,
+  "links": {
+    "links_unicos": 20,
+    "links_testados": 20,
+    "links_quebrados": 1,
+    "detalhe_quebrados": [
+      {
+        "link": "https://agir.ufrn.br/en",
+        "status": 404,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Rio Grande do Norte",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

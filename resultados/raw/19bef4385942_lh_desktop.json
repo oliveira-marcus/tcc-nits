@@ -1,0 +1,53 @@
+{
+  "url": "https://site.unifesp.br/agits/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:07:31",
+  "execucoes": [
+    {
+      "performance": 71,
+      "acessibilidade": 87,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 1437.6039999999996,
+      "cls": 0.631305683723549,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.59
+    },
+    {
+      "performance": 71,
+      "acessibilidade": 87,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 1413.3269999999993,
+      "cls": 0.631305683723549,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.41
+    },
+    {
+      "performance": 71,
+      "acessibilidade": 87,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 1454.8489999999997,
+      "cls": 0.6317421002180815,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.62
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 37.62,
+  "performance": 71,
+  "acessibilidade": 87,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 1437.6039999999996,
+  "cls": 0.631305683723549,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de São Paulo",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

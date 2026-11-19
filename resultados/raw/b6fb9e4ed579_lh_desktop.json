@@ -1,0 +1,31 @@
+{
+  "url": "https://portal.unila.edu.br/contato",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:20:07",
+  "execucoes": [
+    {
+      "performance": 58,
+      "acessibilidade": 91,
+      "boas_praticas": 65,
+      "seo": 92,
+      "lcp_ms": 4721.7080000000005,
+      "cls": 0.011088486690226742,
+      "tbt_ms": 4,
+      "versao": "13.6.0",
+      "tempo_s": 29.0
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 29.0,
+  "performance": 58,
+  "acessibilidade": 91,
+  "boas_praticas": 65,
+  "seo": 92,
+  "lcp_ms": 4721.7080000000005,
+  "cls": 0.011088486690226742,
+  "tbt_ms": 4,
+  "universidade": "Universidade Federal da Integração Latino-Americana",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

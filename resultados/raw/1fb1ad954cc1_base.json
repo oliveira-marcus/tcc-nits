@@ -1,0 +1,50 @@
+{
+  "url": "https://nit.unilab.edu.br/equipe/",
+  "coletado_em": "2026-11-13T03:57:51",
+  "tempos_s": {
+    "seguranca": 0.9,
+    "carregamento": 2.54,
+    "axe": 0.18,
+    "links": 0.72,
+    "total_base": 4.34
+  },
+  "seguranca": {
+    "url_final": "https://nit.unilab.edu.br/equipe/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-05-21",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 15,
+    "links_testados": 15,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade da Integração Internacional da Lusofonia Afro-Brasileira",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

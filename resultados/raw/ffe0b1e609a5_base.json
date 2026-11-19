@@ -1,0 +1,236 @@
+{
+  "url": "https://www.ufpe.br/vitrine-tecnologica",
+  "coletado_em": "2026-11-13T04:13:51",
+  "tempos_s": {
+    "seguranca": 1.72,
+    "carregamento": 3.33,
+    "axe": 0.36,
+    "links": 1.58,
+    "total_base": 6.99
+  },
+  "seguranca": {
+    "url_final": null,
+    "https_final": false,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-02",
+    "cert_erro": null,
+    "erro_requisicao": "SSLError: HTTPSConnectionPool(host='sites.ufpe.br', port=443): Max retries exceeded with url: /vitrine/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate ve"
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 20
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 18
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 26,
+  "links": {
+    "links_unicos": 31,
+    "links_testados": 31,
+    "links_quebrados": 30,
+    "detalhe_quebrados": [
+      {
+        "link": "https://sites.ufpe.br/vitrine/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/patentes/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/softwares/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/institucional/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/alimentos/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/biologia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/biotecnologia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/destaque/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/energia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/engenharias/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/farmacia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/fotonica/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/gas/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/inovacao-em-saude/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/materiais/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/medicamentos/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/meio-ambiente/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/nanotecnologia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/patente-concedida/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/categoria/quimica/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/pontos-quanticos-de-cdse-marcadores-de-diesel/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/derivados-benziltiazolidino%cc%82nicos-uteis-no-tratamento-da-esquizofrenia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/compostos-arilidenotiazolidinadionicos-com-atividade-hipoglicemica/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/moleculas-com-atividade-analgesica-sedativa-e-adjuvante-de-anestesico/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/dosimetro-imprimivel-para-radiacao-ultravioleta/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/malha-sintetica-de-algodao-impregnada-com-vitaminas-do-complexo-b-para-cicatrizacao-de-feridas/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/produto-na-forma-de-kit-reagente-para-moleculas-lipofilicas/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/produto-nanotecnologico-de-uma-formulacao-lipossomal-elastica-para-o-tratamento-da-obesidade-lipoma-lipodistrofia-e-gorduras-subcutaneas/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/vitrine/aparato-para-confeccao-de-cavidade-em-recipiente-e-metodo-para-modificacao-de-recipiente-para-concepcao-de-espacador/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sites.ufpe.br/diretoriadeinovacao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Pernambuco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

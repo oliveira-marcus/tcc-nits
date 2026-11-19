@@ -1,0 +1,893 @@
+﻿link,status_novo,erro_novo,categoria
+http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr,200,,funciona
+https://www.facebook.com/ufma.ageufma,400,,outro erro 4xx
+https://www.twitter.com/ufma_ageufma,404,,inexistente (404/410)
+https://nit.ufersa.edu.br/,404,,inexistente (404/410)
+https://agir.ufrn.br/noticias,200,,funciona
+https://www.ctit.ufmg.br/,200,,funciona
+https://www.ctit.ufmg.br/sobre/,200,,funciona
+https://www.ctit.ufmg.br/propriedade-intelectual/,200,,funciona
+https://www.ctit.ufmg.br/defesas-em-sigilo/,200,,funciona
+https://www.ctit.ufmg.br/universidade-empresa/,200,,funciona
+https://www.ctit.ufmg.br/transferencia-de-tecnologia/,200,,funciona
+https://www.ctit.ufmg.br/desenvolvimento/,200,,funciona
+https://www.ctit.ufmg.br/aliancas/,200,,funciona
+https://www.ctit.ufmg.br/extrato/,200,,funciona
+https://www.ctit.ufmg.br/vitrine/,200,,funciona
+https://www.ctit.ufmg.br/empreendedorismo/,200,,funciona
+https://www.ctit.ufmg.br/spin-offs/,200,,funciona
+https://www.ctit.ufmg.br/inova/,200,,funciona
+https://www.ctit.ufmg.br/inovalab/,200,,funciona
+https://www.ctit.ufmg.br/iniciativas/,200,,funciona
+https://www.ctit.ufmg.br/contato,200,,funciona
+https://www.ctit.ufmg.br/propriedade-intelectual,200,,funciona
+https://www.ctit.ufmg.br/universidade-empresa,200,,funciona
+https://www.ctit.ufmg.br/aliancas,200,,funciona
+https://www.ctit.ufmg.br/empreendedorismo,200,,funciona
+https://www.ctit.ufmg.br/ctit-nas-redes/,200,,funciona
+https://www.ctit.ufmg.br/vitrine,200,,funciona
+https://www.ctit.ufmg.br/projeto/formulacao-farmaceutica-para-reversao-da-imunossupressao-no-cancer-de-mama/,200,,funciona
+https://www.ctit.ufmg.br/projeto/analitcalc-plataforma-computacional-para-calculos-simulacao-visualizacao-e-interpretacao-em-quimica-analitica/,200,,funciona
+https://www.ctit.ufmg.br/projeto/composicao-farmaceutica-para-cicatrizacao-da-pele-gene-otimizado-e-processo/,200,,funciona
+https://www.ctit.ufmg.br/inova,200,,funciona
+https://www.ctit.ufmg.br/privacidade,404,,inexistente (404/410)
+https://ufrr.br/,200,,funciona
+https://antigo.ufrr.br/,,ConnectTimeout,sem resposta
+https://ufrr.br/fale-conosco/,200,,funciona
+https://ufrr.br/nit/wp-login.php,200,,funciona
+https://ufrr.br/nit,200,,funciona
+https://ufrr.br/nit/o-nucleo-de-inovacao-tecnologica-nit/,200,,funciona
+https://ufrr.br/nit/missao-e-visao/,200,,funciona
+https://ufrr.br/nit/propriedade-intelectual-2/,200,,funciona
+https://ufrr.br/nit/nit-identidade-visual/,200,,funciona
+https://ufrr.br/nit/criatividade-e-inovacao/,200,,funciona
+https://ufrr.br/nit/estrutura-organizacional/,200,,funciona
+https://ufrr.br/nit/transferencia-de-tecnologia/,200,,funciona
+https://ufrr.br/nit/propriedade-intelectual/,200,,funciona
+https://ufrr.br/nit/empreendedorismo-tecnologico-e-incubadoras/,200,,funciona
+https://ufrr.br/nit/como-registrar/,200,,funciona
+https://ufrr.br/nit/registro-de-desenho-industrial/,200,,funciona
+https://ufrr.br/nit/registro-de-marca/,200,,funciona
+https://ufrr.br/nit/registro-de-patente/,200,,funciona
+https://ufrr.br/nit/registro-de-programa-de-computador/,200,,funciona
+https://ufrr.br/nit/localizacao/,200,,funciona
+https://ufrr.br/nit/contatos/,200,,funciona
+https://ufrr.br/nit/,200,,funciona
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fufrr.br%2Fnit%2Fpropriedade-intelectual-2%2F&t=O%20que%20%C3%A9%20Propriedade%20Intelectual%3F,400,,outro erro 4xx
+https://www.linkedin.com/shareArticle?mini=true&title=O%20que%20%C3%A9%20Propriedade%20Intelectual%3F&url=https%3A%2F%2Fufrr.br%2Fnit%2Fpropriedade-intelectual-2%2F,403,,bloqueio ou acesso restrito
+https://www.flaticon.com/br/,403,,bloqueio ou acesso restrito
+https://ufal.br/++theme++ufal.tema.tematico/@@search,404,,inexistente (404/410)
+https://sieweb.uft.edu.br/RDWeb/webclient/,,ConnectTimeout,sem resposta
+https://twitter.com/ufnttocantins,404,,inexistente (404/410)
+https://www.facebook.com/UFNTOficial/,400,,outro erro 4xx
+https://fb.com/ufsjbr,400,,outro erro 4xx
+https://pt-br.facebook.com/sedetecufrgs,400,,outro erro 4xx
+https://www.linkedin.com/in/sedetec-ufrgs-17843110b?trk=hp-identity-name,999,,bloqueio ou acesso restrito
+https://www.ufrgs.br/sedetec/apresenta-trabalhos-programacao-do-salao-ufrgs-2026/,200,,funciona
+https://www.ufrgs.br/sedetec/destaques-da-16-finova-feira-de-inovacao-tecnologica/,200,,funciona
+https://www.ufrgs.br/sedetec/noticias,200,,funciona
+https://www.ufrgs.br/sedetec/old/,200,,funciona
+https://www.facebook.com/SEDETEC.UFRGS,400,,outro erro 4xx
+https://www.linkedin.com/in/sedetec-ufrgs/,999,,bloqueio ou acesso restrito
+https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/,,ReadTimeout,sem resposta
+https://gov.br/pt-br/canais-do-executivo-federal,200,,funciona
+https://www.utfpr.edu.br/search,,ReadTimeout,sem resposta
+https://www.utfpr.edu.br/cursos/outros,,ReadTimeout,sem resposta
+https://www.utfpr.edu.br/pesquisa-e-pos-graduacao,200,,funciona
+https://www.utfpr.edu.br/inovacao/politica-de-inovacao,200,,funciona
+https://www.utfpr.edu.br/inovacao/empreendedorismo/incubadora-de-inovacoes-da-utfpr,200,,funciona
+https://www.utfpr.edu.br/extensao,200,,funciona
+https://www.utfpr.edu.br/documentos,200,,funciona
+https://www.utfpr.edu.br/servicos-a-comunidade/avaliacao,200,,funciona
+https://www.utfpr.edu.br/acesso-a-informacao,,ReadTimeout,sem resposta
+https://www.utfpr.edu.br/documentos/reitoria/documentos-institucionais/prestacao-de-contas,200,,funciona
+https://www.utfpr.edu.br/acesso-a-informacao/convenios-e-transferencias,200,,funciona
+https://www.utfpr.edu.br/acesso-a-informacao/servidores,200,,funciona
+https://www.utfpr.edu.br/acesso-a-informacao/sustentabilidade,200,,funciona
+https://www.utfpr.edu.br/comissoes/permanentes/comissao-de-etica,200,,funciona
+https://www.utfpr.edu.br/servidores/site/documentos/conflito-de-interesses,200,,funciona
+https://www.utfpr.edu.br/inovacao,200,,funciona
+https://www.utfpr.edu.br/relatar-erros,200,,funciona
+http://www.acessoainformacao.gov.br/,403,,bloqueio ou acesso restrito
+http://www.casacivil.gov.br/,,ConnectionError,sem resposta
+http://www.justica.gov.br/,,ConnectTimeout,sem resposta
+http://www.economia.gov.br/,,ConnectionError,sem resposta
+http://www.infraestrutura.gov.br/,,ConnectionError,sem resposta
+http://www.integracao.gov.br/,,ConnectTimeout,sem resposta
+http://www.mdh.gov.br/,,ConnectTimeout,sem resposta
+http://www.secretariageral.gov.br/,,ConnectionError,sem resposta
+http://www.secretariadegoverno.gov.br/,,ConnectionError,sem resposta
+http://www.gsi.gov.br/,,ConnectionError,sem resposta
+http://www.bcb.gov.br/,404,,inexistente (404/410)
+https://www.facebook.com/ComunicacaoUfu/,400,,outro erro 4xx
+http://www.twitter.com/UFU_Oficial,520,,erro do servidor (5xx)
+http://www.comunica.ufu.br/marca-ufu,200,,funciona
+http://segpropp.dr.ufu.br/,,ConnectionError,sem resposta
+https://www.facebook.com/inovaufrj,400,,outro erro 4xx
+https://incubadora.coppe.ufrj.br/,200,,funciona
+https://inovacao.ufrj.br/tecnologia/iwaam-solucao-integrada-de-impressao-3d-metalica-com-monitoramento-em-tempo-real/,404,,inexistente (404/410)
+https://inovacao.ufrj.br/tecnologia/solverbr-solver-linear-para-simuladores-de-reservatorios-de-petroleo/,404,,inexistente (404/410)
+https://inovacao.ufrj.br/tecnologia/uso-de-leveduras-para-descontaminacao-de-efluentes/,404,,inexistente (404/410)
+https://inovacao.ufrj.br/tecnologia/farmaco-transdermico-para-o-tratamento-e-prevencao-de-trombose/,404,,inexistente (404/410)
+https://inovacao.ufrj.br/tecnologia/farmaco-anti-diabetes-e-obesidade-alem-de-imunoestimulante/,404,,inexistente (404/410)
+https://inovacao.ufrj.br/tecnologia/farmaco-para-tratamento-de-doencas-neurodegenerativas-com-base-em-terapia-genica/,404,,inexistente (404/410)
+https://inovacao.ufrj.br/tecnologia/protetor-solar-nanotecnologico-antioxidante/,404,,inexistente (404/410)
+https://inovacao.ufrj.br/tecnologia/farmaco-anti-tumoral-com-atividade-inibidora-de-hdac/,404,,inexistente (404/410)
+https://www.watchesmechanical.com/,502,,erro do servidor (5xx)
+https://www.facebook.com/cppgrc/,400,,outro erro 4xx
+https://prpi.ufj.edu.br/home/missao-e-metas/,200,,funciona
+https://prpi.ufj.edu.br/equipe-prpi/,200,,funciona
+https://prpi.ufj.edu.br/contatos-prpi/,200,,funciona
+https://prpi.ufj.edu.br/2574-2/,200,,funciona
+https://prpi.ufj.edu.br/home/documentos/,200,,funciona
+https://prpi.ufj.edu.br/home/projetos-e-grupos-de-pesquisa/,200,,funciona
+https://prpi.ufj.edu.br/home/iniciacao-a-pesquisa/,200,,funciona
+https://prpi.ufj.edu.br/elementor-2782/,200,,funciona
+https://prpi.ufj.edu.br/home/projetos-e-grupos-de-pesquisa/coordenadores-de-pesquisa/,200,,funciona
+https://prpi.ufj.edu.br/vitrine-tecnologica/,200,,funciona
+https://prpi.ufj.edu.br/sobre/,200,,funciona
+https://prpi.ufj.edu.br/quem-somos/,200,,funciona
+https://prpi.ufj.edu.br/equipe-do-nucleo-de-inovacao-e-tecnologia/,200,,funciona
+https://prpi.ufj.edu.br/perguntas-frequentes/,200,,funciona
+https://prpi.ufj.edu.br/empresas-juniores/,200,,funciona
+https://prpi.ufj.edu.br/escritorio-de-projetos-em-pesquisa-e-inovacao/,200,,funciona
+https://cep.ufj.edu.br/,200,,funciona
+https://prpi.ufj.edu.br/inovacao-e-impacto/,200,,funciona
+https://prpi.ufj.edu.br/espaco-fisico-e-seguranca/,200,,funciona
+https://prpi.ufj.edu.br/inovacao-impacto/,200,,funciona
+https://prpi.ufj.edu.br/servicos-e-acesso/,200,,funciona
+https://prpi.ufj.edu.br/contato-e-localizacao/,200,,funciona
+https://prpi.ufj.edu.br/wp-content/uploads/sites/19/2026/11/atual-FORMULARIO_DE_AVALIACAO_PARA_PEDIDO_DE_PATENTE_E_MODELO_DE_UTILIDADE_PROGRAM-DE-COMPUTADOR-2.docx,200,,funciona
+https://prpi.ufj.edu.br/wp-content/uploads/sites/19/2026/08/checklist_para_acordo_de_pesquisa-1.pdf,200,,funciona
+https://prpi.ufj.edu.br/wp-content/uploads/sites/19/2026/08/ManualparaoDepositantedePatentes23setembro2015_versaoC_set_15.pdf,200,,funciona
+https://wa.me/message/FRRLK2RN2PTEJ1,400,,outro erro 4xx
+https://sites.unipampa.edu.br/nit/sobre-o-nit/,404,,inexistente (404/410)
+http://www2.unifap.br/nitt/,,ConnectionError,sem resposta
+http://redenamor.org/,403,,bloqueio ou acesso restrito
+https://sisgen.gov.br/,200,,funciona
+http://www2.unifap.br/nitt/pibiti-editais/,,ConnectionError,sem resposta
+http://www2.unifap.br/nitt/declaracao-frequencia-pibiti/,,ConnectionError,sem resposta
+http://www2.unifap.br/nitt/declaracao-rendimentos-cnpq-capes/,,ConnectionError,sem resposta
+http://www2.unifap.br/nitt/consultar-processos-sipac/,,ConnectionError,sem resposta
+http://www2.unifap.br/nitt/consultar-pagamentos-cnpq/,,ConnectionError,sem resposta
+https://sistemas.ufmt.br/ufmt.portalsistemas,200,,funciona
+https://www.uft.edu.br/inovacao/equipe-gestora,401,,bloqueio ou acesso restrito
+https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTcz,403,,bloqueio ou acesso restrito
+https://www.facebook.com/UFToficial,400,,outro erro 4xx
+https://www.linkedin.com/school/uftoficial/,999,,bloqueio ou acesso restrito
+https://site-antigo-2025.uffs.edu.br/institucional/a_uffs/consulta-previa-2023/,200,,funciona
+https://gov.br/,200,,funciona
+https://www.facebook.com/ufgdoficial,400,,outro erro 4xx
+http://hu-ufgd.ebserh.gov.br/,,ConnectTimeout,sem resposta
+https://nite.ufop.br/o-que-proteger,200,,funciona
+https://nite.ufop.br/patentes,200,,funciona
+https://nite.ufop.br/marcas,200,,funciona
+https://nite.ufop.br/desenho-industrial,200,,funciona
+https://nite.ufop.br/programa-de-computador,200,,funciona
+https://nite.ufop.br/direitos-autorais,200,,funciona
+https://nite.ufop.br/indica%C3%A7%C3%B5es-geogr%C3%A1ficas,200,,funciona
+https://nite.ufop.br/direitos-sui,200,,funciona
+https://nite.ufop.br/a%C3%A7%C3%A3o-jur%C3%ADdica,200,,funciona
+https://nite.ufop.br/rotinas-administrativas,200,,funciona
+https://nite.ufop.br/legisla%C3%A7%C3%B5es,200,,funciona
+https://nite.ufop.br/VitrineTecnologica,200,,funciona
+https://nite.ufop.br/biologia,200,,funciona
+https://nite.ufop.br/biotecnologia,200,,funciona
+https://nite.ufop.br/computacao,200,,funciona
+https://nite.ufop.br/engenharias,200,,funciona
+https://nite.ufop.br/farmacia,200,,funciona
+https://nite.ufop.br/fisica,200,,funciona
+https://nite.ufop.br/geotecnia,200,,funciona
+https://nite.ufop.br/quimica,200,,funciona
+https://nite.ufop.br/know-how,200,,funciona
+https://nite.ufop.br/compartilhamento-de-laboratorio,200,,funciona
+https://nite.ufop.br/maplab,200,,funciona
+https://nite.ufop.br/parcerias-0,200,,funciona
+https://nite.ufop.br/sites/default/files/nite/files/resolucao_cuni_2174_anexo_0.pdf?m=1585754463,200,,funciona
+https://www.linkedin.com/in/ag%C3%AAncia-uftm-de-inova%C3%A7%C3%A3o-464aa4266/,999,,bloqueio ou acesso restrito
+https://www.facebook.com/agenciauftm/?locale=ms_MY,400,,outro erro 4xx
+https://www.ufrgs.br/sedetec/gerencia-administrativa/,200,,funciona
+https://www.ufrgs.br/sedetec/comunicacao-institucional/,200,,funciona
+https://www.ufrgs.br/sedetec/bolsas-iniciacao-empreendedora-ufrgs-2026/,200,,funciona
+https://www.ufrgs.br/sedetec/edital-para-cooperacao-institucional/,200,,funciona
+https://www.ufrgs.br/finova/,200,,funciona
+https://www.ufrgs.br/sedetec/maratona-de-empreendedorismo-ufrgs-2026/,200,,funciona
+https://www.ufrgs.br/techtransfer/,200,,funciona
+https://www.ufrgs.br/sedetec/transformatec-2026-1/,200,,funciona
+https://www.ufrgs.br/sedetec/faq/,200,,funciona
+https://www.ufrgs.br/sedetec/category/noticia/,200,,funciona
+https://www.ufrgs.br/sedetec/chamadas-publicas/,200,,funciona
+https://www.ufrgs.br/sedetec/author/admin/,200,,funciona
+https://www.ufrgs.br/sedetec/wp-content/uploads/2024/06/Guia_MLCTI_-com-expediente.pdf,200,,funciona
+https://www.gov.br/agu/pt-br/composicao/procuradoria-geral-federal-1/consultoria-juridica/camara-permanente-da-ciencia-tecnologia-e-inovacao-1,404,,inexistente (404/410)
+https://www.ufrgs.br/sedetec/wp-content/uploads/2026/11/decisao102_2018_norma_dec_consun_naopublicavel_2018_102.pdf,200,,funciona
+https://www.ufrgs.br/sedetec/wp-content/uploads/2026/11/decisao016_2019_norma_dec_consun_publicavel_2019_016.pdf,200,,funciona
+https://www.ufrgs.br/sedetec/wp-content/uploads/2026/11/decisao193_2011norma_dec_consun_publicavel_2011_193.pdf,200,,funciona
+http://www.ufrgs.br/consun/legislacao/documentos/decisao-no-211-2017,404,,inexistente (404/410)
+https://www.ufrgs.br/sedetec/wp-content/uploads/2025/06/Portaria-349_2002_compressed.pdf,200,,funciona
+https://www.ufrgs.br/sedetec/wp-content/uploads/2025/06/Portaria-493_2002.pdf,200,,funciona
+https://www.ufrgs.br/sedetec/wp-content/uploads/2026/11/Portaria-CONSUN-2679_2011_Interacoes-Academicas_compressed.pdf,200,,funciona
+https://www.ufrgs.br/sedetec/wp-content/uploads/2019/04/Portaria-6869-24OUT-2013-substitui-Portaria-3064-1998.pdf,200,,funciona
+https://www.ufrgs.br/empreendedorismo/wp-content/uploads/2018/10/Portaria-n%C2%BA-7347-EJs-da-UFRGS.pdf,200,,funciona
+https://www.ufrgs.br/sedetec/wp-content/uploads/2022/09/Portaria-4318-Custos-Operacionais-Fundacoes-de-Apoio.pdf,200,,funciona
+https://www.ufrgs.br/sedetec/wp-content/uploads/2026/08/Portaria-no-50678-de-12ago2025-Valores-dos-Emolumentos-Unidades-UFRGS.pdf,200,,funciona
+https://sites.ufpe.br/vitrine/,200,,funciona
+https://sites.ufpe.br/vitrine/patentes/,200,,funciona
+https://sites.ufpe.br/vitrine/softwares/,200,,funciona
+https://sites.ufpe.br/vitrine/institucional/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/alimentos/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/biologia/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/biotecnologia/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/destaque/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/energia/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/engenharias/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/farmacia/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/fotonica/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/gas/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/inovacao-em-saude/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/materiais/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/medicamentos/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/meio-ambiente/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/nanotecnologia/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/patente-concedida/,200,,funciona
+https://sites.ufpe.br/vitrine/categoria/quimica/,200,,funciona
+https://sites.ufpe.br/vitrine/pontos-quanticos-de-cdse-marcadores-de-diesel/,200,,funciona
+https://sites.ufpe.br/vitrine/derivados-benziltiazolidino%cc%82nicos-uteis-no-tratamento-da-esquizofrenia/,200,,funciona
+https://sites.ufpe.br/vitrine/compostos-arilidenotiazolidinadionicos-com-atividade-hipoglicemica/,200,,funciona
+https://sites.ufpe.br/vitrine/moleculas-com-atividade-analgesica-sedativa-e-adjuvante-de-anestesico/,200,,funciona
+https://sites.ufpe.br/vitrine/dosimetro-imprimivel-para-radiacao-ultravioleta/,200,,funciona
+https://sites.ufpe.br/vitrine/malha-sintetica-de-algodao-impregnada-com-vitaminas-do-complexo-b-para-cicatrizacao-de-feridas/,200,,funciona
+https://sites.ufpe.br/vitrine/produto-na-forma-de-kit-reagente-para-moleculas-lipofilicas/,200,,funciona
+https://sites.ufpe.br/vitrine/produto-nanotecnologico-de-uma-formulacao-lipossomal-elastica-para-o-tratamento-da-obesidade-lipoma-lipodistrofia-e-gorduras-subcutaneas/,200,,funciona
+https://sites.ufpe.br/vitrine/aparato-para-confeccao-de-cavidade-em-recipiente-e-metodo-para-modificacao-de-recipiente-para-concepcao-de-espacador/,200,,funciona
+https://sites.ufpe.br/diretoriadeinovacao/,200,,funciona
+https://nite.ufop.br/apresentacao,200,,funciona
+https://nite.ufop.br/miss%C3%A3o,200,,funciona
+https://nite.ufop.br/equipe,200,,funciona
+https://nite.ufop.br/nite-em-numeros,200,,funciona
+https://nite.ufop.br/modelos-de-utilidade,200,,funciona
+https://nite.ufop.br/politica-de-inovacao,200,,funciona
+https://nite.ufop.br/user?destination=programa-de-computador,200,,funciona
+https://ufpi.br/equipe-nintec,200,,funciona
+https://ufpi.br/,200,,funciona
+https://ufpi.br/acesso-a-informacao,200,,funciona
+https://ufpi.br/conecta,200,,funciona
+https://sipac.ufpi.br/public/jsp/portal.jsf,200,,funciona
+https://www.gov.br/governodigital/pt-br/acessibilidade-digital,404,,inexistente (404/410)
+https://ufpi.br/nintec,200,,funciona
+https://ufpi.br/quem-somos-nintec,200,,funciona
+https://ufpi.br/contato-nintec,200,,funciona
+https://ufpi.br/patentes-nintec,200,,funciona
+https://ufpi.br/marcas-nintec,200,,funciona
+https://ufpi.br/programas-computador-nintec,200,,funciona
+https://ufpi.br/cultivar-nintec,200,,funciona
+https://ufpi.br/desenho-industrial-nintec,200,,funciona
+https://ufpi.br/formularios-nintec,200,,funciona
+https://ufpi.br/legislacao-nintec,200,,funciona
+https://ufpi.br/politica-pi-na-ufpi-nintec,200,,funciona
+https://ufpi.br/links-nintec,200,,funciona
+https://ufpi.br/palestras-nintec,200,,funciona
+https://ufpi.br/oquee-incubadora-nintec,404,,inexistente (404/410)
+https://ufpi.br/tipos-de-incubadoras-nintec,404,,inexistente (404/410)
+https://ufpi.br/conheca-a-ej-nintec,404,,inexistente (404/410)
+https://ufpi.br/ej-na-ufpi-nintec,404,,inexistente (404/410)
+https://ufpi.br/servicos-nintec,200,,funciona
+https://ufpi.br/processo-nintec,404,,inexistente (404/410)
+https://ufpi.br/formularios-valoracao-nintec,200,,funciona
+https://ufpi.br/documentos-valoracao-nintec,200,,funciona
+https://ufpi.br/portfolio-de-tecnologias-nintec,200,,funciona
+https://www.facebook.com/ufpioficial,400,,outro erro 4xx
+http://ufpi.br/parfor/,200,,funciona
+http://ufpi.br/pibid,200,,funciona
+http://www.leg.ufpi.br/prodocencia/,,ConnectionError,sem resposta
+http://leg.ufpi.br/lapetro/,,ConnectionError,sem resposta
+http://ufpi.br/desconecta.php,200,,funciona
+https://leg2.ufpi.br/,,ConnectTimeout,sem resposta
+https://ufpi.br/ensino,200,,funciona
+https://ufpi.br/ensino/tecnico,200,,funciona
+http://sigaa.ufpi.br/sigaa/public/curso/lista.jsf?nivel=G&aba=p-graduacao,200,,funciona
+https://ufpi.br/ensino/pos-graduacao,200,,funciona
+http://cead.ufpi.br/,200,,funciona
+https://ufpi.br/pesquisa,200,,funciona
+http://ufpi.br/iniciacao-cientifica-e-tecnologica-propesqi,200,,funciona
+https://sigaa.ufpi.br/sigaa/public/pesquisa/consulta_projetos.jsf?aba=p-pesquisa,200,,funciona
+http://ufpi.br/grupos-e-nucleos-de-pesquisa-propesqi,200,,funciona
+http://ufpi.br/projetos-de-infraestrutura-de-pesquisa-propesqi,200,,funciona
+https://ufpi.br/extensao,200,,funciona
+https://ufpi.br/extensao/programas-e-projetos,200,,funciona
+https://ufpi.br/extensao/linhas-de-extensao,200,,funciona
+https://ufpi.br/extensao/areas-tematicas,200,,funciona
+https://ufpi.br/extensao/modalidades-de-extensao,200,,funciona
+https://ufpi.br/extensao/diretrizes-de-extensao,200,,funciona
+http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique,,ReadTimeout,sem resposta
+http://www.gov.br/acessoainformacao/,200,,funciona
+https://www.unb.br/institucional/unidades-academicas/institutos,404,,inexistente (404/410)
+http://estudenaunb.unb.br/,,ConnectionError,sem resposta
+http://www.unb.br/estrutura-administrativa?menu=425,404,,inexistente (404/410)
+https://webmail.unb.br/,,ConnectTimeout,sem resposta
+https://cdt.unb.br/mapa-do-site?view=html&id=0,404,,inexistente (404/410)
+https://sistema.ouvidorias.gov.br/,200,,funciona
+http://dpi.unb.br/pt/,404,,inexistente (404/410)
+https://cdt.unb.br/pt-br/empreendedorismo/empreendedorismo-2,404,,inexistente (404/410)
+http://www.profnit.unb.br/,200,,funciona
+https://ufob.edu.br/ensino/atividades-remotas,,TooManyRedirects,sem resposta
+https://ufob.edu.br/pesquisa/revistas,200,,funciona
+https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTc5,403,,bloqueio ou acesso restrito
+https://www.gov.br/mds/pt-br/pt-br/acesso-a-informacao/privacidade-e-protecao-de-dados,404,,inexistente (404/410)
+http://www.inpi.gov.br/servicos/perguntas-frequentes-paginas-internas/perguntas-frequentes-patente,404,,inexistente (404/410)
+https://www2.ufjf.br/critt/wp-content/themes/setoresMD_v4/acessibilidade.php,404,,inexistente (404/410)
+https://ufal.br/ufal/ensino/pos-graduacao,200,,funciona
+https://www.facebook.com/protec.ufam,400,,outro erro 4xx
+https://agir.ufrn.br/strapi/uploads/CHECKLIST_PROGRAMA_DE_COMPUTADOR_Atualizado_ba05231de4.docx,200,,funciona
+https://agir.ufrn.br/strapi/uploads/tipos_de_programa_3_250762dded.pdf,200,,funciona
+https://agir.ufrn.br/strapi/uploads/campo_de_aplicacao_2_019297fb32.pdf,200,,funciona
+https://agir.ufrn.br/strapi/uploads/CHECKLIST_MARCA_1310806557.docx,200,,funciona
+https://www.unifesp.br/sobre-o-portal-invi,,ReadTimeout,sem resposta
+https://www.unifesp.br/relatar-erro,,ReadTimeout,sem resposta
+https://www.facebook.com/Unifespoficial/,400,,outro erro 4xx
+https://pt.linkedin.com/school/unifesp/,999,,bloqueio ou acesso restrito
+https://medium.com/@unifesp,403,,bloqueio ou acesso restrito
+https://www.unifesp.br/reitoria/proadmin/politica-de-cookies,503,,erro do servidor (5xx)
+https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=191218&id_orgao_publicacao=0,403,,bloqueio ou acesso restrito
+https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=344780&id_orgao_publicacao=0,403,,bloqueio ou acesso restrito
+https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=392181&id_orgao_publicacao=0,403,,bloqueio ou acesso restrito
+https://ufr.edu.br/portal/wp-content/uploads/2020/05/RESOLUCAO-CONSUNI-No-33.pdf,403,,bloqueio ou acesso restrito
+https://sei.ufr.edu.br/sei/controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0,403,,bloqueio ou acesso restrito
+http://facebook.com/unifesspaoficial,400,,outro erro 4xx
+http://www.redenamor.org/,403,,bloqueio ou acesso restrito
+http://www.mcti.gov.br/,403,,bloqueio ou acesso restrito
+https://www.brasil.gov.br/,,ConnectTimeout,sem resposta
+https://www.brasil.gov.br/barra,,ConnectTimeout,sem resposta
+https://webmail.ufs.br/,404,,inexistente (404/410)
+https://www.sigaa.ufs.br/sigaa/public/centro/lista.jsf?aba=p-academico,503,,erro do servidor (5xx)
+https://www.sigaa.ufs.br/sigaa/public/centro/portal.jsf?lc=pt_BR&id=87,503,,erro do servidor (5xx)
+http://www.facebook.com/UFSoficial,400,,outro erro 4xx
+http://twitter.com/ascomufs?lang=pt,520,,erro do servidor (5xx)
+http://www.inpi.gov.br/menu-servicos/patente/in_31_in_17_2013_administrativo_versao_03_12_2013_0.pdf,404,,inexistente (404/410)
+http://www.inpi.gov.br/menu-servicos/patente/in_030_in_17_2013_exame_tecnico_versao_final_03_12_2013-1-_1_0.pdf,404,,inexistente (404/410)
+https://nite.ufop.br/vis%C3%A3o,200,,funciona
+https://nite.ufop.br/user?destination=equipe,200,,funciona
+https://ufsb.edu.br/nit/acessibilidade,500,,erro do servidor (5xx)
+https://pt-br.facebook.com/faceufsb/,400,,outro erro 4xx
+http://ufsb.edu.br/,500,,erro do servidor (5xx)
+http://www.brasil.gov.br/,,ConnectTimeout,sem resposta
+https://citt.unir.br/pagina/exibir/*,400,,outro erro 4xx
+https://www.facebook.com/sharer/sharer.php?u=https://citt.unir.br/pagina/exibir/2872,400,,outro erro 4xx
+https://ufrr.br/wp-login.php,200,,funciona
+https://ufrr.br/historia-ufrr/,200,,funciona
+https://ufrr.br/campi/,200,,funciona
+https://ufrr.br/reitoria/,200,,funciona
+https://ufrr.br/pro-reitorias/,200,,funciona
+https://ufrr.br/conselhos/,200,,funciona
+https://ufrr.br/centros-e-institutos/,200,,funciona
+https://ufrr.br/comitesecomissoes/,200,,funciona
+https://ufrr.br/cap,200,,funciona
+https://antigo.ufrr.br/eagro,,ConnectTimeout,sem resposta
+https://ufrr.br/crint,200,,funciona
+https://eagendas.cgu.gov.br/?filtro_orgao=1139&filtro_cargo=REITOR&filtro_servidor=4119,,ReadTimeout,sem resposta
+https://ufrr.br/rtv,200,,funciona
+https://ufrr.br/academia/,200,,funciona
+https://ufrr.br/caf/,200,,funciona
+https://ufrr.br/unidade-de-saude/,200,,funciona
+https://ufrr.br/complexo-veterinario/,200,,funciona
+https://ufrr.br/divisao-de-acompanhamento-social-e-psicopedagogico-dasp/,200,,funciona
+https://ufrr.br/servico-de-atendimento-psicologico-sap/,200,,funciona
+https://ufrr.br/editora,200,,funciona
+https://ufrr.br/cartoes/documentos-institucionais/,200,,funciona
+https://ufrr.br/identidade-visual/,200,,funciona
+https://ufrr.br/proplan/transparencia-e-prestacao-de-contas-da-ufrr/,200,,funciona
+https://ufrr.br/cartoes/servicos-e-informacoes/,200,,funciona
+https://ufrr.br/proplan/acesso-a-informacao-da-ufrr/,200,,funciona
+https://ufrr.br/proplan/protecao-de-dados-pessoais-na-ufrr/,200,,funciona
+https://ufrr.br/telessaude/,200,,funciona
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fufrr.br%2Ffale-conosco%2F&t=Fale%20Conosco,400,,outro erro 4xx
+https://www.linkedin.com/shareArticle?mini=true&title=Fale%20Conosco&url=https%3A%2F%2Fufrr.br%2Ffale-conosco%2F,403,,bloqueio ou acesso restrito
+https://profsaude-abrasco.fiocruz.br/,200,,funciona
+https://ufrr.br/redecim/,200,,funciona
+https://www.facebook.com/UFRRoficial,400,,outro erro 4xx
+https://portal.unila.edu.br/mapadosite,200,,funciona
+http://facebook.com/unila.oficial,400,,outro erro 4xx
+https://portal.unila.edu.br/prppg/pesquisa/projetos,200,,funciona
+https://portal.unila.edu.br/prppg/pesquisa/fomento,200,,funciona
+https://portal.unila.edu.br/prppg/pesquisa/agencias,200,,funciona
+https://portal.unila.edu.br/prppg/pesquisa/processos-seletivos,200,,funciona
+https://portal.unila.edu.br/prppg/pesquisa/bolsas-2,200,,funciona
+https://portal.unila.edu.br/prppg/inovacao/fundacoes-de-apoio,200,,funciona
+https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/apresentacao,200,,funciona
+https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/noticias,200,,funciona
+https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/espaco-do-inventor,200,,funciona
+https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/politicas-de-inovacao,200,,funciona
+https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/copy_of_propriedade-intelectual,200,,funciona
+https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/transferencia-de-tecnologia,200,,funciona
+http://atendimento.ufes.br/,503,,erro do servidor (5xx)
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=133&Itemid=324,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=33&Itemid=140,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_blankcomponent&view=default&Itemid=142,200,,funciona
+https://nit.ufra.edu.br/,200,,funciona
+https://www.facebook.com/UFRAOficial/,400,,outro erro 4xx
+https://twitter.com/UfraOficial,404,,inexistente (404/410)
+http://sipac.ufra.edu.br/public/jsp/portal.jsf,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=74&Itemid=132,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=76&Itemid=277,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=75&Itemid=278,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=77&Itemid=281,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=78&Itemid=284,200,,funciona
+https://nit.ufra.edu.br/images/Pol%C3%ADtica_de_Inova%C3%A7%C3%A3o_UFRA_Ratificada.pdf,200,,funciona
+https://sisgen.gov.br/download/Manual_SisGen.pdf,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=80&Itemid=112,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=81&Itemid=113,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=82&Itemid=114,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=84&Itemid=115,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=104&Itemid=303,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=117&Itemid=317,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=93&Itemid=296,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=94&Itemid=297,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=97&Itemid=300,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=98&Itemid=301,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=95&Itemid=298,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=96&Itemid=299,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=108&Itemid=308,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=112&Itemid=313,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=111&Itemid=312,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=121&Itemid=319,200,,funciona
+https://novo.ufra.edu.br/,200,,funciona
+https://proped.ufra.edu.br/,200,,funciona
+https://www.gov.br/mma/pt-br/assuntos/biodiversidade/patrimonio-genetico,404,,inexistente (404/410)
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=133:vitrine-tecnologica&catid=57&Itemid=324,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=category&id=57&Itemid=311,200,,funciona
+https://nit.ufra.edu.br/index.php?,200,,funciona
+http://150.161.50.54:8080/web/guest/nucleodeacessibilidade,,ConnectTimeout,sem resposta
+https://www.ufpe.br/agencia/fale-conosco,404,,inexistente (404/410)
+https://www.ufpe.br/ppgba,200,,funciona
+https://www.ufpe.br/rpf,200,,funciona
+https://www.ufpe.br/expo,200,,funciona
+https://www.ufpe.br/ccad,200,,funciona
+https://www.ufpe.br/pereira,200,,funciona
+https://www.ufpe.br/especializacao-planejamento-tributario,200,,funciona
+https://www.ufpe.br/portalegressos,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=74:contatos&catid=30&Itemid=132,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=category&id=33&Itemid=125,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=category&id=30&Itemid=125,200,,funciona
+https://instagram.com/unifesspa_oficial/,200,,funciona
+https://web.whatsapp.com/send?text=https%3A%2F%2Fufcinova.ufc.br%2Fpt%2Fbiblioteca%2Flegislacao,400,,outro erro 4xx
+https://www.facebook.com/sharer/sharer.php?u=https://ufcinova.ufc.br/pt/biblioteca/legislacao,400,,outro erro 4xx
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fufcinova.ufc.br%2Fpt%2Fbiblioteca%2Flegislacao,403,,bloqueio ou acesso restrito
+https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTgz,403,,bloqueio ou acesso restrito
+https://www.linkedin.com/school/ufcinforma,999,,bloqueio ou acesso restrito
+https://quixada.ufc.br/,200,,funciona
+https://crateus.ufc.br/,200,,funciona
+https://russas.ufc.br/,200,,funciona
+http://www.ufopa.edu.br/,,ConnectTimeout,sem resposta
+http://www.ufopa.edu.br/ufopa/comunica/noticias/ufopa-tem-segunda-patente-aprovada-pelo-inpi/,,ConnectTimeout,sem resposta
+https://ait.ufopa.edu.br/ait/comunica/noticias/2025/equipe-do-santander-visita-a-ufopa-para-conhecer-iniciativas-de-inovacao-e-bioeconomia/,,ConnectTimeout,sem resposta
+https://ait.ufopa.edu.br/ctic,,ConnectTimeout,sem resposta
+https://www.facebook.com/ufacoficial,400,,outro erro 4xx
+https://www.instagram.com/https://www.instagram.com/ufac_oficial/,404,,inexistente (404/410)
+https://www.facebook.com/agenciaintelectoUFU/,400,,outro erro 4xx
+http://portais.univasf.edu.br/nit/contato,,ConnectTimeout,sem resposta
+https://servicos.gov.br/,403,,bloqueio ou acesso restrito
+http://www.fazenda.gov.br/,,ConnectTimeout,sem resposta
+http://www.transportes.gov.br/,,ConnectionError,sem resposta
+http://www.mdic.gov.br/,403,,bloqueio ou acesso restrito
+http://www.planejamento.gov.br/,,ConnectionError,sem resposta
+http://www.segov.gov.br/,200,,funciona
+https://desconecta.ufdpar.edu.br/,,ConnectionError,sem resposta
+https://www.ufrgs.br/vitrinetecnologica/category/agronegocio/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/quimica/processo-para-reducao-do-teor-de-cloro-em-poeiras-de-aciaria/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/maquinas-e-equipamentos/maquina-de-solda-por-friccao-a-topo-em-elementos-tubulares/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/quimica/silicas-hibridas-aplicados-a-pre-concentracao-e-adsorcao-seletiva-de-especies-mercurio/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/biodiversidade-e-meio-ambiente/clonagem-de-plantas-adultas-selecionadas-de-eucalyptus-ssp-pelo-processo-de-regeneracao-in-vitro-por-embriogenese-somatica/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/category/biodiversidade-e-meio-ambiente/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/category/biotecnologia/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/saude-e-bem-estar/extratos-de-pediastrum-boryanum-processo-de-obtencao-dos-mesmos-e-formulacoes-farmaceuticas-e-cosmeticas-contendo-biomassa-de-p-boryanum-extratos-ou-compostos-obtidos-a-partir-da-mesma/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/utilidades/luminaria-individual-para-assentos-poltronas-de-meios-de-transporte-e-de-salas-de-comando/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/category/utilidades/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/desenho-industrial/configuracao-aplicada-em-vaso-para-folhagens/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/category/desenho-industrial/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/category/utilidades/design/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/software/localisagro-busca-simplificada-de-dados-climaticos/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/page/2/?portfolioCats=48,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/page/3/?portfolioCats=48,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/category/alimentos/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/category/biocombustiveis/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/category/construcao-civil/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/category/cultivares/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/category/defesa-nacional-e-seguranca-publica/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/category/recursos-naturais/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/tag/acessorio/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/tag/anodizacao/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/tag/catalisador/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/tag/concreto/,200,,funciona
+https://www.ufrgs.br/vitrinetecnologica/tag/corrosion/,200,,funciona
+https://www.facebook.com/utfpr.campusapucarana,400,,outro erro 4xx
+https://www.facebook.com/utfprcampomourao,400,,outro erro 4xx
+https://nite.ufop.br/user?destination=VitrineTecnologica,200,,funciona
+https://portal.unila.edu.br/mestrado,200,,funciona
+https://portal.unila.edu.br/prae/assistencia-estudantil/alojamento-estudantil,200,,funciona
+https://portal.unila.edu.br/prae/assistencia-estudantil/auxilios,200,,funciona
+https://portal.unila.edu.br/secafe,200,,funciona
+https://portal.unila.edu.br/prppg/pesquisa,200,,funciona
+https://portal.unila.edu.br/prppg/pesquisa/programas,200,,funciona
+https://portal.unila.edu.br/prppg/comissoes-pesquisa,200,,funciona
+https://portal.unila.edu.br/prppg/inovacao/,200,,funciona
+https://portal.unila.edu.br/imea,200,,funciona
+https://portal.unila.edu.br/proex/acoesemvigencia,200,,funciona
+https://portal.unila.edu.br/proex/grupos-artisticos/exposicoes,200,,funciona
+https://portal.unila.edu.br/proex/grupos-artisticos/apresentacoes-culturais,200,,funciona
+https://portal.unila.edu.br/proex/comunica_extensao/anuario,200,,funciona
+https://portal.unila.edu.br/proint,200,,funciona
+https://portal.unila.edu.br/proint/relacoes-internacionais/apoio-estrangeiro/,200,,funciona
+https://portal.unila.edu.br/proint/convenios,200,,funciona
+https://portal.unila.edu.br/proint/mobilidade,200,,funciona
+https://portal.unila.edu.br/secom/imprensa,200,,funciona
+https://portal.unila.edu.br/secom/servicos-da-secom,200,,funciona
+https://portal.unila.edu.br/secom/produtos-da-secom,200,,funciona
+https://portal.unila.edu.br/secom/canais-da-secom,200,,funciona
+https://portal.unila.edu.br/biblioteca/biunila,200,,funciona
+https://portal.unila.edu.br/editora,200,,funciona
+https://www.youtube.com/@institutoipeufrpe3158,404,,inexistente (404/410)
+https://www.linkedin.com/company/ipeufrpe/mycompany,999,,bloqueio ou acesso restrito
+https://www.ipe.ufrpe.br/,200,,funciona
+http://seg.ufrpe.br/sites/default/files/resolucoes/RECU297.2023%20ALTERA%20REG.%20DO%20IPE.pdf,404,,inexistente (404/410)
+https://desenv.inovacao.ufrpe.br/sobre,500,,erro do servidor (5xx)
+https://www.facebook.com/sinova.ufsc/,400,,outro erro 4xx
+http://www.trabalho.gov.br/,200,,funciona
+https://sipac.ufdpar.edu.br/public/jsp/portal.jsf,200,,funciona
+https://ufrr.br/nit/noticias/__trashed/,200,,funciona
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fufrr.br%2Fnit%2Fnoticias%2Fufrr-obtem-primeiro-registro-de-titularidade-de-programa-de-computador-no-inpi-2%2F&t=UFRR%20obt%C3%A9m%20primeiro%20registro%20de%20titularidade%20de%20programa%20de%20computador%20no%20INPI,400,,outro erro 4xx
+https://www.linkedin.com/shareArticle?mini=true&title=UFRR%20obt%C3%A9m%20primeiro%20registro%20de%20titularidade%20de%20programa%20de%20computador%20no%20INPI&url=https%3A%2F%2Fufrr.br%2Fnit%2Fnoticias%2Fufrr-obtem-primeiro-registro-de-titularidade-de-programa-de-computador-no-inpi-2%2F,403,,bloqueio ou acesso restrito
+https://ufrr.br/nit/noticias/ufrr-obtem-primeiro-registro-de-titularidade-de-programa-de-computador-no-inpi-2/,200,,funciona
+https://ufrr.br/nit/pasta/nit/,200,,funciona
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fufrr.br%2Fnit%2Fnoticias%2Fo-nucleo-de-inovacao-tecnologica-nit%2F&t=O%20N%C3%BAcleo%20de%20Inova%C3%A7%C3%A3o%20Tecnol%C3%B3gica%20%28NIT%29,400,,outro erro 4xx
+https://www.linkedin.com/shareArticle?mini=true&title=O%20N%C3%BAcleo%20de%20Inova%C3%A7%C3%A3o%20Tecnol%C3%B3gica%20%28NIT%29&url=https%3A%2F%2Fufrr.br%2Fnit%2Fnoticias%2Fo-nucleo-de-inovacao-tecnologica-nit%2F,403,,bloqueio ou acesso restrito
+https://ufrr.br/nit/noticias/o-nucleo-de-inovacao-tecnologica-nit/,200,,funciona
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fufrr.br%2Fnit%2Fnoticias%2F__trashed%2F&t=Acad%C3%AAmicos%20do%20PROFNIT%20participam%20de%20Oficina%20Profissional%20no%20NIT,400,,outro erro 4xx
+https://www.linkedin.com/shareArticle?mini=true&title=Acad%C3%AAmicos%20do%20PROFNIT%20participam%20de%20Oficina%20Profissional%20no%20NIT&url=https%3A%2F%2Fufrr.br%2Fnit%2Fnoticias%2F__trashed%2F,403,,bloqueio ou acesso restrito
+https://ufrr.br/nit/documentos/,200,,funciona
+https://ufrr.br/nit/editais/,200,,funciona
+https://ufrr.br/nit/eventos/,200,,funciona
+https://ufrr.br/nit/legislacao/,200,,funciona
+https://ufrr.br/nit/materiais/,200,,funciona
+https://ufrr.br/nit/planejamento/,200,,funciona
+https://agir.ufrn.br/en,503,,erro do servidor (5xx)
+https://www.gov.br/pt-br/participacao-social/,200,,funciona
+http://www.itamaraty.gov.br/,200,,funciona
+http://cidadania.gov.br/,200,,funciona
+http://www.mme.gov.br/,200,,funciona
+http://www.mctic.gov.br/,200,,funciona
+http://www.mma.gov.br/,200,,funciona
+http://www.cgu.gov.br/,200,,funciona
+http://www.agu.gov.br/,200,,funciona
+http://www.gov.br/planalto,200,,funciona
+https://www.sistemas.univasf.edu.br/sismapci/,200,,funciona
+http://nit.ifsertao-pe.edu.br/index.php/sobr-a-isa,404,,inexistente (404/410)
+http://portais.univasf.edu.br/sti,,ConnectTimeout,sem resposta
+https://blogprpi.ufca.edu.br/nit/,404,,inexistente (404/410)
+http://sites.ufca.edu.br/prpi/,,ConnectTimeout,sem resposta
+https://blogprpi.ufca.edu.br/?page_id=2255,404,,inexistente (404/410)
+https://www.facebook.com/prpiufcaoficial/,400,,outro erro 4xx
+https://proiti.furg.br/fale-conosco,404,,inexistente (404/410)
+https://proiti.furg.br/38,404,,inexistente (404/410)
+http://www.vlibras.gov.br/,200,,funciona
+https://cppg.catalao.ufg.br/p/9328-equipe-da-pro-reitoria-pro-tempore-de-pesquisa-pos-graduacao-e-inovacao-propesq,200,,funciona
+https://portalsig.ufg.br/p/20304-importar-validar-e-editar-producoes,200,,funciona
+https://www.pep.uff.br/,403,,bloqueio ou acesso restrito
+https://agir.uff.br/categoria/chamamentos/,200,,funciona
+https://agir.uff.br/contatos/,200,,funciona
+https://www.facebook.com/UFF.AGIR,400,,outro erro 4xx
+https://www.ufrgs.br/startups/,200,,funciona
+https://www.ufrgs.br/sedetec/legislacao/,200,,funciona
+https://www.ufrgs.br/sedetec/wp-content/uploads/2026/10/SEDETEC-1-1.png,200,,funciona
+https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.ufrgs.br%2Fsedetec%2Fsedetec-lanca-sistema-para-propriedade-intelectual%2F&t=SEDETEC%20lan%C3%A7a%20sistema%20para%20gest%C3%A3o%20de%20Propriedade%20Intelectual%20da%20UFRGS,400,,outro erro 4xx
+https://www.linkedin.com/shareArticle?mini=true&url=https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/&title=SEDETEC%20lan%C3%A7a%20sistema%20para%20gest%C3%A3o%20de%20Propriedade%20Intelectual%20da%20UFRGS&summary=Parceria%20entre%20SEDETEC%2C%20PROPLAN%20e%20CPD%20viabiliza%20o%20desenvolvimento%20de%20um%20sistema%20de%20Propriedade%20Intelectual%20pr%C3%B3prio%20da%20Universidade%C2%A0%0D%0A%0D%0ANa%20segunda-feira%2C%2026%20de%20outubro%20de%202026%2C%20foi%20marcado%20um%20importante%20avan%C3%A7o%20no%20fortalecimento%20da%20cultura%20de%20inova%C3%A7%C3%A3o%20e%20de%20t,403,,bloqueio ou acesso restrito
+https://www.ufrgs.br/sedetec/sedetec-participa-do-ii-encontro-tecnico-juridico-de-educacao-e-cti/,200,,funciona
+https://www.ufrgs.br/sedetec/sedetec-contribui-com-propostas-de-pi-e-governanca-nos-debates-sobre-diretrizes-de-ia-generativa-na-ufrgs/,200,,funciona
+https://www.ufrgs.br/sedetec/sedetec-disponibiliza-faq-atualizado/,200,,funciona
+https://agir.ufrn.br/documentos,200,,funciona
+https://www.linkedin.com/in/agits-unifesp-29829a355,999,,bloqueio ou acesso restrito
+https://www.facebook.com/people/AGITS-Unifesp/61577292527348/,400,,outro erro 4xx
+http://www.ufs.br/,200,,funciona
+http://reitoria.ufs.br/pagina/5739-apresentacao,200,,funciona
+http://laranjeiras.ufs.br/pagina/446-universidade-federal-de-sergipe-campus-de-laranjeiras,200,,funciona
+http://lagarto.ufs.br/pagina/18926-campus-universitario-professor-antonio-garcia-filho,200,,funciona
+https://ufpi.br/ultimas-noticias-nintec/69862-primeira-edicao-do-cajuin-atraiu-discentes-e-docentes-para-conferir-palestra-e-vivencias-empresariais-com-prof-ricardo-lira,200,,funciona
+https://ufpi.br/ultimas-noticias-nintec/69763-gaai-da-ufpi-e-selecionado-e-tera-palco-exclusivo-na-campus-party-2026,200,,funciona
+https://ufpi.br/ultimas-noticias-nintec/69452-lei-da-inovacao-da-ufpi-aprovada-pela-resolucao-036-9,200,,funciona
+https://ufpi.br/index.php?Itemid=1693,200,,funciona
+https://ufpi.br/pt/assinter,200,,funciona
+https://ufpi.br/praec,200,,funciona
+http://www2.ufac.br/site/contato,404,,inexistente (404/410)
+http://www.servicos.gov.br/?pk_campaign=barrabrasil&orgao=http://estruturaorganizacional.dados.gov.br/doc/unidade-organizacional/26,403,,bloqueio ou acesso restrito
+http://facebook.com/ufacoficial,400,,outro erro 4xx
+http://www2.ufac.br/site/antigo/contato,404,,inexistente (404/410)
+https://web.whatsapp.com/send?text=https%3A%2F%2Fufcinova.ufc.br%2Fpt%2Fservicos%2Fpropriedade-intelectual,400,,outro erro 4xx
+https://www.facebook.com/sharer/sharer.php?u=https://ufcinova.ufc.br/pt/servicos/propriedade-intelectual,400,,outro erro 4xx
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fufcinova.ufc.br%2Fpt%2Fservicos%2Fpropriedade-intelectual,403,,bloqueio ou acesso restrito
+https://web.archive.org/web/20260212090722/http://www.inpi.gov.br/pedidos-em-etapas/entenda,429,,bloqueio ou acesso restrito
+https://web.archive.org/web/20260212090722/https://repositorio.ufc.br/handle/riufc/73742,429,,bloqueio ou acesso restrito
+https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/conceitos-e-pre-requisitos-legais/,429,,bloqueio ou acesso restrito
+https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/passo-a-passo-para-realizar-o-registro-de-uma-patente-de-titularidade-unica-da-ufc/,429,,bloqueio ou acesso restrito
+https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/auxilio-aos-inventores-e-inventoras/,429,,bloqueio ou acesso restrito
+https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/cotitularidade/,200,,funciona
+https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/instrucoes-para-internacionalizacao-de-pedido-de-patente/,429,,bloqueio ou acesso restrito
+https://web.archive.org/web/20260212090722/https://www.gov.br/inpi/pt-br/acesso-a-informacao/perguntas-frequentes/patentes,429,,bloqueio ou acesso restrito
+https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/conceitos-e-pre-requisitos-legais-2/,429,,bloqueio ou acesso restrito
+https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/passo-a-passo-para-realizar-a-protecao-pela-ufc/,,ConnectionError,sem resposta
+https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/auxilio-aos-criadores-e-as-criadoras/,,ConnectionError,sem resposta
+https://web.archive.org/web/20260212090722/https://www.gov.br/inpi/pt-br/acesso-a-informacao/perguntas-frequentes/programas-de-computador,,ConnectionError,sem resposta
+https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/conceitos-e-pre-requisitos-legais-3/,,ConnectionError,sem resposta
+https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/passo-a-passo-para-realizar-o-deposito-de-desenho-industrial-pela-ufc/,,ConnectionError,sem resposta
+https://web.archive.org/web/20260212090722/https://ufcinova.ufc.br/pt/auxilio-aos-criadores-e-criadoras/,,ConnectionError,sem resposta
+https://web.archive.org/web/20260212090722/https://www.catbio.ufc.br/,,ConnectionError,sem resposta
+https://inova.ufabc.edu.br/acessibilidade/acessibilidade,404,,inexistente (404/410)
+https://www.facebook.com/inovaufabc,400,,outro erro 4xx
+https://ufpr.br/prpi/rascunho-automatico/,404,,inexistente (404/410)
+http://www.prae.ufpr.br/prae/,404,,inexistente (404/410)
+https://sinova.sites.ufsc.br/,200,,funciona
+https://tramitafacil.ufsc.br/que-tipo-de-instrumento-contratual/,200,,funciona
+https://proiti.furg.br/agenda,404,,inexistente (404/410)
+https://www.facebook.com/FURGinstitucional2,400,,outro erro 4xx
+https://portal.ufrrj.br/pro-reitoria-de-assuntos-estudantis/,404,,inexistente (404/410)
+https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/canais-de-comunicacao,200,,funciona
+https://ufcspa.edu.br/english/,200,,funciona
+https://ufcspa.edu.br/estude-na-ufcspa/estudante-internacional,200,,funciona
+https://ufcspa.edu.br/vida-academica/biblioteca,200,,funciona
+https://www.unirio.br/propgpi/propg/diretoria-de-inovacao-tecnologica-cultural-e-social/resolveuid/3bc6aa826cf54abe8ae952de4f474c7f,404,,inexistente (404/410)
+https://livre.ufvjm.edu.br/portal?r=,,ConnectionError,sem resposta
+https://livre.ufvjm.edu.br/portal?r=universidade/historia,,ConnectionError,sem resposta
+https://livre.ufvjm.edu.br/portal?r=universidade/localizacao,,ConnectionError,sem resposta
+https://livre.ufvjm.edu.br/portal?r=universidade/contatos,,ConnectionError,sem resposta
+https://portalpadrao.ufma.br/ageufma/inovacao/transferencia-de-tecnologia,404,,inexistente (404/410)
+https://portalpadrao.ufma.br/ageufma/inovacao/projetos-de-inovacao,404,,inexistente (404/410)
+https://portalpadrao.ufma.br/ageufma/inovacao/difusao-tecnologica,404,,inexistente (404/410)
+https://portalpadrao.ufma.br/ageufma/inovacao/coordenacao-de-prestacao_de_servicos,404,,inexistente (404/410)
+https://portalpadrao.ufma.br/ageufma/inovacao/coordenacao_propriedade_intelectual_transferencia_tecnologica,404,,inexistente (404/410)
+https://ufr.edu.br/sie/marco-legal-de-ciencia-e-tecnologia/,403,,bloqueio ou acesso restrito
+https://ufr.edu.br/sie,403,,bloqueio ou acesso restrito
+https://www.ufr.edu.br/,403,,bloqueio ou acesso restrito
+https://www.ufr.edu.br/sie/categoria/noticias,403,,bloqueio ou acesso restrito
+https://ufr.edu.br/sie/noticias/,403,,bloqueio ou acesso restrito
+https://www.facebook.com/ufr.edu.br,400,,outro erro 4xx
+https://abstartups.com.br/wp-content/uploads/2021/08/Guia-Marco-Legal-Startups.pdf,404,,inexistente (404/410)
+https://ufr.edu.br/portal/wp-content/uploads/2020/05/RESOLUCAO-CONSUNI-No-25-5.pdf,403,,bloqueio ou acesso restrito
+https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=389608&id_orgao_publicacao=0,403,,bloqueio ou acesso restrito
+https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=625833&id_orgao_publicacao=0,403,,bloqueio ou acesso restrito
+https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=112394&id_orgao_publicacao=0,403,,bloqueio ou acesso restrito
+https://ufr.edu.br/portal/wp-content/uploads/2020/05/RESOLUCAO-CONSUNI-No-35.pdf,403,,bloqueio ou acesso restrito
+https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=571963&id_orgao_publicacao=0,403,,bloqueio ou acesso restrito
+https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=886477&id_orgao_publicacao=0,403,,bloqueio ou acesso restrito
+https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=31827&id_orgao_publicacao=0,403,,bloqueio ou acesso restrito
+https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=202833&id_orgao_publicacao=0,403,,bloqueio ou acesso restrito
+https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=382769&id_orgao_publicacao=0,403,,bloqueio ou acesso restrito
+https://ufr.edu.br/portal/wp-content/uploads/2020/05/RESOLUCAO-CONSUNI-N%C2%B0-32-1.pdf,403,,bloqueio ou acesso restrito
+https://ufr.edu.br/proeg/,403,,bloqueio ou acesso restrito
+https://ufr.edu.br/propgp/,403,,bloqueio ou acesso restrito
+https://ufr.edu.br/proexa/,403,,bloqueio ou acesso restrito
+https://ufr.edu.br/progep/,403,,bloqueio ou acesso restrito
+https://ufr.edu.br/proinfra/,403,,bloqueio ou acesso restrito
+https://ufr.edu.br/proplad/,403,,bloqueio ou acesso restrito
+https://ufr.edu.br/protic/,429,,bloqueio ou acesso restrito
+https://ufr.edu.br/sac/,429,,bloqueio ou acesso restrito
+https://ufr.edu.br/sie/,429,,bloqueio ou acesso restrito
+https://ufr.edu.br/facap/,429,,bloqueio ou acesso restrito
+https://ufr.edu.br/fcs/,429,,bloqueio ou acesso restrito
+https://ufr.edu.br/icat/,429,,bloqueio ou acesso restrito
+https://ufr.edu.br/icen/,429,,bloqueio ou acesso restrito
+https://ufr.edu.br/ichs/,429,,bloqueio ou acesso restrito
+https://www.ctit.ufmg.br/projeto/audiogram-web/,200,,funciona
+https://www.ctit.ufmg.br/projeto/catalogo-de-acoes-climaticas/,200,,funciona
+https://www.ctit.ufmg.br/projeto/formularios-de-caracterizacao-do-municipio/,200,,funciona
+https://www.ctit.ufmg.br/projeto/macrociclicos-de-zinco-associados-a-pontos-de-carbono-em-medicamentos-para-tratar-leucemia-e-linfomas/,200,,funciona
+https://www.ctit.ufmg.br/projeto/composicoes-antivirais/,200,,funciona
+https://www.ctit.ufmg.br/projeto/metodo-nao-destrutivo-para-estimativa-do-coeficiente-de-migracao-ionica-em-concreto-utilizando-ultrassonografia-resistividade-eletrica-e-aprendizado-de-maquina/,200,,funciona
+https://www.ctit.ufmg.br/projeto/processo-de-producao-de-proteina-quimerica-gene-composicao-imunogenica/,200,,funciona
+https://www.ctit.ufmg.br/projeto/t-mirim/,200,,funciona
+https://www.ctit.ufmg.br/projeto/mapa-da-mineracao-de-minas-gerais/,200,,funciona
+https://www.ctit.ufmg.br/projeto/plataforma-flautim-para-orquestracao-de-infraestrutura-de-inteligencia-artificial-distribuida/,200,,funciona
+https://www.ctit.ufmg.br/projeto/plataforma-climativa/,200,,funciona
+https://www.ctit.ufmg.br/projeto/que-perfil-e-esse-jogo-didatico-digital-para-aprendizagem-de-capacidades-deliberativas-para-discussao-democratica/,200,,funciona
+https://www.ctit.ufmg.br/vitrine/?e-page-96a3474=2,200,,funciona
+https://www.ctit.ufmg.br/vitrine/?e-page-96a3474=3,200,,funciona
+https://www.ctit.ufmg.br/vitrine/?e-page-96a3474=54,200,,funciona
+https://site-antigo-2025.uffs.edu.br/institucional/a_uffs/consulta-previa-2019,200,,funciona
+https://portais.univasf.edu.br/nit/mapadosite,200,,funciona
+https://portais.univasf.edu.br/nit/portfolio-tecnologico/marcas,200,,funciona
+https://portais.univasf.edu.br/nit/servicos-nit/registro-de-programa-computador,200,,funciona
+https://portais.univasf.edu.br/nit/servicos-nit/marcas,200,,funciona
+https://portais.univasf.edu.br/nit/servicos-nit/registro-desenho-industrial,200,,funciona
+https://portais.univasf.edu.br/nit/servicos-nit/intecvasf,200,,funciona
+https://ufcinova.ufc.br/pt/conheca-nossos-servicos/nossos-servicos,404,,inexistente (404/410)
+https://www.gov.br/inpi/pt-br/acesso-a-informacao/perguntas-frequentes/patentes,404,,inexistente (404/410)
+https://worldwide.espacenet.com/advancedSearch?locale=en_EP,403,,bloqueio ou acesso restrito
+https://portal.unila.edu.br/especializacao,200,,funciona
+https://portal.unila.edu.br/especializacao/residencia/,200,,funciona
+https://portal.unila.edu.br/programas-pos-graduacao/programas-pos,200,,funciona
+https://portal.unila.edu.br/prppg/pesquisa/normas,200,,funciona
+https://portal.unila.edu.br/prppg/pesquisa/estagio-de-pos-doutorado,200,,funciona
+https://portal.unila.edu.br/prppg/pesquisa/grupos,200,,funciona
+https://nit.ufba.br/sites/nit.ufba.br/files/portaria_propci_no_005_2019.pdf,404,,inexistente (404/410)
+http://www-periodicos-capes-gov-br.ez10.periodicos.capes.gov.br/index.php?option%3Dcom_phome%26Itemid%3D68%26,404,,inexistente (404/410)
+https://worldwide.espacenet.com/,403,,bloqueio ou acesso restrito
+http://www.ic.gc.ca/opic-cipo/cpd/eng/search/basic.html,429,,bloqueio ou acesso restrito
+https://register.epo.org/regviewer,403,,bloqueio ou acesso restrito
+http://www.freepatentsonline.com/,403,,bloqueio ou acesso restrito
+https://prppg.ufba.br/sites/nit.ufba.br/files/exemplo_de_redacao.odt,200,,funciona
+https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_pi_-_relatorio_descritivo_v3.dotx,200,,funciona
+https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_pi_-_quadro_reivindicatorio_v3_0.dotx,200,,funciona
+https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_pi_-_resumo_v3.dotx,200,,funciona
+https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_pi_-_desenhos_v3.dotx,200,,funciona
+https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_mu_-_relatorio_descritivo_v3.dotx,200,,funciona
+https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_mu_-_quadro_reivindicatorio_v3.dotx,200,,funciona
+https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_mu_-_resumo_v3.dotx,200,,funciona
+https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_mu_-_desenhos_v3.dotx,200,,funciona
+https://prppg.ufba.br/sites/nit.ufba.br/files/listagem_biologica.pdf,200,,funciona
+https://portalpadrao.ufma.br/ageufma/inovacao/propriedade-intelectual-e-transferencia-de-tecnologias/resolveuid/677cc01b6fbd4bf7acbb40a3c2a2f2fc,404,,inexistente (404/410)
+https://ufsb.edu.br/,500,,erro do servidor (5xx)
+https://ufsc.br/,200,,funciona
+https://www.ctit.ufmg.br/wp-content/uploads/2026/01/Notificacao-de-Invencao-UFMG.docx,200,,funciona
+https://www.ctit.ufmg.br/wp-content/uploads/2026/01/Notificacao-de-Programa-de-Computador-UFMG.docx,200,,funciona
+https://www.ctit.ufmg.br/wp-content/uploads/2026/01/Notificacao-de-Desenho-Industrial-UFMG.docx,200,,funciona
+https://www.ctit.ufmg.br/wp-content/uploads/2026/01/Marca-Solicitacao-de-Registro-UFMG.docx,200,,funciona
+https://www.ctit.ufmg.br/wp-content/uploads/2026/01/Notificacao-de-Base-de-Dados-UFMG.docx,200,,funciona
+https://www.ctit.ufmg.br/wp-content/uploads/2026/02/Notificacao-de-Cultivar-UFMG-2026.docx,200,,funciona
+https://www.ctit.ufmg.br/defesas-em-sigilo,200,,funciona
+https://www.inpi.gov.br/,,ConnectTimeout,sem resposta
+https://www.espacenet.com/,403,,bloqueio ou acesso restrito
+https://www.ufac.br/site/academico/portal-do-aluno,200,,funciona
+https://www.ufac.br/site/academico/portal-do-professor,200,,funciona
+https://www.ufac.br/site/academico/portal-de-ementas,200,,funciona
+https://agir.uff.br/politica-inovacao/,200,,funciona
+https://sic.ufj.edu.br/,200,,funciona
+https://ufj.edu.br/servicos/,200,,funciona
+https://prpi.ufj.edu.br/propriedade-intelectual/,200,,funciona
+https://ceua.ufj.edu.br/,200,,funciona
+https://prpi.ufj.edu.br/sobre-o-beelab/,200,,funciona
+https://prpi.ufj.edu.br/atribuicoes-equipe-prpi/,200,,funciona
+http://brevets-patents.ic.gc.ca/opic-cipo/cpd/eng/introduction.html,429,,bloqueio ou acesso restrito
+http://worldwide.espacenet.com/,403,,bloqueio ou acesso restrito
+http://lp.espacenet.com/?locale=pt_LP,403,,bloqueio ou acesso restrito
+http://www.freepatentsonline.com/search.html,403,,bloqueio ou acesso restrito
+https://ufpi.br/images/Nintec/Dados%20dos%20Inventores_alt.doc,200,,funciona
+https://ufpi.br/images/Nintec/Formulario%20Relatorio%20Descritivo_15_12_25.doc,200,,funciona
+https://ufpi.br/images/Nintec/Desenhos.doc,200,,funciona
+https://ufpi.br/images/Nintec/Formulario%20Reivindicaes.doc,200,,funciona
+https://ufpi.br/images/Nintec/Formulario%20Resumo.doc,200,,funciona
+https://ufpi.br/images/Nintec/Alt_Requerimento%204%203.doc,200,,funciona
+https://ufpi.br/images/Nintec/declarao%20de%20livre%20vontade.doc,200,,funciona
+https://ufpi.br/images/Nintec/Declarao%20de%20perodo%20de%20graa.doc,200,,funciona
+https://ufpi.br/images/Nintec/Formulario%20Relatorio%20Descritivo%20modelo%20de%20utilidade.doc,200,,funciona
+https://ufpi.br/images/Nintec/TERMO%20DE%20CINCIA.docx,200,,funciona
+https://ufpi.br/images/Nintec/Dados%20dos%20Titulares.docx,200,,funciona
+https://ufpi.br/images/Nintec/Quadro%20Geral%20de%20Unidades%20de%20Medida%20no%20Brasil.pdf,200,,funciona
+https://ufpi.br/images/Nintec/Lei%20n%2011.196.pdf,200,,funciona
+https://ufpi.br/images/Nintec/Comunicados2800-2.pdf,200,,funciona
+https://ufpi.br/images/Nintec/OPERADORESLgicos_MduloBsicoComplementarII_Tutorialdebusca_ago2023.pdf,200,,funciona
+http://ufpi.br/arquivos_download/nintec/arquivos/files/Formula%C3%A7%C3%A3o%20clarificadora.pdf,200,,funciona
+http://ufpi.br/arquivos_download/nintec/arquivos/files/tanques%20circular.pdf,200,,funciona
+https://ufpi.br/images/Nintec/3df533a8ee3125da110652c4f2baacaa46e97099a2891baa965052c683d1e8ec.pdf,200,,funciona
+https://ufpi.br/images/Nintec/6938c51d5bff000f1ef1f2f056f899503505ddcaeedc3ad2c4a71f0e2bd6f340.pdf,200,,funciona
+https://ufpi.br/images/Nintec/e54770899bbb039be48cdf1ac60b92cefa1d43fe510702502de281993456f82f.pdf,200,,funciona
+https://ufpi.br/images/Nintec/5a585c69a0955e3f40b4cc93a13922e4e714cdf756b30f7996c4854e775e2458.pdf,200,,funciona
+https://ufpi.br/images/Nintec/bbbff507676131bad622a84ce798aa74ebbd08c542c33ade36bc188d6043745f.pdf,200,,funciona
+https://ufpi.br/images/Nintec/c494c76eb84bbfe69f8361205345e96b4acdd6eac32858bac1a27084b46d2ade.pdf,200,,funciona
+https://ufpi.br/images/Nintec/e4f0172b4e2ff8f1b010b68cf34ea85ae0015a169545d84bbb26078b205aceec.pdf,200,,funciona
+https://www.linkedin.com/school/nitufv/,999,,bloqueio ou acesso restrito
+https://www.linkedin.com/in/nit-ufv/,999,,bloqueio ou acesso restrito
+https://docs.uft.edu.br/share/proxy/alfresco-noauth/api/internal/shared/node/mS43bjL8Tr2LjDtwcHxyTg/content/banner-inova%C3%A7%C3%A3o.jpg,404,,inexistente (404/410)
+https://www.ctit.ufmg.br/contato/,200,,funciona
+http://info@ctit.ufmg.br/,,ConnectionError,sem resposta
+http://comunicacao@ctit.ufmg.br/,,ConnectionError,sem resposta
+http://regulapi@ctit.ufmg.br/,,ConnectionError,sem resposta
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fufrr.br%2Fnit%2Fdocumentos%2F&t=Formul%C3%A1rios,400,,outro erro 4xx
+https://www.linkedin.com/shareArticle?mini=true&title=Formul%C3%A1rios&url=https%3A%2F%2Fufrr.br%2Fnit%2Fdocumentos%2F,403,,bloqueio ou acesso restrito
+https://ufrr.br/nit/wp-content/uploads/sites/65/2023/09/Formulario-de-Comunicado-de-Programa-de-Computador-NIT_UFRR-2023.docx,200,,funciona
+https://ufrr.br/nit/wp-content/uploads/sites/65/2023/09/Formulario-de-Comunicado-de-Deposito-de-Patente-UFRR-2023.docx,200,,funciona
+https://ufrr.br/nit/wp-content/uploads/sites/65/2023/09/Formulario-de-Comunicado-Desenho-Industrial.docx,200,,funciona
+https://ufrr.br/nit/wp-content/uploads/sites/65/2023/09/Formulario_Registro_Marca-NIT-UFRR.docx,200,,funciona
+https://nite.ufop.br/objetivos,200,,funciona
+https://nite.ufop.br/user?destination=apresentacao,200,,funciona
+https://web.whatsapp.com/send?text=https%3A%2F%2Fwww.ufc.br%2Fpt%2Fcontatos,400,,outro erro 4xx
+https://www.facebook.com/sharer/sharer.php?u=https://www.ufc.br/pt/contatos,400,,outro erro 4xx
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.ufc.br%2Fpt%2Fcontatos,403,,bloqueio ou acesso restrito
+http://crateus.ufc.br/,200,,funciona
+http://quixada.ufc.br/,200,,funciona
+http://medicina.ufc.br/,200,,funciona
+http://virtual.ufc.br/,,ReadTimeout,sem resposta
+https://www.utfpr.edu.br/cursos/mestrado-e-doutorado,200,,funciona
+https://www.utfpr.edu.br/pesquisa-e-pos-graduacao/napi,200,,funciona
+https://www.utfpr.edu.br/cultura,200,,funciona
+https://www.utfpr.edu.br/comunicacao,200,,funciona
+https://www.utfpr.edu.br/comissoes,200,,funciona
+https://www.utfpr.edu.br/acesso-a-informacao/receitas-e-despesas,200,,funciona
+https://www.utfpr.edu.br/acesso-a-informacao/assessoria-de-processos-disciplinares/assessoria-de-processos-disciplinares,200,,funciona
+https://www.utfpr.edu.br/documentos/conselhos/couni,200,,funciona
+https://www.utfpr.edu.br/documentos/conselhos/cogep,200,,funciona
+https://www.utfpr.edu.br/documentos/graduacao-e-educacao-profissional/prograd,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=157&catid=17&Itemid=121,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=161&catid=17&Itemid=121,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=160&catid=17&Itemid=121,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=159&catid=17&Itemid=121,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=97&catid=57&Itemid=300,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=93&catid=57&Itemid=296,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=94&catid=57&Itemid=297,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=96&catid=57&Itemid=299,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=95&catid=57&Itemid=298,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=98&catid=57&Itemid=301,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=156&catid=17&Itemid=121,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=155&catid=17&Itemid=121,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=category&id=17&Itemid=121,200,,funciona
+https://wa.me/qr/Y6IT6ENZLZNUE1,400,,outro erro 4xx
+https://www.ufrgs.br/sedetec/old/propriedadeintelectual@ufrgs.br,404,,inexistente (404/410)
+https://wa.me/message/62R5VUSH5FXBJ1,400,,outro erro 4xx
+https://wa.me/message/CQVG5O7CSRPSC1,400,,outro erro 4xx
+https://wa.me/message/SOHN56JGA3EML1,400,,outro erro 4xx
+https://wa.me/qr/4JY65VPTHA2IF1,400,,outro erro 4xx
+https://wa.me/message/T6FK4TG4KGYJE1,400,,outro erro 4xx
+https://wa.me/qr/TELDVQCECW36C1,400,,outro erro 4xx
+https://wa.me/message/I6WPU5SDJVYOP1,400,,outro erro 4xx
+https://portais.univasf.edu.br/nit/contato,404,,inexistente (404/410)
+https://portais.univasf.edu.br/nit/acessibilidade,200,,funciona
+https://proiti.furg.br/?view=category&id=53,404,,inexistente (404/410)
+http://brasil.gov.br/participacao-social,,ConnectTimeout,sem resposta
+https://www.facebook.com/facebook,400,,outro erro 4xx
+https://ufpi.br/images/Nintec/Formulario%20Relatorio%20Descritivo%20MU.doc,200,,funciona
+https://ufpi.br/arquivos_download/arquivos/NINTEC/termo_de_sigilo__e_confidencialidade_Banca_Examinadora1.doc,200,,funciona
+https://ufpi.br/arquivos_download/arquivos/NINTEC/formulario-TERMO_DE_SIGILO_ALUNOS-UFPI1.doc,200,,funciona
+https://ufpi.br/arquivos_download/arquivos/NINTEC/formulario-TERMO_DE_SIGILO_PESQUISADOR-UFPI1.doc,200,,funciona
+http://ufpi.br/arquivos_download/nintec/arquivos/files/TERMO%20DE%20COMPROMISSO%20DE%20SIGILO%20E%20CONFIDENCIALIDADE%20-%20Disciplina.doc,200,,funciona
+https://ufpi.br/images/Nintec/Termo%20de%20sigilo%20e%20confidencialidade.docx,200,,funciona
+https://ufpi.br/images/Nintec/Alt_Requerimento%204.doc,200,,funciona
+https://ufpi.br/images/Nintec/Solicitao%20de%20Registro%20de%20Software%20-%20PRONTO%201.doc,200,,funciona
+https://ufpi.br/images/Nintec/Termo_CESSAO_SOFtware.doc,404,,inexistente (404/410)
+http://ufpi.br/arquivos_download/nintec/arquivos/files/tab_campo_aplicacao.pdf,200,,funciona
+http://ufpi.br/arquivos_download/nintec/arquivos/files/tab_tipo_programa.pdf,200,,funciona
+https://ufpi.br/images/Formulrio%20de%20Registro%20de%20Marca%205.doc,200,,funciona
+https://ufpi.br/images/Nintec/PortalINPI_NCL122025ENPTBR_20250101c.pdf,200,,funciona
+https://ufpi.br/images/Nintec/viena.pdf,200,,funciona
+https://www.linkedin.com/in/daniel-braatz-49738925/,999,,bloqueio ou acesso restrito
+https://www.linkedin.com/in/patricia-villar-martins-a3039826/,999,,bloqueio ou acesso restrito
+https://www.linkedin.com/in/jnacesar/,999,,bloqueio ou acesso restrito
+https://www.linkedin.com/in/mariana-boin-menossi-minozzi-549613102/,999,,bloqueio ou acesso restrito
+https://www.linkedin.com/in/hamilton-sousa/,999,,bloqueio ou acesso restrito
+https://www.linkedin.com/in/natalia-bachiega-magalhaes?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app,999,,bloqueio ou acesso restrito
+https://www.linkedin.com/in/isadora-ferraz-081972225/,999,,bloqueio ou acesso restrito
+https://www.linkedin.com/in/ana-laura-astolfo-heidorn-111b402b5/,999,,bloqueio ou acesso restrito
+https://www.linkedin.com/in/sheila-ghirello-3bb1591b5?utm_source=share_via&utm_content=profile&utm_medium=member_android,999,,bloqueio ou acesso restrito
+https://www.facebook.com/sharer/sharer.php?u=https://citt.unir.br/pagina/exibir/2891,400,,outro erro 4xx
+http://dadosabertos.ufgd.edu.br/,500,,erro do servidor (5xx)
+http://ufgdnet.ufgd.edu.br/,200,,funciona
+https://www.facebook.com/sharer/sharer.php?u=https://citt.unir.br/pagina/exibir/2875,400,,outro erro 4xx
+https://ufj.edu.br/ouvidoria/,200,,funciona
+http://instagram.com/unila.oficial,200,,funciona
+https://portal.unila.edu.br/prppg/pos-graduacao/calendario,200,,funciona
+https://portal.unila.edu.br/prppg/pos-graduacao/passes-e-crachas-para-o-parquetec,200,,funciona
+https://portal.unila.edu.br/prppg/pos-graduacao/bolsas,200,,funciona
+https://portal.unila.edu.br/prppg/pos-graduacao/forum-permanente-focopg,200,,funciona
+https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica,200,,funciona
+https://portal.unila.edu.br/prppg/arquivo/Manual_AquisicaoMateriais_PrestacaoContas_PRPPG_v1_Dez20211.pdf,200,,funciona
+https://portal.unila.edu.br/prppg/arquivo/VALORDAINDENIZAODEDIRIASAOSSERVIDORESPBLICOSFEDERAISNOPASENOEXTERIOR.pdf,200,,funciona
+https://prpi.ufj.edu.br/wp-content/uploads/sites/19/2026/04/Resolucao.015R.2021.Politica_de_Inovaco.UFJ_Consuni.pdf2_.pdf,200,,funciona
+https://prpi.ufj.edu.br/wp-content/uploads/sites/19/2026/04/Resolucao.026.2025.Cepepe.Regimento.NIT_.13.08.2025_1.pdf,200,,funciona
+https://prpi.ufj.edu.br/wp-content/uploads/sites/19/2026/04/Resolucao.027.2025.Cepepe.Regimento.Empresas.Juniores.13.08.2025_1.pdf,200,,funciona
+https://prpi.ufj.edu.br/wp-content/uploads/sites/19/2026/04/INSTRUCAO_NORMATIVA_PRPI_01_2024.pdf,200,,funciona
+https://prpi.ufj.edu.br/wp-content/uploads/sites/19/2026/06/IN_PIICTI_UFJ_Versao_Final-1_assinado.pdf,200,,funciona
+https://prpi.ufj.edu.br/wp-content/uploads/sites/19/2026/07/IN_Aquisicao_produtos_controlados_PRPI.docx.pdf,200,,funciona
+https://prpi.ufj.edu.br/wp-content/uploads/sites/19/2026/04/Gestao-2019-2023-_-Pro-Reitoria-de-Pesquisa-e-Inovacao-PRPI_UFJ.pdf,200,,funciona
+https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=78:legislacao&catid=2&Itemid=284,200,,funciona
+https://www.ufrb.edu.br/portal/acessibilidade,,ConnectTimeout,sem resposta
+https://www.ufrb.edu.br/ppgci/mapa-do-site,,ConnectTimeout,sem resposta
+https://www.ufrb.edu.br/portal/servicos-da-ufrb,,ConnectTimeout,sem resposta
+https://ufrb.edu.br/portal/laboratorios-de-pesquisa,404,,inexistente (404/410)
+https://ufrb.edu.br/portal/sig,404,,inexistente (404/410)
+https://www.sapx.ufrb.edu.br/2020.1/,,ConnectTimeout,sem resposta
+https://sisgen.gov.br/paginas/InstallSolution.aspx,500,,erro do servidor (5xx)
+https://www.ufrb.edu.br/ppgci/cinova/informacao-tecnologica,,ConnectTimeout,sem resposta
+https://inovacao.ufrpe.br/sobre,200,,funciona
+https://inovacao.ufrpe.br/,200,,funciona
+https://inovacao.ufrpe.br/servicos,200,,funciona
+https://inovacao.ufrpe.br/programas,200,,funciona
+https://inovacao.ufrpe.br/redes-de-inovacao,200,,funciona
+https://inovacao.ufrpe.br/vitrine,200,,funciona
+https://inovacao.ufrpe.br/faq,200,,funciona
+https://inovacao.ufrpe.br/search/node,200,,funciona
+https://desenv.empreendedorismo.ufrpe.br/sobre,404,,inexistente (404/410)

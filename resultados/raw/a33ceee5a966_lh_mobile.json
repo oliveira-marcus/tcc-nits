@@ -1,0 +1,31 @@
+{
+  "url": "https://ufal.br/estudante/documentos/formularios",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:11:41",
+  "execucoes": [
+    {
+      "performance": 67,
+      "acessibilidade": 100,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 6973.7119999999995,
+      "cls": 0,
+      "tbt_ms": 71,
+      "versao": "13.6.0",
+      "tempo_s": 12.7
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.7,
+  "performance": 67,
+  "acessibilidade": 100,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 6973.7119999999995,
+  "cls": 0,
+  "tbt_ms": 71,
+  "universidade": "Universidade Federal de Alagoas",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

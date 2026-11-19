@@ -1,0 +1,123 @@
+{
+  "url": "https://inova.ufabc.edu.br/propriedade-intelectual/portfolio",
+  "coletado_em": "2026-11-13T07:33:36",
+  "tempos_s": {
+    "seguranca": 0.68,
+    "carregamento": 2.31,
+    "axe": 0.53,
+    "links": 10.22,
+    "total_base": 13.74
+  },
+  "seguranca": {
+    "url_final": "https://inova.ufabc.edu.br/propriedade-intelectual/portfolio",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-13",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 5
+    },
+    {
+      "regra": "label",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Form elements must have labels",
+      "elementos": 1
+    },
+    {
+      "regra": "link-in-text-block",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.1"
+      ],
+      "nivel": "A",
+      "descricao": "Links must be distinguishable without relying on color",
+      "elementos": 3
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 10
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 14
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 25,
+  "links": {
+    "links_unicos": 98,
+    "links_testados": 60,
+    "links_quebrados": 4,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://gov.br/pt-br/canais-do-executivo-federal",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://inova.ufabc.edu.br/acessibilidade/acessibilidade",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.facebook.com/inovaufabc",
+        "status": 400,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do ABC",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

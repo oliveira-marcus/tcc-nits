@@ -1,0 +1,31 @@
+{
+  "url": "https://www.uffs.edu.br/uffs/residencias-medicas/contato",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T09:05:09",
+  "execucoes": [
+    {
+      "performance": 81,
+      "acessibilidade": 89,
+      "boas_praticas": 69,
+      "seo": 82,
+      "lcp_ms": 3170.9840000000004,
+      "cls": 0.011161010085782087,
+      "tbt_ms": 19,
+      "versao": "13.6.0",
+      "tempo_s": 13.69
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.69,
+  "performance": 81,
+  "acessibilidade": 89,
+  "boas_praticas": 69,
+  "seo": 82,
+  "lcp_ms": 3170.9840000000004,
+  "cls": 0.011161010085782087,
+  "tbt_ms": 19,
+  "universidade": "Universidade Federal da Fronteira Sul",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

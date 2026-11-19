@@ -1,0 +1,935 @@
+{
+  "url": "https://ufdpar.edu.br/propopi",
+  "ancoras": [
+    {
+      "href": "https://ufdpar.edu.br/propopi#conteudo",
+      "texto": "IR PARA O CONTEÚDO"
+    },
+    {
+      "href": "http://www.brasil.gov.br/",
+      "texto": "GOVBR"
+    },
+    {
+      "href": "http://www.acessoainformacao.gov.br/",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "http://brasil.gov.br/participacao-social",
+      "texto": "PARTICIPE"
+    },
+    {
+      "href": "https://servicos.gov.br/",
+      "texto": "SERVIÇOS"
+    },
+    {
+      "href": "http://www4.planalto.gov.br/legislacao/",
+      "texto": "LEGISLAÇÃO"
+    },
+    {
+      "href": "javascript:toggleOrgaosGoverno();",
+      "texto": "ÓRGÃOS DO GOVERNO"
+    },
+    {
+      "href": "javascript:scrollBarra();",
+      "texto": "Navegar para direita"
+    },
+    {
+      "href": "http://www.casacivil.gov.br/",
+      "texto": "Casa Civil da Presidência da República"
+    },
+    {
+      "href": "http://www.justica.gov.br/",
+      "texto": "Ministério da Justiça"
+    },
+    {
+      "href": "https://www.defesa.gov.br/",
+      "texto": "Ministério da Defesa"
+    },
+    {
+      "href": "http://www.itamaraty.gov.br/",
+      "texto": "Ministério das Relações Exteriores"
+    },
+    {
+      "href": "http://www.fazenda.gov.br/",
+      "texto": "Ministério da Fazenda"
+    },
+    {
+      "href": "http://www.transportes.gov.br/",
+      "texto": "Ministério dos Transportes, Portos e Aviação Civil"
+    },
+    {
+      "href": "http://www.agricultura.gov.br/",
+      "texto": "Ministério da Agricultura, Pecuária e Abastecimento"
+    },
+    {
+      "href": "http://www.mec.gov.br/",
+      "texto": "Ministério da Educação"
+    },
+    {
+      "href": "http://www.cultura.gov.br/",
+      "texto": "Ministério da Cultura"
+    },
+    {
+      "href": "http://www.trabalho.gov.br/",
+      "texto": "Ministério do Trabalho"
+    },
+    {
+      "href": "http://www.mds.gov.br/",
+      "texto": "Ministério do Desenvolvimento Social"
+    },
+    {
+      "href": "http://www.saude.gov.br/",
+      "texto": "Ministério da Saúde"
+    },
+    {
+      "href": "http://www.mdic.gov.br/",
+      "texto": "Ministério da Indústria, Comércio Exterior e Serviços"
+    },
+    {
+      "href": "http://www.mme.gov.br/",
+      "texto": "Ministério de Minas e Energia"
+    },
+    {
+      "href": "http://www.planejamento.gov.br/",
+      "texto": "Ministério do Planejamento, Desenvolvimento e Gestão"
+    },
+    {
+      "href": "http://www.mctic.gov.br/",
+      "texto": "Ministério da Ciência, Tecnologia, Inovações e Comunicações"
+    },
+    {
+      "href": "http://www.mma.gov.br/",
+      "texto": "Ministério do Meio Ambiente"
+    },
+    {
+      "href": "https://www.esporte.gov.br/",
+      "texto": "Ministério do Esporte"
+    },
+    {
+      "href": "http://www.turismo.gov.br/",
+      "texto": "Ministério do Turismo"
+    },
+    {
+      "href": "http://www.integracao.gov.br/",
+      "texto": "Ministério da Integração Nacional"
+    },
+    {
+      "href": "http://www.cidades.gov.br/",
+      "texto": "Ministério das Cidades"
+    },
+    {
+      "href": "http://www.cgu.gov.br/",
+      "texto": "Ministério da Transparência e Controladoria-Geral da União"
+    },
+    {
+      "href": "http://www.mdh.gov.br/",
+      "texto": "Ministério dos Direitos Humanos"
+    },
+    {
+      "href": "http://www.segov.gov.br/",
+      "texto": "Secretaria-Geral da Presidência da República"
+    },
+    {
+      "href": "http://www.gsi.gov.br/",
+      "texto": "Gabinete de Segurança Institucional"
+    },
+    {
+      "href": "http://www.agu.gov.br/",
+      "texto": "Advocacia-Geral da União"
+    },
+    {
+      "href": "http://www.bcb.gov.br/",
+      "texto": "Banco Central do Brasil"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi#content",
+      "texto": "Ir para o conteúdo"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi#main-navigation",
+      "texto": "Ir para o menu"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi#portal-searchbox",
+      "texto": "Ir para a busca"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi#portal-footer",
+      "texto": "Ir para o rodapé"
+    },
+    {
+      "href": "https://ufdpar.edu.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://conecta.ufdpar.edu.br/",
+      "texto": "Autentique-se na Rede"
+    },
+    {
+      "href": "https://sipac.ufdpar.edu.br/public/jsp/portal.jsf",
+      "texto": "Consultar Processos"
+    },
+    {
+      "href": "https://conecta.ufdpar.edu.br/",
+      "texto": "Autentique-se na Rede"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/UFDPar/paginas/cci",
+      "texto": "Comunicação"
+    },
+    {
+      "href": "https://cs.ufdpar.edu.br/",
+      "texto": "Central de serviços"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/UFDPar/paginas/ouvidoria",
+      "texto": ""
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "Sobre Nós"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/UFDPar/paginas/sobre-nos",
+      "texto": "A UFDPar"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/UFDPar/paginas/cccd",
+      "texto": "Coordenadoria de Comunicação Institucional"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/institucional/",
+      "texto": "Estrutura Administrativa"
+    },
+    {
+      "href": "https://www.gov.br/acessoainformacao/pt-br/assuntos/legislacao-relacionada-1",
+      "texto": "Lei de Acesso à Informação"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/UFDPar/paginas/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://falabr.cgu.gov.br/Login/Identificacao/Identificacao.aspx",
+      "texto": "Sistema de Informação ao Cidadão"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/institucional/",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/acoes-e-programas",
+      "texto": "Ações e Programas"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/participacao-social",
+      "texto": "Participação Social"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/auditorias",
+      "texto": "Auditorias"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/convenios-e-transferencias",
+      "texto": "Convênios e Transferências"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/receitas-e-despesas",
+      "texto": "Receitas e Despesas"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/licitacoes-e-contratos",
+      "texto": "Licitações e Contratos"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/servidores-ou-empregados-publicos",
+      "texto": "Servidores (ou Empregados Públicos)"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/informacoes-classificadas",
+      "texto": "Informações Classificadas"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/servico-de-informacao-ao-cidadao-sic",
+      "texto": "Serviço de Informação ao Cidadão (SIC)"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/perguntas-frequentes",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/dados-abertos",
+      "texto": "Dados Abertos"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/sancoes-administrativas/",
+      "texto": "Sanções Administrativas"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/relatorio-amlai/",
+      "texto": "Relatório AMLAI"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/UFDPar/paginas/transparencia/",
+      "texto": "Transparência e Prestação de Contas"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://ufdpar.edu.br/reitoria",
+      "texto": "Reitoria"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "Graduação"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/preg",
+      "texto": "PREG"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/preg/preg-1/cursos-de-graduacao",
+      "texto": "Cursos de Graduação"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/preg/preg-1/formas-de-ingresso",
+      "texto": "Formas de Ingresso"
+    },
+    {
+      "href": "https://ufdpar.edu.br/preg/preg-1/nossos-servicos",
+      "texto": "Nossos Serviços"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/preg/preg-1/formulario-servicos",
+      "texto": "Formulários"
+    },
+    {
+      "href": "https://ufdpar.edu.br/preg/preg-1/estagios",
+      "texto": "Estágios"
+    },
+    {
+      "href": "https://ufdpar.edu.br/preg/preg-1/diplomas-emitidos-e-registrados",
+      "texto": "Diploma"
+    },
+    {
+      "href": "https://ufdpar.edu.br/preg/preg-1/calendario-academico",
+      "texto": "Calendário Acadêmico"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "Pós-Graduação e Pesquisa"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi",
+      "texto": "PROPOPI"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi/paginas/pos-graduacao-stricto-sensu",
+      "texto": "Cursos de Pós-Graduação Stricto Sensu"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi/paginas/pos-graduacao-lato-sensu",
+      "texto": "Cursos de Pós-Graduação Lato Sensu"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi/paginas/nossos-servicos",
+      "texto": "Nossos serviços"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/projetos-cadastrados-1",
+      "texto": "Projetos Cadastrados"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/nucleos-de-pesquisas",
+      "texto": "Núcleos de Pesquisa"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/eventos",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/++theme++tema_teste/ufdpar.edu.br/propopi/paginas/internacionalizacao",
+      "texto": "Internacionalização"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/comite-de-etica-em-pesquisa",
+      "texto": "Comitê de Ética em Pesquisa"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "Extensão"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/prex",
+      "texto": "PREX"
+    },
+    {
+      "href": "https://ufdpar.edu.br/prex/prex-1/eventos",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://ufdpar.edu.br/prex/prex-1/cursos-eventos-e-projetos-de-extensao",
+      "texto": "Projetos"
+    },
+    {
+      "href": "https://ufdpar.edu.br/prex/prex-1/programas-e-projetos-de-extensao",
+      "texto": "Programas"
+    },
+    {
+      "href": "https://ufdpar.edu.br/prex/prex-1/editais",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufdpar.edu.br/prex/prex-1/ligas-academicas",
+      "texto": "Ligas Acadêmicas"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/prex/prex-1/empresas-juniores",
+      "texto": "Empresas Jr."
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "Assuntos Estudantis"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/prae",
+      "texto": "PRAE"
+    },
+    {
+      "href": "https://ufdpar.edu.br/prae/paginas/beneficios-da-assistencia-estudantil",
+      "texto": "Benefícios Estudantis"
+    },
+    {
+      "href": "https://ufdpar.edu.br/prae/paginas/restaurante-universitario",
+      "texto": "Restaurante Universitário"
+    },
+    {
+      "href": "https://ufdpar.edu.br/prae/paginas/servicos-da-prae",
+      "texto": "Serviços"
+    },
+    {
+      "href": "https://ufdpar.edu.br/UFDPar/editais-prae",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufdpar.edu.br/prae/paginas/formularios-gerais-dos-beneficios-da-prae",
+      "texto": "Formulários"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "Tecnologia da Informação"
+    },
+    {
+      "href": "https://ufdpar.edu.br/protic",
+      "texto": "PROTIC"
+    },
+    {
+      "href": "https://conecta.ufdpar.edu.br/",
+      "texto": "Autenticação"
+    },
+    {
+      "href": "https://cs.ufdpar.edu.br/cadastro.php?destino=protic",
+      "texto": "Central de Serviços"
+    },
+    {
+      "href": "https://ufdpar.edu.br/protic/paginas/manuais-1",
+      "texto": "Tutoriais"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/lei-geral-de-protecao-de-dados-lgpd",
+      "texto": "LGPD"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "Comunicação"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/comunicacao",
+      "texto": "Comunicação"
+    },
+    {
+      "href": "https://cs.ufdpar.edu.br/comunicacao_institucional.php",
+      "texto": "Central de serviços"
+    },
+    {
+      "href": "https://instagram.com/ufdpar.br?igshid=YmMyMTA2M2Y=",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://www.youtube.com/@TVUFDPar/playlists",
+      "texto": "TV UFDPar"
+    },
+    {
+      "href": "https://www.flickr.com/photos/197663186@N03/albums",
+      "texto": "Banco de Imagens"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/comunicacao-paginas/nossos-servicos",
+      "texto": "Nossos Serviços"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/comunicacao-paginas/nossos-produtos",
+      "texto": "Nossos Produtos"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/comunicacao-paginas/Campanhas%20Institucionais",
+      "texto": "Campanhas Institucionais"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/comunicacao-paginas/manual-de-redacao",
+      "texto": "Manual de redação"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/comunicacao-paginas/guia-cci",
+      "texto": "Guia da da CCI"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "Prefeitura Universitária"
+    },
+    {
+      "href": "https://ufdpar.edu.br/preuni",
+      "texto": "PREUNI"
+    },
+    {
+      "href": "https://cs.ufdpar.edu.br/cadastro_prefeitura.php",
+      "texto": "Central de Serviços"
+    },
+    {
+      "href": "https://ufdpar.edu.br/preuni/preuni-1/transportes",
+      "texto": "Transportes"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "Biblioteca Central"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/biblioteca/",
+      "texto": "Biblioteca"
+    },
+    {
+      "href": "http://www-periodicos-capes-gov-br.ez17.periodicos.capes.gov.br/",
+      "texto": "CAPES"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/servico-escola-de-fisioterapia",
+      "texto": "Serviço Escola de Fisioterapia"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/laboratorio-escola-de-biomedicina",
+      "texto": "Laboratório Escola de Biomedicina"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/hdelta/",
+      "texto": "Herbário"
+    },
+    {
+      "href": "https://ufdpar.edu.br/reitoria/reitoria-1/escoladeaplicacao",
+      "texto": "Escola de Aplicação"
+    },
+    {
+      "href": "https://ufdpar.edu.br/reitoria/reitoria-1/portarias",
+      "texto": "Portarias"
+    },
+    {
+      "href": "https://ufdpar.edu.br/reitoria/reitoria-1/boletins-de-servico",
+      "texto": "Boletins de Serviços"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/editais-por-unidade",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/noticias",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/concursos-2",
+      "texto": "Concursos e Seleções"
+    },
+    {
+      "href": "https://cs.ufdpar.edu.br/login.php",
+      "texto": "Central de Serviços"
+    },
+    {
+      "href": "https://ufdpar.edu.br/reitoria/reitoria-1/comissao-permanente-de-prevencao-e-enfrentamento-a-violencia-janaina-da-silva-bezerra/comissao-permanente-de-prevencao-e-enfrentamento-a-violencia-janaina-da-silva-bezerra/",
+      "texto": "Comissão Permanente de Prevenção e Enfrentamento à Violência"
+    },
+    {
+      "href": "http://gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufdpar.edu.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.gov.br/pt-br/orgaos-do-governo",
+      "texto": "Órgãos do Governo"
+    },
+    {
+      "href": "http://www4.planalto.gov.br/legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://instagram.com/ufdpar.br?igshid=YmMyMTA2M2Y=",
+      "texto": "Compartilhar por Instagram"
+    },
+    {
+      "href": "https://www.youtube.com/@TVUFDPar",
+      "texto": "Compartilhar por Twitter"
+    },
+    {
+      "href": "https://www.flickr.com/photos/197663186@N03/albums",
+      "texto": "Compartilhar por flickr"
+    },
+    {
+      "href": "https://www.facebook.com/ufdpar.edu.br?mibextid=ZbWKwL",
+      "texto": "Compartilhar por Facebook"
+    },
+    {
+      "href": "https://ufdpar.edu.br/",
+      "texto": "Universidade Federal do Delta do Parnaíba"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/noticias-propopi",
+      "texto": "Mais notícias"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/nossos-servicos",
+      "texto": "Nossos Serviços"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/RESOLUOCONSEPEN347DE21DEJULHODE20261.pdf",
+      "texto": "Calendário Acadêmico"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/pos-graduacao-stricto-sensu",
+      "texto": "Pós-Graduação Stricto Sensu"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/pos-graduacao-lato-sensu",
+      "texto": "Pós-Graduação Lato Sensu"
+    },
+    {
+      "href": "https://ufdpar.edu.br/UFDPar/pagina-do-nit/",
+      "texto": "Núcleo de Inovação Tecnológica – NIT"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/plataforma-de-equipamentos-multiusuarios-pmulti-ufdpar",
+      "texto": "Plataforma de Equipamentos Multiusuários"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/indicadores-da-propopi-1/",
+      "texto": "Indicadores da PROPOPI"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/alteracoes/editais-pibic-pibiti",
+      "texto": "Programas de Iniciação Científica e Tecnológica"
+    },
+    {
+      "href": "https://ufdpar.edu.br/UFDPar/programas-de-incentivo-a-pesquisa-e-inovacao/",
+      "texto": "Programas de Incentivo à Pesquisa e Inovação"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/boletim-de-noticias",
+      "texto": "Boletim de Notícias"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/eventos",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/cadastro-de-projetos-na-propopi",
+      "texto": "Cadastro de projetos na PROPOPI"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/editais-propopi",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/bioterio",
+      "texto": "Biotério"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/comite-de-etica-em-pesquisa-cep/comite-de-etica-em-pesquisa-da-ufdpar/",
+      "texto": "Comitê de Ética em Pesquisa"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/comissao-de-etica-no-uso-de-animais",
+      "texto": "Comissão de Ética no Uso de Animais"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/inovacao-delta-incub",
+      "texto": "Inovação\nDelta InCub"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/programas-e-projetos/programas-e-projetos",
+      "texto": "Programas e Projetos"
+    },
+    {
+      "href": "https://capesglobal.furg.br/",
+      "texto": "CAPES Global Rede BLUE-LINK"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/competencias",
+      "texto": "Competências"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/quem-e-quem",
+      "texto": "Quem é Quem"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/organograma",
+      "texto": "Organograma"
+    },
+    {
+      "href": "https://eagendas.cgu.gov.br/?_token=kOyVZ333lkKPs9H3JofDp2xU4TVGfTirIUH5sRjF&filtro_orgao=1379&filtro_cargo=PRO+REITOR+DE+P%C3%93S+GRADUA%C3%87%C3%83O%2C+PESQUISA+E+INOVA%C3%87%C3%83O&filtro_servidor=17245#divcalendar",
+      "texto": "Agenda do Pró-Reitor(a)"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/transparencia/paginas/transparencia-paginas/relatorios-de-atividades/relatorios-de-atividades",
+      "texto": "Relatórios de Atividades"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/transparencia/",
+      "texto": "Transparência"
+    },
+    {
+      "href": "https://ufdpar.edu.br/prad/paginas/conselho",
+      "texto": "Painel de Dados"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/guias-e-manuais",
+      "texto": "Manuais"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi/paginas/legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://www.instagram.com/propopi.ufdpar",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://ufdpar.edu.br/propopi#wrapper",
+      "texto": "VOLTAR AO TOPO"
+    },
+    {
+      "href": "https://plone.ufdpar.edu.br/UFDPar",
+      "texto": "PÁGINA INICIAL"
+    },
+    {
+      "href": "https://plone.ufdpar.edu.br/UFDPar",
+      "texto": "INSTITUCIONAL"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/UFDPar/paginas/sobre-nos",
+      "texto": "A UFDPar"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao-1/institucional/",
+      "texto": "Estrutura Administrativa"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/acesso-a-informacao/",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/UFDPar/paginas/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://falabr.cgu.gov.br/Login/Identificacao/Identificacao.aspx",
+      "texto": "Sistema de Informação ao Cidadão"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/UFDPar/paginas/transparencia/",
+      "texto": "Transparência e Prestação de Contas"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "GRADUAÇÃO"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/preg",
+      "texto": "PREG"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/preg/preg-1/cursos-de-graduacao",
+      "texto": "Cursos de Graduação"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/preg/preg-1/formas-de-ingresso",
+      "texto": "Ingresso"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/preg/preg-1/formulario-servicos",
+      "texto": "Nossos Serviços"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/preg/preg-1/bolsas",
+      "texto": "Bolsas"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/preg/preg-1/calendario-academico",
+      "texto": "Calendário Acadêmico"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "PÓS-GRADUAÇÃO E PESQUISA"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi",
+      "texto": "PROPOPI"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi/paginas/pos-graduacao-stricto-sensu",
+      "texto": "Pós-Graduação Stricto Sensu"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi/paginas/pos-graduacao-lato-sensu",
+      "texto": "Pós-Graduação Lato Sensu"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi/paginas/nossos-servicos",
+      "texto": "Nossos Serviços"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi/paginas/bolsas-de-pesquisa",
+      "texto": "Bolsas"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi/paginas/inovacao-delta-incub",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi/paginas/comite-de-etica-em-pesquisa",
+      "texto": "Comitê de Ética em Pesquisa (CEP)"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi/paginas/comissao-de-etica-no-uso-de-animais",
+      "texto": "Comitê de Ética no Uso de Animais (CEUA)"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/propopi/paginas/portal-do-egresso",
+      "texto": "Portal do Egresso"
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "EXTENSÃO"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/prex",
+      "texto": "PREX"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/prex/prex-1/cursos-eventos-e-projetos-de-extensao",
+      "texto": "Cursos e Eventos"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/prex/prex-1/programas-e-projetos-de-extensao",
+      "texto": "Programas e Projetos"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/prex/prex-1/bolsas-de-extensao",
+      "texto": "Bolsas"
+    },
+    {
+      "href": "https://siepex.ufdpar.edu.br/",
+      "texto": "SEMEX"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/prex/prex-1/empresas-juniores",
+      "texto": "Empresas Jr."
+    },
+    {
+      "href": "javascript:void(0)",
+      "texto": "SERVIÇOS"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/prae",
+      "texto": "Assistência Estudantil"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/ufdpar/paginas/biblioteca/",
+      "texto": "Biblioteca"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/servico-escola-de-fisioterapia",
+      "texto": "Serviço Escola de Fisioterapia"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/laboratorio-escola-de-biomedicina",
+      "texto": "Laboratório Escola de Biomedicina"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/servico-escola-de-psicologia/servico-escola-de-psicologia",
+      "texto": "Serviço Escola de Psicologia"
+    },
+    {
+      "href": "https://ufpi.br/centro-integrado-de-especialidades-medicas",
+      "texto": "Centro Integrado de Especialidades Médicas"
+    },
+    {
+      "href": "https://ufdpar.edu.br/ufdpar/paginas/hdelta/",
+      "texto": "Herbário do Delta do Parnaíba"
+    },
+    {
+      "href": "https://ufdpar.edu.br/reitoria/reitoria-1/escoladeaplicacao",
+      "texto": "Escola de Aplicação"
+    },
+    {
+      "href": "https://ufpi.br/estacao-de-aquicultura-parnaiba",
+      "texto": "Estação de Aquicultura"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/UFDPar/progep",
+      "texto": "Gestão de Pessoas"
+    },
+    {
+      "href": "https://novo.ufdpar.edu.br/UFDPar/preuni",
+      "texto": "Prefeitura Universitária"
+    },
+    {
+      "href": "https://www.instagram.com/ufdpar.br/?igshid=YmMyMTA2M2Y%3D",
+      "texto": "Compartilhar por instagram"
+    },
+    {
+      "href": "https://www.youtube.com/@TVUFDPar",
+      "texto": "Compartilhar por youtube"
+    },
+    {
+      "href": "https://www.flickr.com/photos/197663186@N03/albums",
+      "texto": "Compartilhar por flickr"
+    },
+    {
+      "href": "https://www.facebook.com/ufdpar.edu.br?mibextid=ZbWKwL",
+      "texto": "Compartilhar por Facebook"
+    },
+    {
+      "href": "https://www.acessoainformacao.gov.br/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-nd/3.0/deed.pt_BR",
+      "texto": "Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada"
+    }
+  ],
+  "url_final": "https://ufdpar.edu.br/propopi",
+  "erro": null
+}

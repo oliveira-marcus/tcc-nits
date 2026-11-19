@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufpb.br/inova/legislacao/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:09:49",
+  "execucoes": [
+    {
+      "performance": 97,
+      "acessibilidade": 85,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 986.5635,
+      "cls": 0.012779098741920436,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.51
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.51,
+  "performance": 97,
+  "acessibilidade": 85,
+  "boas_praticas": 96,
+  "seo": 83,
+  "lcp_ms": 986.5635,
+  "cls": 0.012779098741920436,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal da Paraíba",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://empreendedorismo.ufrpe.br/sobre",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:18:02",
+  "execucoes": [
+    {
+      "performance": 97,
+      "acessibilidade": 78,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 2147.4210000000003,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.8
+    },
+    {
+      "performance": 96,
+      "acessibilidade": 78,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 2262.792,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.83
+    },
+    {
+      "performance": 97,
+      "acessibilidade": 78,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 2111.4849999999997,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.8
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 35.43,
+  "performance": 97,
+  "acessibilidade": 78,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 2147.4210000000003,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal Rural de Pernambuco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

@@ -1,0 +1,226 @@
+{
+  "url": "https://portal.unila.edu.br/contato",
+  "coletado_em": "2026-11-13T08:18:48",
+  "tempos_s": {
+    "seguranca": 1.13,
+    "carregamento": 2.75,
+    "axe": 0.4,
+    "links": 45.92,
+    "total_base": 50.2
+  },
+  "seguranca": {
+    "url_final": "https://portal.unila.edu.br/contato",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-24",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 8
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 8
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 33
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 31,
+  "links": {
+    "links_unicos": 128,
+    "links_testados": 60,
+    "links_quebrados": 26,
+    "detalhe_quebrados": [
+      {
+        "link": "https://portal.unila.edu.br/mapadosite",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "http://facebook.com/unila.oficial",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://portal.unila.edu.br/mestrado",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prae/assistencia-estudantil/alojamento-estudantil",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prae/assistencia-estudantil/auxilios",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/secafe",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/programas",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/comissoes-pesquisa",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/projetos",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/inovacao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/imea",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/proex/acoesemvigencia",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/proex/grupos-artisticos/exposicoes",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/proex/grupos-artisticos/apresentacoes-culturais",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/proex/comunica_extensao/anuario",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/proint",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/proint/relacoes-internacionais/apoio-estrangeiro/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/proint/convenios",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/proint/mobilidade",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/secom/imprensa",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/secom/servicos-da-secom",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/secom/produtos-da-secom",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/secom/canais-da-secom",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/biblioteca/biunila",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/editora",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal da Integração Latino-Americana",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

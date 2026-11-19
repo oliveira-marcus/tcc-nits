@@ -1,0 +1,31 @@
+{
+  "url": "https://portais.univasf.edu.br/nit/portfolio-tecnologico/patentes",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:22:33",
+  "execucoes": [
+    {
+      "performance": 64,
+      "acessibilidade": 96,
+      "boas_praticas": 85,
+      "seo": 85,
+      "lcp_ms": 6290.830499999999,
+      "cls": 0,
+      "tbt_ms": 52.5,
+      "versao": "13.6.0",
+      "tempo_s": 13.39
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.39,
+  "performance": 64,
+  "acessibilidade": 96,
+  "boas_praticas": 85,
+  "seo": 85,
+  "lcp_ms": 6290.830499999999,
+  "cls": 0,
+  "tbt_ms": 52.5,
+  "universidade": "Universidade Federal do Vale do São Francisco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

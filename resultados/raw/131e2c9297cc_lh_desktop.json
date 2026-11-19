@@ -1,0 +1,31 @@
+{
+  "url": "https://www2.ufjf.br/critt/institucional/politica-de-inovacao/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:13:22",
+  "execucoes": [
+    {
+      "performance": 83,
+      "acessibilidade": 84,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 2275.0139999999997,
+      "cls": 0.047299033630863636,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.26
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.26,
+  "performance": 83,
+  "acessibilidade": 84,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 2275.0139999999997,
+  "cls": 0.047299033630863636,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Juiz de Fora",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

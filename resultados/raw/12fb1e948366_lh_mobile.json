@@ -1,0 +1,31 @@
+{
+  "url": "https://nit.unifesspa.edu.br/documentos-e-formul%C3%A1rios.html",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T05:51:10",
+  "execucoes": [
+    {
+      "performance": 97,
+      "acessibilidade": 76,
+      "boas_praticas": 69,
+      "seo": 92,
+      "lcp_ms": 2092.026,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.82
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.82,
+  "performance": 97,
+  "acessibilidade": 76,
+  "boas_praticas": 69,
+  "seo": 92,
+  "lcp_ms": 2092.026,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Sul e Sudeste do Pará",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

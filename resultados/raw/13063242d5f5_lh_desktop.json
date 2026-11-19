@@ -1,0 +1,31 @@
+{
+  "url": "https://nit.unifesspa.edu.br/programa-de-computador.html",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T05:49:39",
+  "execucoes": [
+    {
+      "performance": 99,
+      "acessibilidade": 70,
+      "boas_praticas": 69,
+      "seo": 83,
+      "lcp_ms": 758.4979999999999,
+      "cls": 0.01605671766674635,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.3
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.3,
+  "performance": 99,
+  "acessibilidade": 70,
+  "boas_praticas": 69,
+  "seo": 83,
+  "lcp_ms": 758.4979999999999,
+  "cls": 0.01605671766674635,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Sul e Sudeste do Pará",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

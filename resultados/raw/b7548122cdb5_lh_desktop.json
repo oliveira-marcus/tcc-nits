@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufsm.br/pro-reitorias/proinova/licenciamento-da-marca-ufsm",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:55:53",
+  "execucoes": [
+    {
+      "performance": 86,
+      "acessibilidade": 87,
+      "boas_praticas": 92,
+      "seo": 100,
+      "lcp_ms": 2093.327,
+      "cls": 0.033002236103388566,
+      "tbt_ms": 0.5,
+      "versao": "13.6.0",
+      "tempo_s": 12.83
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.83,
+  "performance": 86,
+  "acessibilidade": 87,
+  "boas_praticas": 92,
+  "seo": 100,
+  "lcp_ms": 2093.327,
+  "cls": 0.033002236103388566,
+  "tbt_ms": 0.5,
+  "universidade": "Universidade Federal de Santa Maria",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

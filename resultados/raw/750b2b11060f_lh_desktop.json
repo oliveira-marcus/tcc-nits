@@ -1,0 +1,31 @@
+{
+  "url": "http://cinttec.ufs.br/pagina/3965-legislacao-em-pi",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:50:15",
+  "execucoes": [
+    {
+      "performance": 100,
+      "acessibilidade": 84,
+      "boas_praticas": 78,
+      "seo": 83,
+      "lcp_ms": 628.5695000000001,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.66
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.66,
+  "performance": 100,
+  "acessibilidade": 84,
+  "boas_praticas": 78,
+  "seo": 83,
+  "lcp_ms": 628.5695000000001,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Sergipe",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

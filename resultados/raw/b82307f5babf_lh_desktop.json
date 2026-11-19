@@ -1,0 +1,53 @@
+{
+  "url": "https://ufape.edu.br/dite",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:10:52",
+  "execucoes": [
+    {
+      "performance": 47,
+      "acessibilidade": 92,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 5238.053499999999,
+      "cls": 0.212159306417719,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 17.25
+    },
+    {
+      "performance": 88,
+      "acessibilidade": 92,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 836.6455,
+      "cls": 0.212159306417719,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.57
+    },
+    {
+      "performance": 75,
+      "acessibilidade": 92,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 770.2345,
+      "cls": 0.7583730390352963,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.25
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 40.07,
+  "performance": 75,
+  "acessibilidade": 92,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 836.6455,
+  "cls": 0.212159306417719,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Agreste de Pernambuco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

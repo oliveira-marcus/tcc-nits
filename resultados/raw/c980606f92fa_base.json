@@ -1,0 +1,80 @@
+{
+  "url": "https://proiti.furg.br/",
+  "coletado_em": "2026-11-13T08:26:54",
+  "tempos_s": {
+    "seguranca": 2.13,
+    "carregamento": 2.7,
+    "axe": 0.24,
+    "links": 4.84,
+    "total_base": 9.91
+  },
+  "seguranca": {
+    "url_final": "https://proiti.furg.br/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-31",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-hidden-focus",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "ARIA hidden element must not be focusable or contain focusable elements",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 6
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 29,
+  "links": {
+    "links_unicos": 54,
+    "links_testados": 54,
+    "links_quebrados": 4,
+    "detalhe_quebrados": [
+      {
+        "link": "https://proiti.furg.br/fale-conosco",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://proiti.furg.br/agenda",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://proiti.furg.br/?view=category&id=53",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.facebook.com/FURGinstitucional2",
+        "status": 400,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Rio Grande",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

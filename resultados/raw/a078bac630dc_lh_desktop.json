@@ -1,0 +1,31 @@
+{
+  "url": "https://ufpr.br/prpi/contatos/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:13:08",
+  "execucoes": [
+    {
+      "performance": 89,
+      "acessibilidade": 78,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 1408.9234999999999,
+      "cls": 2.364998867361292e-05,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.88
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.88,
+  "performance": 89,
+  "acessibilidade": 78,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 1408.9234999999999,
+  "cls": 2.364998867361292e-05,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Paraná",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

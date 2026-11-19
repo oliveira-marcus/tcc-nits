@@ -1,0 +1,31 @@
+{
+  "url": "https://ufrr.br/nit/propriedade-intelectual-2/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T05:56:31",
+  "execucoes": [
+    {
+      "performance": 96,
+      "acessibilidade": 86,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 1057.7540000000001,
+      "cls": 0.018676931820521978,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.91
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.91,
+  "performance": 96,
+  "acessibilidade": 86,
+  "boas_praticas": 96,
+  "seo": 85,
+  "lcp_ms": 1057.7540000000001,
+  "cls": 0.018676931820521978,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Roraima",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

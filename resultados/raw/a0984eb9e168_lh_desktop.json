@@ -1,0 +1,31 @@
+{
+  "url": "https://dintec.ufla.br/vitrine-tecnologica/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:15:14",
+  "execucoes": [
+    {
+      "performance": 97,
+      "acessibilidade": 92,
+      "boas_praticas": 69,
+      "seo": 92,
+      "lcp_ms": 1153.3269999999998,
+      "cls": 0.0008866628490474641,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.52
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.52,
+  "performance": 97,
+  "acessibilidade": 92,
+  "boas_praticas": 69,
+  "seo": 92,
+  "lcp_ms": 1153.3269999999998,
+  "cls": 0.0008866628490474641,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Lavras",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

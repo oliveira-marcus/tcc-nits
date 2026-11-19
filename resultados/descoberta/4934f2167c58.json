@@ -1,0 +1,471 @@
+{
+  "url": "https://inova.ufabc.edu.br/sobre/sobre-a-inova",
+  "ancoras": [
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#accessibility",
+      "texto": "Ir direto para menu de acessibilidade."
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "BRASIL"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique",
+      "texto": "Simplifique!"
+    },
+    {
+      "href": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+      "texto": "Comunica BR"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "Participe"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "http://www.planalto.gov.br/legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://gov.br/pt-br/canais-do-executivo-federal",
+      "texto": "Canais"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#content",
+      "texto": "Ir para conteúdo 1"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#navigation",
+      "texto": "Ir para menu 2"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#portal-searchbox",
+      "texto": "Ir para busca 3"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#footer",
+      "texto": "Ir para rodapé 4"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#",
+      "texto": "ALTO CONTRASTE"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/acessibilidade/acessibilidade",
+      "texto": "ACESSIBILIDADE"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/acessibilidade/mapa-do-site",
+      "texto": "MAPA DO SITE"
+    },
+    {
+      "href": "https://www.ufabc.edu.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/",
+      "texto": "InovaUFABC\nUNIVERSIDADE FEDERAL DO ABC"
+    },
+    {
+      "href": "https://www.facebook.com/inovaufabc",
+      "texto": ""
+    },
+    {
+      "href": "https://twitter.com/inovaufabc",
+      "texto": ""
+    },
+    {
+      "href": "https://www.instagram.com/ufabc/",
+      "texto": ""
+    },
+    {
+      "href": "http://youtube.com/ufabcvideos",
+      "texto": ""
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/noticias?format=feed&type=rss",
+      "texto": ""
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/comunique-sua-invencao",
+      "texto": "COMUNIQUE SUA INVENÇÃO!"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/incubadora",
+      "texto": "INCUBADORA"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/entidades-estudantis",
+      "texto": "ENTIDADES ESTUDANTIS"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/atendimento-personalizado",
+      "texto": "ATENDIMENTO PERSONALIZADO"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/contato",
+      "texto": "CONTATO"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/parcerias",
+      "texto": "PARCERIAS"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#",
+      "texto": "Menu"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/",
+      "texto": "InovaUFABC"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/home",
+      "texto": "Página inicial"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/noticias",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/eventos",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/parcerias/oportunidades-de-fomento",
+      "texto": "Oportunidades de Fomento"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/parcerias/atendimento",
+      "texto": "Atendimento"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/parcerias/rotas-tecnologicas",
+      "texto": "Rotas tecnológicas"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#",
+      "texto": "+"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova",
+      "texto": "Sobre a Inova"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/images/docs/Regimento-Interno-InovaUFABC---aprovado-CTC-28-09-2016.pdf",
+      "texto": "Regimento"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/images/docs/resolucao_consuni_167_-_dispoe_sobre_a_agencia_de_inovacao_da_ufabc.pdf",
+      "texto": "Resolução"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova/equipe",
+      "texto": "Equipe"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova/relatorio-de-atividades",
+      "texto": "Relatório de atividades"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova/plano-de-execucao-local-retomada-de-atividades",
+      "texto": "Plano de execução local - retomada de atividades"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/ctc",
+      "texto": "Conselho Técnico Científico"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/faq",
+      "texto": "FAQ"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/entre-em-contato",
+      "texto": "Entre em contato"
+    },
+    {
+      "href": "http://inova.ufabc.edu.br/images/docs/politica-de-inovacao-do-nit-da-ufabc-resolucao-consuni-197.pdf",
+      "texto": "Política de Inovação"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/extrato",
+      "texto": "Extrato de Oferta Tecnológica"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#",
+      "texto": "+"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/propriedade-intelectual",
+      "texto": "Sobre propriedade Intelectual"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/propriedade-intelectual/patentes",
+      "texto": "Patentes"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/propriedade-intelectual/marcas-2",
+      "texto": "Software"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/propriedade-intelectual/marcas",
+      "texto": "Marcas"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/cpitt",
+      "texto": "Comitê de Propriedade Intelectual e Transferência de Tecnologia"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/comunicacao-de-invencao",
+      "texto": "Comunicação de Invenção"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/bases-de-patente",
+      "texto": "Bases de patente"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/assessores-ad-hoc",
+      "texto": "Assessores AD HOC"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/portfolio",
+      "texto": "Portfólio"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/atendimento",
+      "texto": "Atendimento"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/sisgen",
+      "texto": "SisGen"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/minicurso",
+      "texto": "Minicurso"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre-a-incubadora",
+      "texto": "Sobre a Incubadora"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/comite-incubacao",
+      "texto": "Comitê de Incubação Tecnológica"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/empresas-incubadas",
+      "texto": "Empresas Incubadas"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/processo-seletivo",
+      "texto": "Processo seletivo"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/processos-seletivos-anteriores",
+      "texto": "Processos seletivos anteriores"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/mentores",
+      "texto": "Mentores"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/faq",
+      "texto": "FAQ"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/entre-em-contato",
+      "texto": "Entre em contato"
+    },
+    {
+      "href": "http://eventos.ufabc.edu.br/congressoempreendedorismo/",
+      "texto": "Congresso empreendedor"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/empreendedorismo/piemp",
+      "texto": "PIEMP UFABC"
+    },
+    {
+      "href": "http://inova.ufabc.edu.br/desafioempreendedor/",
+      "texto": "Desafio De Empreendedorismo"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#",
+      "texto": "+"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/empreendedorismo/entidades-estudantis",
+      "texto": "Entidades Estudantis"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/empreendedorismo/entidades-estudantis/solicitacoes-epe",
+      "texto": "Solicitações EPE"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/empreendedorismo/entidades-estudantis/atualizacao-cadastral",
+      "texto": "Atualização Cadastral"
+    },
+    {
+      "href": "https://periodicos.ufabc.edu.br/index.php/reni/issue/view/39",
+      "texto": "Revista RENI"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/empreendedorismo/cadastro-de-acoes-de-empreendedorismo",
+      "texto": "Cadastro de Ações de Empreendedorismo"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/atividades-de-extensao-tecnologica",
+      "texto": "Atividades de Extensão Tecnológica"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/comite-de-extensao-tecnologica",
+      "texto": "Comitê de Extensão Tecnológica"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/ciesp",
+      "texto": "CIESP"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/",
+      "texto": "PÁGINA INICIAL"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre",
+      "texto": "SOBRE"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/images/docs/regimento-interno-inovaufabc-revisto-2019.pdf",
+      "texto": "Regimento da Agência de Inovação Revisto de 2019"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#portal-siteactions",
+      "texto": "Voltar para o topo"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova",
+      "texto": "Sobre a Inova"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/ctc",
+      "texto": "Conselho Técnico Científico"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/faq",
+      "texto": "FAQ"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/entre-em-contato",
+      "texto": "Entre em contato"
+    },
+    {
+      "href": "http://inova.ufabc.edu.br/images/docs/politica-de-inovacao-do-nit-da-ufabc-resolucao-consuni-197.pdf",
+      "texto": "Política de Inovação"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/extrato",
+      "texto": "Extrato de Oferta Tecnológica"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/propriedade-intelectual",
+      "texto": "Sobre propriedade Intelectual"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/cpitt",
+      "texto": "Comitê de Propriedade Intelectual e Transferência de Tecnologia"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/comunicacao-de-invencao",
+      "texto": "Comunicação de Invenção"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/bases-de-patente",
+      "texto": "Bases de patente"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/assessores-ad-hoc",
+      "texto": "Assessores AD HOC"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/portfolio",
+      "texto": "Portfólio"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/atendimento",
+      "texto": "Atendimento"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/sisgen",
+      "texto": "SisGen"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/propriedade-intelectual/minicurso",
+      "texto": "Minicurso"
+    },
+    {
+      "href": "https://www.facebook.com/inovaufabc",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://twitter.com/inovaufabc",
+      "texto": "Twitter"
+    },
+    {
+      "href": "https://www.instagram.com/ufabc/",
+      "texto": "Instagram"
+    },
+    {
+      "href": "http://youtube.com/ufabcvideos",
+      "texto": "YouTube"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/noticias?format=feed&type=rss",
+      "texto": "RSS"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#",
+      "texto": "Alto contraste"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/acessibilidade/acessibilidade",
+      "texto": "Acessibilidade"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/acessibilidade/mapa-do-site",
+      "texto": "Mapa do site"
+    },
+    {
+      "href": "https://www.acessoainformacao.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.ufabc.edu.br/?utm_source=subsite_footer",
+      "texto": "Universidade Federal do ABC"
+    },
+    {
+      "href": "http://www.joomla.org/",
+      "texto": "código aberto"
+    },
+    {
+      "href": "http://ufabc.net.br/novoportal",
+      "texto": "Reportar erros / Enviar sugestões"
+    },
+    {
+      "href": "https://inova.ufabc.edu.br/sobre/sobre-a-inova#portal-siteactions",
+      "texto": "Voltar para o topo"
+    }
+  ],
+  "url_final": "https://inova.ufabc.edu.br/sobre/sobre-a-inova",
+  "erro": null
+}

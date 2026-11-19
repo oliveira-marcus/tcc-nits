@@ -1,0 +1,53 @@
+{
+  "url": "https://agir.ufrn.br/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-16T15:07:36",
+  "execucoes": [
+    {
+      "performance": 62,
+      "acessibilidade": 68,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 16530.285000000003,
+      "cls": 0,
+      "tbt_ms": 272,
+      "versao": "13.6.0",
+      "tempo_s": 13.48
+    },
+    {
+      "performance": 60,
+      "acessibilidade": 68,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 14396.387000000002,
+      "cls": 0,
+      "tbt_ms": 276,
+      "versao": "13.6.0",
+      "tempo_s": 14.27
+    },
+    {
+      "performance": 63,
+      "acessibilidade": 68,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 16597.581500000004,
+      "cls": 0,
+      "tbt_ms": 243,
+      "versao": "13.6.0",
+      "tempo_s": 13.15
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 40.9,
+  "performance": 62,
+  "acessibilidade": 68,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 16530.285000000003,
+  "cls": 0,
+  "tbt_ms": 272,
+  "universidade": "Universidade Federal do Rio Grande do Norte",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

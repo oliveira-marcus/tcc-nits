@@ -1,0 +1,87 @@
+{
+  "url": "https://sinova.sites.ufsc.br/portal-conhecimento/revista_sinova/rs_endereco_contato/",
+  "coletado_em": "2026-11-13T09:15:00",
+  "tempos_s": {
+    "seguranca": 9.91,
+    "carregamento": 8.42,
+    "axe": 0.43,
+    "links": 39.97,
+    "total_base": 58.73
+  },
+  "seguranca": {
+    "url_final": "https://sinova.sites.ufsc.br/portal-conhecimento/revista_sinova/rs_endereco_contato/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-04",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 5
+    },
+    {
+      "regra": "meta-viewport",
+      "impacto": "moderate",
+      "criterios_wcag": [
+        "1.4.4"
+      ],
+      "nivel": "AA",
+      "descricao": "Zooming and scaling must not be disabled",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 19,
+  "links": {
+    "links_unicos": 123,
+    "links_testados": 60,
+    "links_quebrados": 3,
+    "detalhe_quebrados": [
+      {
+        "link": "https://sinova.sites.ufsc.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.facebook.com/sinova.ufsc/",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://tramitafacil.ufsc.br/que-tipo-de-instrumento-contratual/",
+        "status": 502,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Santa Catarina",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

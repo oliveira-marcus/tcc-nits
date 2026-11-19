@@ -1,0 +1,76 @@
+{
+  "url": "https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps",
+  "coletado_em": "2026-11-13T04:02:28",
+  "tempos_s": {
+    "seguranca": 1.22,
+    "carregamento": 3.34,
+    "axe": 0.41,
+    "links": 10.34,
+    "total_base": 15.31
+  },
+  "seguranca": {
+    "url_final": "https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps",
+    "https_final": true,
+    "http_redireciona_https": false,
+    "cert_valido": true,
+    "cert_expira_em": "2026-11-27",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 22
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 0,
+  "axe_regras_aprovadas": 33,
+  "links": {
+    "links_unicos": 59,
+    "links_testados": 59,
+    "links_quebrados": 3,
+    "detalhe_quebrados": [
+      {
+        "link": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.facebook.com/ufma.ageufma",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.twitter.com/ufma_ageufma",
+        "status": 404,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Maranhão",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

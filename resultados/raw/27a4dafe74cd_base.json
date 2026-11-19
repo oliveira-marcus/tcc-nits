@@ -1,0 +1,91 @@
+{
+  "url": "https://nit.ufv.br/contato/",
+  "coletado_em": "2026-11-13T07:02:24",
+  "tempos_s": {
+    "seguranca": 1.11,
+    "carregamento": 2.9,
+    "axe": 0.7,
+    "links": 4.54,
+    "total_base": 9.25
+  },
+  "seguranca": {
+    "url_final": "https://nit.ufv.br/contato/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-03",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-allowed-attr",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Elements must only use supported ARIA attributes",
+      "elementos": 1
+    },
+    {
+      "regra": "label-content-name-mismatch",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.3"
+      ],
+      "nivel": "A",
+      "descricao": "Elements must have their visible text as part of their accessible name",
+      "elementos": 3
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 3
+    }
+  ],
+  "axe_incompletos": 4,
+  "axe_regras_aprovadas": 33,
+  "links": {
+    "links_unicos": 38,
+    "links_testados": 38,
+    "links_quebrados": 2,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.linkedin.com/school/nitufv/",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/nit-ufv/",
+        "status": 999,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Viçosa",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

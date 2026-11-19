@@ -1,0 +1,31 @@
+{
+  "url": "https://ain.ufscar.br/portfolio-de-tecnologia/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-15T17:57:00",
+  "execucoes": [
+    {
+      "performance": 72,
+      "acessibilidade": 78,
+      "boas_praticas": 77,
+      "seo": 46,
+      "lcp_ms": 3506.730999999999,
+      "cls": 0.0004640272584651686,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.77
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.77,
+  "performance": 72,
+  "acessibilidade": 78,
+  "boas_praticas": 77,
+  "seo": 46,
+  "lcp_ms": 3506.730999999999,
+  "cls": 0.0004640272584651686,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de São Carlos",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

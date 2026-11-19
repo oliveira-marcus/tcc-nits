@@ -1,0 +1,31 @@
+{
+  "url": "https://ufsj.edu.br/netec/inovacao_e_propriedade_intelectual.php",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T06:52:59",
+  "execucoes": [
+    {
+      "performance": 87,
+      "acessibilidade": 88,
+      "boas_praticas": 88,
+      "seo": 82,
+      "lcp_ms": 3503.341,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.02
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.02,
+  "performance": 87,
+  "acessibilidade": 88,
+  "boas_praticas": 88,
+  "seo": 82,
+  "lcp_ms": 3503.341,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de São João del-Rei",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

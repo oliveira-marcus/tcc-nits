@@ -1,0 +1,659 @@
+{
+  "url": "https://www.ufsm.br/pro-reitorias/proinova",
+  "ancoras": [
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#acontent",
+      "texto": "Ir para o conteúdo\nPROINOVA"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#amenu",
+      "texto": "Ir para o menu\nPROINOVA"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#abusca",
+      "texto": "Ir para a busca\nno site PROINOVA"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#afooter",
+      "texto": "Ir para o rodapé\nPROINOVA"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#conteudo",
+      "texto": "IR PARA O CONTEÚDO"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "GOVBR"
+    },
+    {
+      "href": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+      "texto": "COMUNICA BR"
+    },
+    {
+      "href": "http://www.acessoainformacao.gov.br/",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "PARTICIPE"
+    },
+    {
+      "href": "http://www4.planalto.gov.br/legislacao/",
+      "texto": "LEGISLAÇÃO"
+    },
+    {
+      "href": "javascript:toggleOrgaosGoverno();",
+      "texto": "ÓRGÃOS DO GOVERNO"
+    },
+    {
+      "href": "javascript:scrollBarra();",
+      "texto": "Navegar para direita"
+    },
+    {
+      "href": "http://www.casacivil.gov.br/",
+      "texto": "Casa Civil"
+    },
+    {
+      "href": "http://www.justica.gov.br/",
+      "texto": "Ministério da Justiça e Segurança Pública"
+    },
+    {
+      "href": "https://www.defesa.gov.br/",
+      "texto": "Ministério da Defesa"
+    },
+    {
+      "href": "http://www.itamaraty.gov.br/",
+      "texto": "Ministério das Relações Exteriores"
+    },
+    {
+      "href": "http://www.economia.gov.br/",
+      "texto": "Ministério da Economia"
+    },
+    {
+      "href": "http://www.infraestrutura.gov.br/",
+      "texto": "Ministério da Infraestrutura"
+    },
+    {
+      "href": "http://www.agricultura.gov.br/",
+      "texto": "Ministério da Agricultura, Pecuária e Abastecimento"
+    },
+    {
+      "href": "http://www.mec.gov.br/",
+      "texto": "Ministério da Educação"
+    },
+    {
+      "href": "http://cidadania.gov.br/",
+      "texto": "Ministério da Cidadania"
+    },
+    {
+      "href": "http://saude.gov.br/",
+      "texto": "Ministério da Saúde"
+    },
+    {
+      "href": "http://www.mme.gov.br/",
+      "texto": "Ministério de Minas e Energia"
+    },
+    {
+      "href": "http://www.mctic.gov.br/",
+      "texto": "Ministério da Ciência, Tecnologia, Inovações e Comunicações"
+    },
+    {
+      "href": "http://www.mma.gov.br/",
+      "texto": "Ministério do Meio Ambiente"
+    },
+    {
+      "href": "http://www.turismo.gov.br/",
+      "texto": "Ministério do Turismo"
+    },
+    {
+      "href": "http://www.integracao.gov.br/",
+      "texto": "Ministério do Desenvolvimento Regional"
+    },
+    {
+      "href": "http://www.cgu.gov.br/",
+      "texto": "Controladoria-Geral da União"
+    },
+    {
+      "href": "http://www.mdh.gov.br/",
+      "texto": "Ministério da Mulher, da Família e dos Direitos Humanos"
+    },
+    {
+      "href": "http://www.secretariageral.gov.br/",
+      "texto": "Secretaria-Geral"
+    },
+    {
+      "href": "http://www.secretariadegoverno.gov.br/",
+      "texto": "Secretaria de Governo"
+    },
+    {
+      "href": "http://www.gsi.gov.br/",
+      "texto": "Gabinete de Segurança Institucional"
+    },
+    {
+      "href": "http://www.agu.gov.br/",
+      "texto": "Advocacia-Geral da União"
+    },
+    {
+      "href": "http://www.bcb.gov.br/",
+      "texto": "Banco Central do Brasil"
+    },
+    {
+      "href": "http://www.gov.br/planalto",
+      "texto": "Planalto"
+    },
+    {
+      "href": "https://translate.google.com/",
+      "texto": "Tradutor"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#",
+      "texto": "LANGUAGES"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#",
+      "texto": "🇧🇷 Português"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#",
+      "texto": "🇺🇸 English"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#",
+      "texto": "🇪🇸 Español"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#",
+      "texto": "🇫🇷 Français"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#",
+      "texto": "🇮🇹 Italiano"
+    },
+    {
+      "href": "https://www.ufsm.br/global",
+      "texto": "INTERNATIONAL"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#",
+      "texto": "ACESSIBILIDADE"
+    },
+    {
+      "href": "https://www.ufsm.br/sitios-da-ufsm",
+      "texto": "SÍTIOS DA UFSM"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/wp-admin/",
+      "texto": "ÁREA RESTRITA"
+    },
+    {
+      "href": "https://www.ufsm.br/",
+      "texto": "Logotipo UFSM"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/",
+      "texto": "PROINOVA\nPró-Reitoria de Inovação e Empreendedorismo"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#",
+      "texto": "Alto Contraste"
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": "VLibras"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#container-menu-superior",
+      "texto": "Menu\nMenu Principal do Sítio"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/sobre-a-proinova",
+      "texto": "Sobre a PROINOVA"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/equipe",
+      "texto": "Equipe"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/busca/?q=&sites%5B%5D=399&area=editais&orderby=date&tags=",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/gestores-do-sitio",
+      "texto": "Gestores do sítio"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/sobre-a-proinova",
+      "texto": "Sobre a PROINOVA"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/equipe",
+      "texto": "Equipe"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/busca/?q=&sites%5B%5D=399&area=editais&orderby=date&tags=",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/gestores-do-sitio",
+      "texto": "Gestores do sítio"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/conselho-superior-proinova",
+      "texto": "Conselho Superior Proinova"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/politica-de-inovacao",
+      "texto": "Política de Inovação"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/gestao-administrativa-e-orcamentaria",
+      "texto": "Gestão Administrativa e Orçamentária"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/documentos-oficiais-2",
+      "texto": "Normas e Resoluções"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/relatorios",
+      "texto": "Relatórios"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/inovacao-alem-do-arco",
+      "texto": "Inovação Além do Arco"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/indicadores-proinova",
+      "texto": "Indicadores Proinova"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/comite-de-inovacao-e-desenvolvimento",
+      "texto": "Comitê Institucional de Iniciação à Inovação Tecnológica e Desenvolvimento"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/unidade-embrapii/comite-institucional-das-unidades-embrapii",
+      "texto": "Comitê Institucional das Unidades Embrapii"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/programas-de-inovacao",
+      "texto": "Programas de inovação"
+    },
+    {
+      "href": "https://integra.ufsm.br/",
+      "texto": "PORTAL INTEGRA UFSM"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/licenciamento-da-marca-ufsm",
+      "texto": "Licenciamento da Marca UFSM"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/programas-da-educacao-empreendedora",
+      "texto": "Programas"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/maratonas_de_inovacao",
+      "texto": "Maratonas de Inovação"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/palestras_dinamicas",
+      "texto": "Palestras e Dinâmicas"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/bolsas-de-incentivo-a-inovacao-finova",
+      "texto": "Bolsas"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/eventos/maratona-de-inovacao-jai-2024",
+      "texto": "Inovação na JAI"
+    },
+    {
+      "href": "https://chat.whatsapp.com/JzJtMamKjby4pwF0xH3PpE",
+      "texto": "Informativo para Docentes"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/modalidade_de_projetos",
+      "texto": "Modalidades de Projetos"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/portfolio-de-projetos",
+      "texto": "Portfólio de Projetos"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/portfolio-de-tecnologias-3",
+      "texto": "Portfólio de Tecnologias"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/tecnologias-licenciadas",
+      "texto": "Tecnologias Licenciadas"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/laboratorios-de-prestacao-de-servicos",
+      "texto": "Laboratórios de Prestação de Serviços"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/propriedade-intelectual#1",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/tipos-de-criacao-4",
+      "texto": "Tipos de Criação"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/comunicar-invencao-criacao",
+      "texto": "Comunicar Invenção/Criação"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/busca-de-anterioridade",
+      "texto": "Busca de Anterioridade"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/guias-e-manuais",
+      "texto": "Guias e Manuais"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/defesa-fechada-3",
+      "texto": "Defesa Fechada"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/indicadores-de-propriedade-intelectual",
+      "texto": "PI em números"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/programa-da-propriedade-intelectual-da-ufsm",
+      "texto": "Programa de Propriedade Intelectual da UFSM"
+    },
+    {
+      "href": "https://www.instagram.com/proinova.ufsm/",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://www.facebook.com/proinova.ufsm",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.youtube.com/channel/UCIB6UR3XZMvJHAFyCCnmXzA",
+      "texto": "YouTube"
+    },
+    {
+      "href": "https://www.linkedin.com/company/proinovaufsm/",
+      "texto": "LinkedIn"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#",
+      "texto": "Saber Mais"
+    },
+    {
+      "href": "https://www.ufsm.br/",
+      "texto": "UFSM"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/2025/05/03/chamada-publica-de-oferta-tecnologica-ufsm-apresenta-tecnologias-e-busca-parceiros-para-inovacao",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/editais/021-2026",
+      "texto": ""
+    },
+    {
+      "href": "https://ufsm.br/r-399-9973",
+      "texto": ""
+    },
+    {
+      "href": "https://integra.ufsm.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.finep.gov.br/chamadas-publicas/chamadaspublicas",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/2025/05/03/chamada-publica-de-oferta-tecnologica-ufsm-apresenta-tecnologias-e-busca-parceiros-para-inovacao",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/editais/021-2026",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/portfolio-de-tecnologias-3/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#noticias",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#editais",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#eventos",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/bolsas-de-incentivo-a-inovacao-finova",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/empreendedorismo/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/palestras_dinamicas",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova?page_id=4844",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/programas-da-educacao-empreendedora",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/app/uploads/sites/399/2024/02/Disciplinas-1.pdf",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/coordenadoria-de-transferencia-de-tecnologia-e-propriedade-intelectual",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/comunicar-invencao-criacao",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/laboratorios-de-prestacao-de-servicos",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/modalidade_de_projetos",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/politica-de-inovacao",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/2026/11/10/vencedores-do-premio-destaques-em-inovacao-2026-sao-reconhecidos-durante-a-jai",
+      "texto": "Vencedores do Prêmio Destaques em Inovação 2026 são reconhecidos durante a JAI"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/2026/11/10/vencedores-do-premio-destaques-em-inovacao-2026-sao-reconhecidos-durante-a-jai",
+      "texto": "Vencedores do Prêmio Destaques em Inovação 2026 são reconhecidos durante a JAI"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/2026/11/09/programa-de-inovacao-da-ufsm-realiza-novos-encontros-em-novembro",
+      "texto": "Programa de Inovação da UFSM realiza novos encontros em novembro"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/2026/11/09/programa-de-inovacao-da-ufsm-realiza-novos-encontros-em-novembro",
+      "texto": "Programa de Inovação da UFSM realiza novos encontros em novembro"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/noticias/",
+      "texto": "MAIS NOTÍCIAS"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/2026/10/06/proinova-abre-selecao-para-bolsista-de-graduacao-na-area-de-prospeccao-e-valoracao",
+      "texto": "Proinova abre seleção para bolsista de graduação na área de prospecção e valoração"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/2026/09/22/coordenadoria-de-educacao-empreendedora-e-ccr-promovem-palestra-sobre-trajetoria-profissional-e-producao-animal",
+      "texto": "Coordenadoria de Educação Empreendedora e CCR promovem palestra sobre trajetória profissional e produção animal"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/2026/09/16/proinova-abre-selecao-de-bolsistas-para-atuacao-na-cttpi",
+      "texto": "Proinova abre seleção de bolsistas para atuação na CTTPI"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/busca/?q=&area=post&orderby=date&sites%5B%5D=399&tags=drops",
+      "texto": "LEIA MAIS"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/acordo-de-parceria",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/app/uploads/sites/399/2026/10/Boletim-de-Oportunidades-de-Prospeccao-IB_Setembro_2026-1.pdf",
+      "texto": ""
+    },
+    {
+      "href": "https://substack.com/@proinovaufsm/note/p-210613237?r=8mvv1y&utm_source=notes-share-action&utm_medium=web",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/orgaos-suplementares/inovatec",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/unidade-embrapii",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/editais/023-2026-2",
+      "texto": "023/2026 - Chamada Pública de Licenciamento da Marca UFSM"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/editais/024-2026-2",
+      "texto": "24/2026 - SELEÇÃO DE BOLSISTA PARA ATUAR NO NÚCLEO DE PROSPECÇÃO E VALORAÇÃO"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/editais/024-2026",
+      "texto": "24/2026 - CHAMADA INTERNA PROINOVA/PRPGP - COOPERAMAIS TECNOLOGIA ICTS"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/busca/?q=&sites%5B%5D=399&area=editais&orderby=date&tags=",
+      "texto": "MAIS EDITAIS"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/busca/?q=&orderby=date&order=DESC&perpage=15&area=eventos&sites%5B%5D=399",
+      "texto": "Confira os eventos já realizados"
+    },
+    {
+      "href": "https://www.instagram.com/proinova.ufsm/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.facebook.com/proinova.ufsm",
+      "texto": ""
+    },
+    {
+      "href": "https://br.linkedin.com/company/proinovaufsm",
+      "texto": ""
+    },
+    {
+      "href": "https://www.youtube.com/@PROINOVAUFSM",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#",
+      "texto": "Ir para o topo"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova#portal-siteactions",
+      "texto": "Voltar ao topo"
+    },
+    {
+      "href": "https://www.instagram.com/proinova.ufsm/",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://www.facebook.com/proinova.ufsm",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.youtube.com/channel/UCIB6UR3XZMvJHAFyCCnmXzA",
+      "texto": "YouTube"
+    },
+    {
+      "href": "https://www.linkedin.com/company/proinovaufsm/",
+      "texto": "LinkedIn"
+    },
+    {
+      "href": "https://www.ufsm.br/pro-reitorias/proinova/busca/?q=&rss=true&area=post&sites%5B%5D=399",
+      "texto": "RSS"
+    },
+    {
+      "href": "https://www.ufsm.br/ramais",
+      "texto": "RAMAIS UFSM"
+    },
+    {
+      "href": "https://www.ufsm.br/",
+      "texto": "CAMPUS SEDE"
+    },
+    {
+      "href": "tel:+555532208000",
+      "texto": "+55 (55) 3220-8000"
+    },
+    {
+      "href": "https://www.ufsm.br/acessoainformacao",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "http://wordpress.org/",
+      "texto": "Wordpress"
+    },
+    {
+      "href": "https://www.ufsm.br/",
+      "texto": "UFSM"
+    },
+    {
+      "href": "https://www.ufsm.br/orgaos-suplementares/dti/",
+      "texto": "DTI"
+    },
+    {
+      "href": "http://www.ufsm.br/acessibilidade/",
+      "texto": "Comissão de Acessibilidade da UFSM, clique aqui"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2004/Decreto/D5296.htm",
+      "texto": "Decreto nº 5.296 de 02 de dezembro de 2004"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6949.htm",
+      "texto": "Decreto nº 6.949, de 25 de agosto de 2009 - Promulga a Convenção Internacional sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/Decreto/D7724.htm",
+      "texto": "Decreto nº 7.724, de 16 de Maio de 2012 - Regulamenta a Lei No 12.527, que dispõe sobre o acesso a informações"
+    },
+    {
+      "href": "https://www.governodigital.gov.br/documentos-e-arquivos/e-MAG%20V3.pdf",
+      "texto": "Modelo de Acessibilidade de Governo Eletrônico"
+    },
+    {
+      "href": "https://www.governodigital.gov.br/documentos-e-arquivos/legislacao/portaria3_eMAG.pdf",
+      "texto": "Portaria nº 03, de 07 de Maio de 2007 - Institucionaliza o Modelo de Acessibilidade em Governo Eletrônico – e-MAG"
+    }
+  ],
+  "url_final": "https://www.ufsm.br/pro-reitorias/proinova",
+  "erro": null
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://cdt.unb.br/pt-br/propriedade-intelectual/patentes",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:33:20",
+  "execucoes": [
+    {
+      "performance": 97,
+      "acessibilidade": 88,
+      "boas_praticas": 92,
+      "seo": 83,
+      "lcp_ms": 1043.775,
+      "cls": 0.017581950999273854,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.91
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 10.91,
+  "performance": 97,
+  "acessibilidade": 88,
+  "boas_praticas": 92,
+  "seo": 83,
+  "lcp_ms": 1043.775,
+  "cls": 0.017581950999273854,
+  "tbt_ms": 0,
+  "universidade": "Universidade de Brasília",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

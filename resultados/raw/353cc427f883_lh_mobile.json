@@ -1,0 +1,18 @@
+{
+  "url": "https://www.ufrb.edu.br/ppgci/vitrinetecnologica",
+  "modo": "mobile",
+  "coletado_em": "2026-11-16T14:44:12",
+  "execucoes": [
+    {
+      "erro": "Runtime error encountered: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)\n",
+      "tempo_s": 135.15
+    }
+  ],
+  "execucoes_ok": 0,
+  "tempo_total_s": 135.15,
+  "erro": "Runtime error encountered: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)\n",
+  "universidade": "Universidade Federal do Recôncavo da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

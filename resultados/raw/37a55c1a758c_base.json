@@ -1,0 +1,115 @@
+{
+  "url": "https://cdt.unb.br/pt-br/propriedade-intelectual/patentes",
+  "coletado_em": "2026-11-13T02:32:56",
+  "tempos_s": {
+    "seguranca": 0.53,
+    "carregamento": 2.16,
+    "axe": 0.23,
+    "links": 10.5,
+    "total_base": 13.42
+  },
+  "seguranca": {
+    "url_final": "https://cdt.unb.br/pt-br/propriedade-intelectual/patentes",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-05-16",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 30
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 111,
+    "links_testados": 60,
+    "links_quebrados": 10,
+    "detalhe_quebrados": [
+      {
+        "link": "https://gov.br/",
+        "status": 500,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.unb.br/institucional/unidades-academicas/institutos",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "http://estudenaunb.unb.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.unb.br/estrutura-administrativa?menu=425",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://webmail.unb.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://cdt.unb.br/mapa-do-site?view=html&id=0",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://sistema.ouvidorias.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://dpi.unb.br/pt/",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://cdt.unb.br/pt-br/empreendedorismo/empreendedorismo-2",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.profnit.unb.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      }
+    ]
+  },
+  "universidade": "Universidade de Brasília",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

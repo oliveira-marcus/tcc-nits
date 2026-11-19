@@ -1,0 +1,53 @@
+{
+  "url": "https://www.ctit.ufmg.br/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:16:49",
+  "execucoes": [
+    {
+      "performance": 77,
+      "acessibilidade": 87,
+      "boas_praticas": 96,
+      "seo": 100,
+      "lcp_ms": 2782.7115,
+      "cls": 0.010404533628923684,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 15.69
+    },
+    {
+      "performance": 79,
+      "acessibilidade": 87,
+      "boas_praticas": 96,
+      "seo": 100,
+      "lcp_ms": 2672.717,
+      "cls": 0.010404533628923684,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 15.49
+    },
+    {
+      "performance": 79,
+      "acessibilidade": 87,
+      "boas_praticas": 96,
+      "seo": 100,
+      "lcp_ms": 2659.7690000000002,
+      "cls": 0.010404533628923684,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 15.27
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 46.45,
+  "performance": 79,
+  "acessibilidade": 87,
+  "boas_praticas": 96,
+  "seo": 100,
+  "lcp_ms": 2672.717,
+  "cls": 0.010404533628923684,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Minas Gerais",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

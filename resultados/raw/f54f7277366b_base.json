@@ -1,0 +1,130 @@
+{
+  "url": "https://www.ufc.br/contatos",
+  "coletado_em": "2026-11-13T03:53:03",
+  "tempos_s": {
+    "seguranca": 1.5,
+    "carregamento": 2.46,
+    "axe": 0.32,
+    "links": 17.43,
+    "total_base": 21.71
+  },
+  "seguranca": {
+    "url_final": "https://www.ufc.br/pt/contatos",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-04",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-required-parent",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "Certain ARIA roles must be contained by particular parents",
+      "elementos": 17
+    },
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 51
+    },
+    {
+      "regra": "list",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "elementos": 4
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 28,
+  "links": {
+    "links_unicos": 110,
+    "links_testados": 60,
+    "links_quebrados": 9,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.linkedin.com/school/ufcinforma",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://web.whatsapp.com/send?text=https%3A%2F%2Fwww.ufc.br%2Fpt%2Fcontatos",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.facebook.com/sharer/sharer.php?u=https://www.ufc.br/pt/contatos",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.ufc.br%2Fpt%2Fcontatos",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "http://crateus.ufc.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://quixada.ufc.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://russas.ufc.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://medicina.ufc.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://virtual.ufc.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Ceará",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

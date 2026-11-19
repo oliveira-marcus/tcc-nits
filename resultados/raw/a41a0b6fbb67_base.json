@@ -1,0 +1,92 @@
+{
+  "url": "https://ufsj.edu.br/formularios_eletronicos.php",
+  "coletado_em": "2026-11-13T06:53:41",
+  "tempos_s": {
+    "seguranca": 15.21,
+    "carregamento": 2.24,
+    "axe": 0.27,
+    "links": 10.22,
+    "total_base": 27.94
+  },
+  "seguranca": {
+    "url_final": "https://ufsj.edu.br/formularios_eletronicos.php",
+    "https_final": true,
+    "http_redireciona_https": null,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-22",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 11
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 4
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 21
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 23,
+  "links": {
+    "links_unicos": 110,
+    "links_testados": 60,
+    "links_quebrados": 2,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://fb.com/ufsjbr",
+        "status": 400,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de São João del-Rei",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

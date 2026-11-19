@@ -1,0 +1,53 @@
+{
+  "url": "https://www.ufac.br/site/ufac/inovacao-e-tecnologia",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:52:14",
+  "execucoes": [
+    {
+      "performance": 64,
+      "acessibilidade": 93,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 7325.644,
+      "cls": 0,
+      "tbt_ms": 108.5,
+      "versao": "13.6.0",
+      "tempo_s": 12.87
+    },
+    {
+      "performance": 63,
+      "acessibilidade": 93,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 7721.663,
+      "cls": 0,
+      "tbt_ms": 118,
+      "versao": "13.6.0",
+      "tempo_s": 12.61
+    },
+    {
+      "performance": 63,
+      "acessibilidade": 93,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 7722.0199999999995,
+      "cls": 0,
+      "tbt_ms": 109.99999999999909,
+      "versao": "13.6.0",
+      "tempo_s": 12.86
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 38.34,
+  "performance": 63,
+  "acessibilidade": 93,
+  "boas_praticas": 92,
+  "seo": 77,
+  "lcp_ms": 7721.663,
+  "cls": 0,
+  "tbt_ms": 109.99999999999909,
+  "universidade": "Universidade Federal do Acre",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

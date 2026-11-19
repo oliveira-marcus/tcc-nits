@@ -1,0 +1,338 @@
+{
+  "url": "https://ufrr.br/nit/",
+  "coletado_em": "2026-11-13T05:54:31",
+  "tempos_s": {
+    "seguranca": 1.98,
+    "carregamento": 3.73,
+    "axe": 0.25,
+    "links": 10.27,
+    "total_base": 16.23
+  },
+  "seguranca": {
+    "url_final": "https://ufrr.br/nit/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": false,
+    "cert_expira_em": null,
+    "cert_erro": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)",
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-hidden-focus",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "ARIA hidden element must not be focusable or contain focusable elements",
+      "elementos": 1
+    },
+    {
+      "regra": "aria-required-parent",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "Certain ARIA roles must be contained by particular parents",
+      "elementos": 5
+    },
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 5
+    },
+    {
+      "regra": "label-content-name-mismatch",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.3"
+      ],
+      "nivel": "A",
+      "descricao": "Elements must have their visible text as part of their accessible name",
+      "elementos": 2
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 10
+    },
+    {
+      "regra": "list",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "elementos": 1
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 5
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 28,
+  "links": {
+    "links_unicos": 54,
+    "links_testados": 54,
+    "links_quebrados": 39,
+    "detalhe_quebrados": [
+      {
+        "link": "https://ufrr.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://antigo.ufrr.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://ufrr.br/fale-conosco/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/wp-login.php",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/o-nucleo-de-inovacao-tecnologica-nit/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/missao-e-visao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/propriedade-intelectual-2/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/nit-identidade-visual/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/criatividade-e-inovacao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/estrutura-organizacional/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/transferencia-de-tecnologia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/propriedade-intelectual/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/empreendedorismo-tecnologico-e-incubadoras/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/como-registrar/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/registro-de-desenho-industrial/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/registro-de-marca/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/registro-de-patente/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/registro-de-programa-de-computador/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/localizacao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/contatos/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/noticias/__trashed/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fufrr.br%2Fnit%2Fnoticias%2Fufrr-obtem-primeiro-registro-de-titularidade-de-programa-de-computador-no-inpi-2%2F&t=UFRR%20obt%C3%A9m%20primeiro%20registro%20de%20titularidade%20de%20programa%20de%20computador%20no%20INPI",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/shareArticle?mini=true&title=UFRR%20obt%C3%A9m%20primeiro%20registro%20de%20titularidade%20de%20programa%20de%20computador%20no%20INPI&url=https%3A%2F%2Fufrr.br%2Fnit%2Fnoticias%2Fufrr-obtem-primeiro-registro-de-titularidade-de-programa-de-computador-no-inpi-2%2F",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufrr.br/nit/noticias/ufrr-obtem-primeiro-registro-de-titularidade-de-programa-de-computador-no-inpi-2/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/pasta/nit/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fufrr.br%2Fnit%2Fnoticias%2Fo-nucleo-de-inovacao-tecnologica-nit%2F&t=O%20N%C3%BAcleo%20de%20Inova%C3%A7%C3%A3o%20Tecnol%C3%B3gica%20%28NIT%29",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/shareArticle?mini=true&title=O%20N%C3%BAcleo%20de%20Inova%C3%A7%C3%A3o%20Tecnol%C3%B3gica%20%28NIT%29&url=https%3A%2F%2Fufrr.br%2Fnit%2Fnoticias%2Fo-nucleo-de-inovacao-tecnologica-nit%2F",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufrr.br/nit/noticias/o-nucleo-de-inovacao-tecnologica-nit/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fufrr.br%2Fnit%2Fnoticias%2F__trashed%2F&t=Acad%C3%AAmicos%20do%20PROFNIT%20participam%20de%20Oficina%20Profissional%20no%20NIT",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/shareArticle?mini=true&title=Acad%C3%AAmicos%20do%20PROFNIT%20participam%20de%20Oficina%20Profissional%20no%20NIT&url=https%3A%2F%2Fufrr.br%2Fnit%2Fnoticias%2F__trashed%2F",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufrr.br/nit/documentos/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/editais/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/eventos/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/legislacao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/materiais/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/planejamento/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.flaticon.com/br/",
+        "status": 403,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Roraima",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

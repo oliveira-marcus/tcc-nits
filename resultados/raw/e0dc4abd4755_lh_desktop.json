@@ -1,0 +1,53 @@
+{
+  "url": "https://ufsb.edu.br/nit/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T03:45:41",
+  "execucoes": [
+    {
+      "performance": 87,
+      "acessibilidade": 86,
+      "boas_praticas": 92,
+      "seo": 91,
+      "lcp_ms": 1541.5649999999998,
+      "cls": 0.11928703653961117,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 16.77
+    },
+    {
+      "performance": 89,
+      "acessibilidade": 86,
+      "boas_praticas": 92,
+      "seo": 91,
+      "lcp_ms": 1719.9574999999998,
+      "cls": 0.11135612754742978,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.34
+    },
+    {
+      "performance": 88,
+      "acessibilidade": 86,
+      "boas_praticas": 92,
+      "seo": 83,
+      "lcp_ms": 1513.8279999999995,
+      "cls": 0.010309231874721502,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 16.64
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 45.75,
+  "performance": 88,
+  "acessibilidade": 86,
+  "boas_praticas": 92,
+  "seo": 91,
+  "lcp_ms": 1541.5649999999998,
+  "cls": 0.11135612754742978,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Sul da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

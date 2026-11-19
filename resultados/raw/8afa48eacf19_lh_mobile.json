@@ -1,0 +1,31 @@
+{
+  "url": "https://ufdpar.edu.br/ufdpar/paginas/lei-geral-de-protecao-de-dados-lgpd",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:28:23",
+  "execucoes": [
+    {
+      "performance": 62,
+      "acessibilidade": 91,
+      "boas_praticas": 92,
+      "seo": 69,
+      "lcp_ms": 6328.509,
+      "cls": 0,
+      "tbt_ms": 70.5,
+      "versao": "13.6.0",
+      "tempo_s": 16.55
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 16.55,
+  "performance": 62,
+  "acessibilidade": 91,
+  "boas_praticas": 92,
+  "seo": 69,
+  "lcp_ms": 6328.509,
+  "cls": 0,
+  "tbt_ms": 70.5,
+  "universidade": "Universidade Federal do Delta do Parnaíba",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://www.ufmt.br/unidade/eit",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:00:44",
+  "execucoes": [
+    {
+      "performance": 34,
+      "acessibilidade": 96,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 8533.8134,
+      "cls": 0.7269924401583278,
+      "tbt_ms": 579.8084000000008,
+      "versao": "13.6.0",
+      "tempo_s": 13.19
+    },
+    {
+      "performance": 34,
+      "acessibilidade": 96,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 7641.924999999999,
+      "cls": 0.7269924401583278,
+      "tbt_ms": 584.4344999999985,
+      "versao": "13.6.0",
+      "tempo_s": 13.08
+    },
+    {
+      "performance": 34,
+      "acessibilidade": 96,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 7629.7258,
+      "cls": 0.7269924401583278,
+      "tbt_ms": 590.5507999999991,
+      "versao": "13.6.0",
+      "tempo_s": 13.0
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 39.27,
+  "performance": 34,
+  "acessibilidade": 96,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 7641.924999999999,
+  "cls": 0.7269924401583278,
+  "tbt_ms": 584.4344999999985,
+  "universidade": "Universidade Federal de Mato Grosso",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

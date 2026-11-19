@@ -1,0 +1,53 @@
+{
+  "url": "https://ufsj.edu.br/netec/quem_somos.php",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T06:51:31",
+  "execucoes": [
+    {
+      "performance": 71,
+      "acessibilidade": 87,
+      "boas_praticas": 88,
+      "seo": 82,
+      "lcp_ms": 6804.0999999999985,
+      "cls": 0.10442408872532111,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.89
+    },
+    {
+      "performance": 71,
+      "acessibilidade": 87,
+      "boas_praticas": 88,
+      "seo": 82,
+      "lcp_ms": 6750.618500000001,
+      "cls": 0.10442408872532111,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.77
+    },
+    {
+      "performance": 71,
+      "acessibilidade": 87,
+      "boas_praticas": 88,
+      "seo": 82,
+      "lcp_ms": 6766.640000000001,
+      "cls": 0.10442408872532111,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.94
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 32.6,
+  "performance": 71,
+  "acessibilidade": 87,
+  "boas_praticas": 88,
+  "seo": 82,
+  "lcp_ms": 6766.640000000001,
+  "cls": 0.10442408872532111,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de São João del-Rei",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

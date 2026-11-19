@@ -1,0 +1,53 @@
+{
+  "url": "https://cppg.catalao.ufg.br/p/39890-inovacao",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:35:45",
+  "execucoes": [
+    {
+      "performance": 58,
+      "acessibilidade": 79,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 4424.8625,
+      "cls": 0.0010774990501652994,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 18.49
+    },
+    {
+      "performance": 95,
+      "acessibilidade": 79,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 1107.778,
+      "cls": 0.0020652749088740673,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.64
+    },
+    {
+      "performance": 96,
+      "acessibilidade": 79,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 1069.848,
+      "cls": 0.0019445123430758171,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.54
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 41.67,
+  "performance": 95,
+  "acessibilidade": 79,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 1107.778,
+  "cls": 0.0019445123430758171,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Catalão",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://protec.ufam.edu.br/equipe.html",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:55:58",
+  "execucoes": [
+    {
+      "performance": 86,
+      "acessibilidade": 79,
+      "boas_praticas": 65,
+      "seo": 92,
+      "lcp_ms": 2527.9739999999997,
+      "cls": 0.0006583630371192118,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.41
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.41,
+  "performance": 86,
+  "acessibilidade": 79,
+  "boas_praticas": 65,
+  "seo": 92,
+  "lcp_ms": 2527.9739999999997,
+  "cls": 0.0006583630371192118,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Amazonas",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

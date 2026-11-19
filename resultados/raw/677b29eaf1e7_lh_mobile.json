@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T08:51:36",
+  "execucoes": [
+    {
+      "performance": 58,
+      "acessibilidade": 86,
+      "boas_praticas": 100,
+      "seo": 85,
+      "lcp_ms": 5348.854,
+      "cls": 0.3159113883822388,
+      "tbt_ms": 6,
+      "versao": "13.6.0",
+      "tempo_s": 13.23
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.23,
+  "performance": 58,
+  "acessibilidade": 86,
+  "boas_praticas": 100,
+  "seo": 85,
+  "lcp_ms": 5348.854,
+  "cls": 0.3159113883822388,
+  "tbt_ms": 6,
+  "universidade": "Universidade Federal do Rio Grande do Sul",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

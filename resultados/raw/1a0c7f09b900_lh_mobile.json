@@ -1,0 +1,31 @@
+{
+  "url": "https://selinka.ufc.br/vitrines/laboratorios",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:52:26",
+  "execucoes": [
+    {
+      "performance": 96,
+      "acessibilidade": 83,
+      "boas_praticas": 96,
+      "seo": 91,
+      "lcp_ms": 1431.557,
+      "cls": 0.1168870236971788,
+      "tbt_ms": 47.5,
+      "versao": "13.6.0",
+      "tempo_s": 13.05
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.05,
+  "performance": 96,
+  "acessibilidade": 83,
+  "boas_praticas": 96,
+  "seo": 91,
+  "lcp_ms": 1431.557,
+  "cls": 0.1168870236971788,
+  "tbt_ms": 47.5,
+  "universidade": "Universidade Federal do Ceará",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

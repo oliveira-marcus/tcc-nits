@@ -1,0 +1,249 @@
+{
+  "url": "https://www.ufrgs.br/sedetec/legislacao/",
+  "coletado_em": "2026-11-13T08:52:33",
+  "tempos_s": {
+    "seguranca": 2.3,
+    "carregamento": 3.46,
+    "axe": 0.68,
+    "links": 34.11,
+    "total_base": 40.55
+  },
+  "seguranca": {
+    "url_final": "https://www.ufrgs.br/sedetec/legislacao/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-03-22",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-required-children",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "Certain ARIA roles must contain particular children",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 1
+    },
+    {
+      "regra": "frame-title",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Frames must have an accessible name",
+      "elementos": 1
+    },
+    {
+      "regra": "listitem",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "<li> elements must be contained in a <ul> or <ol>",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 55,
+    "links_testados": 55,
+    "links_quebrados": 29,
+    "detalhe_quebrados": [
+      {
+        "link": "https://pt-br.facebook.com/sedetecufrgs",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/sedetec-ufrgs-17843110b?trk=hp-identity-name",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/gerencia-administrativa/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/comunicacao-institucional/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/bolsas-iniciacao-empreendedora-ufrgs-2026/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/edital-para-cooperacao-institucional/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/finova/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/maratona-de-empreendedorismo-ufrgs-2026/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/techtransfer/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/transformatec-2026-1/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/faq/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/category/noticia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/chamadas-publicas/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/author/admin/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/wp-content/uploads/2024/06/Guia_MLCTI_-com-expediente.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.gov.br/agu/pt-br/composicao/procuradoria-geral-federal-1/consultoria-juridica/camara-permanente-da-ciencia-tecnologia-e-inovacao-1",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/wp-content/uploads/2026/11/decisao102_2018_norma_dec_consun_naopublicavel_2018_102.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/wp-content/uploads/2026/11/decisao016_2019_norma_dec_consun_publicavel_2019_016.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/wp-content/uploads/2026/11/decisao193_2011norma_dec_consun_publicavel_2011_193.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "http://www.ufrgs.br/consun/legislacao/documentos/decisao-no-211-2017",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/wp-content/uploads/2025/06/Portaria-349_2002_compressed.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/wp-content/uploads/2025/06/Portaria-493_2002.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/wp-content/uploads/2026/11/Portaria-CONSUN-2679_2011_Interacoes-Academicas_compressed.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/wp-content/uploads/2019/04/Portaria-6869-24OUT-2013-substitui-Portaria-3064-1998.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/empreendedorismo/wp-content/uploads/2018/10/Portaria-n%C2%BA-7347-EJs-da-UFRGS.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/wp-content/uploads/2022/09/Portaria-4318-Custos-Operacionais-Fundacoes-de-Apoio.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/wp-content/uploads/2026/08/Portaria-no-50678-de-12ago2025-Valores-dos-Emolumentos-Unidades-UFRGS.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.facebook.com/SEDETEC.UFRGS",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/sedetec-ufrgs/",
+        "status": 999,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Rio Grande do Sul",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

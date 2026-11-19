@@ -1,0 +1,31 @@
+{
+  "url": "https://prpi.ufg.br/p/vitrine-tecnologica-da-plataforma-de-propriedade-intelectual-e-transferencia-de-tecnologia",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:39:32",
+  "execucoes": [
+    {
+      "performance": 71,
+      "acessibilidade": 80,
+      "boas_praticas": 85,
+      "seo": 92,
+      "lcp_ms": 4701.235500000001,
+      "cls": 0.015967679094951535,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.6
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.6,
+  "performance": 71,
+  "acessibilidade": 80,
+  "boas_praticas": 85,
+  "seo": 92,
+  "lcp_ms": 4701.235500000001,
+  "cls": 0.015967679094951535,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Goiás",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

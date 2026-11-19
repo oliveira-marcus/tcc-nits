@@ -1,0 +1,53 @@
+{
+  "url": "https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T03:12:47",
+  "execucoes": [
+    {
+      "performance": 87,
+      "acessibilidade": 90,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 1823.426,
+      "cls": 0.016360669881928008,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.99
+    },
+    {
+      "performance": 87,
+      "acessibilidade": 90,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 1811.5269999999996,
+      "cls": 0.016360669881928008,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.99
+    },
+    {
+      "performance": 87,
+      "acessibilidade": 90,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 1813.3239999999998,
+      "cls": 0.016360669881928008,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.03
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 36.01,
+  "performance": 87,
+  "acessibilidade": 90,
+  "boas_praticas": 92,
+  "seo": 77,
+  "lcp_ms": 1813.3239999999998,
+  "cls": 0.016360669881928008,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Oeste da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

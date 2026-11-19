@@ -1,0 +1,97 @@
+{
+  "url": "https://nit.ufv.br/vitrine-tecnologica/",
+  "coletado_em": "2026-11-13T07:01:38",
+  "tempos_s": {
+    "seguranca": 1.16,
+    "carregamento": 2.52,
+    "axe": 0.45,
+    "links": 12.9,
+    "total_base": 17.03
+  },
+  "seguranca": {
+    "url_final": "https://nit.ufv.br/vitrine-tecnologica/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-03",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-allowed-attr",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Elements must only use supported ARIA attributes",
+      "elementos": 1
+    },
+    {
+      "regra": "label-content-name-mismatch",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.3"
+      ],
+      "nivel": "A",
+      "descricao": "Elements must have their visible text as part of their accessible name",
+      "elementos": 3
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 6
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 3
+    }
+  ],
+  "axe_incompletos": 3,
+  "axe_regras_aprovadas": 28,
+  "links": {
+    "links_unicos": 42,
+    "links_testados": 42,
+    "links_quebrados": 3,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.linkedin.com/school/nitufv/",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/nit-ufv/",
+        "status": 999,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Viçosa",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

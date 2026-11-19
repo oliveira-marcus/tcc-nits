@@ -1,0 +1,31 @@
+{
+  "url": "https://www.unifal-mg.edu.br/i9unifal/equipe/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T07:09:13",
+  "execucoes": [
+    {
+      "performance": 97,
+      "acessibilidade": 91,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 998.002,
+      "cls": 0.07272849324841378,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.24
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.24,
+  "performance": 97,
+  "acessibilidade": 91,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 998.002,
+  "cls": 0.07272849324841378,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Alfenas",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

@@ -1,0 +1,126 @@
+{
+  "url": "https://www.uft.edu.br/inovacao/documentos",
+  "coletado_em": "2026-11-13T06:04:21",
+  "tempos_s": {
+    "seguranca": 1.19,
+    "carregamento": 3.32,
+    "axe": 0.37,
+    "links": 2.59,
+    "total_base": 7.47
+  },
+  "seguranca": {
+    "url_final": "https://www.uft.edu.br/inovacao/documentos",
+    "https_final": true,
+    "http_redireciona_https": false,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-17",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-input-field-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "ARIA input fields must have an accessible name",
+      "elementos": 1
+    },
+    {
+      "regra": "aria-required-children",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "Certain ARIA roles must contain particular children",
+      "elementos": 1
+    },
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 1
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 2
+    },
+    {
+      "regra": "label",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Form elements must have labels",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 7
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 26,
+  "links": {
+    "links_unicos": 37,
+    "links_testados": 37,
+    "links_quebrados": 3,
+    "detalhe_quebrados": [
+      {
+        "link": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTcz",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.facebook.com/UFToficial",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/school/uftoficial/",
+        "status": 999,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Tocantins",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

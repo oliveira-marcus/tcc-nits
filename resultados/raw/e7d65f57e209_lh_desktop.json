@@ -1,0 +1,53 @@
+{
+  "url": "https://prpi.ufj.edu.br/sobre/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:42:37",
+  "execucoes": [
+    {
+      "performance": 88,
+      "acessibilidade": 90,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 1790.1860000000001,
+      "cls": 0.01580239317679938,
+      "tbt_ms": 34,
+      "versao": "13.6.0",
+      "tempo_s": 13.73
+    },
+    {
+      "performance": 87,
+      "acessibilidade": 90,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 1802.8899999999999,
+      "cls": 0.019217426844074598,
+      "tbt_ms": 31,
+      "versao": "13.6.0",
+      "tempo_s": 13.7
+    },
+    {
+      "performance": 88,
+      "acessibilidade": 90,
+      "boas_praticas": 92,
+      "seo": 85,
+      "lcp_ms": 1770.1100000000001,
+      "cls": 0.010534670915852553,
+      "tbt_ms": 35,
+      "versao": "13.6.0",
+      "tempo_s": 14.8
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 42.23,
+  "performance": 88,
+  "acessibilidade": 90,
+  "boas_praticas": 96,
+  "seo": 85,
+  "lcp_ms": 1790.1860000000001,
+  "cls": 0.01580239317679938,
+  "tbt_ms": 34,
+  "universidade": "Universidade Federal de Jataí",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

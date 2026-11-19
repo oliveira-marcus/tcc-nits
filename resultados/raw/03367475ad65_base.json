@@ -1,0 +1,187 @@
+{
+  "url": "https://www.uft.edu.br/inovacao/servicos/depositar-uma-patente",
+  "coletado_em": "2026-11-13T06:03:25",
+  "tempos_s": {
+    "seguranca": 0.97,
+    "carregamento": 3.45,
+    "axe": 0.4,
+    "links": 3.02,
+    "total_base": 7.84
+  },
+  "seguranca": {
+    "url_final": "https://www.uft.edu.br/inovacao/servicos/depositar-uma-patente",
+    "https_final": true,
+    "http_redireciona_https": false,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-17",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 2
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 2
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 7
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 4
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 71,
+    "links_testados": 60,
+    "links_quebrados": 17,
+    "detalhe_quebrados": [
+      {
+        "link": "https://nit.ufba.br/sites/nit.ufba.br/files/portaria_propci_no_005_2019.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://www-periodicos-capes-gov-br.ez10.periodicos.capes.gov.br/index.php?option%3Dcom_phome%26Itemid%3D68%26",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://worldwide.espacenet.com/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.ic.gc.ca/opic-cipo/cpd/eng/search/basic.html",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://register.epo.org/regviewer",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.freepatentsonline.com/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://prppg.ufba.br/sites/nit.ufba.br/files/exemplo_de_redacao.odt",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_pi_-_relatorio_descritivo_v3.dotx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_pi_-_quadro_reivindicatorio_v3_0.dotx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_pi_-_resumo_v3.dotx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_pi_-_desenhos_v3.dotx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_mu_-_relatorio_descritivo_v3.dotx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_mu_-_quadro_reivindicatorio_v3.dotx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_mu_-_resumo_v3.dotx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://prppg.ufba.br/sites/nit.ufba.br/files/modelo_do_pedido_de_patente_-_mu_-_desenhos_v3.dotx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://prppg.ufba.br/sites/nit.ufba.br/files/listagem_biologica.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTcz",
+        "status": 403,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Tocantins",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

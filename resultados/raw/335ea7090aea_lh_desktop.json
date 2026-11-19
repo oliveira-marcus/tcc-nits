@@ -1,0 +1,31 @@
+{
+  "url": "https://nite.ufop.br/programa-de-computador",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T11:22:17",
+  "execucoes": [
+    {
+      "performance": 91,
+      "acessibilidade": 95,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 1308.6120000000005,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.91
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.91,
+  "performance": 91,
+  "acessibilidade": 95,
+  "boas_praticas": 96,
+  "seo": 85,
+  "lcp_ms": 1308.6120000000005,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Ouro Preto",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

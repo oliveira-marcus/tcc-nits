@@ -1,0 +1,915 @@
+{
+  "url": "https://www2.ufjf.br/critt/",
+  "ancoras": [
+    {
+      "href": "https://www2.ufjf.br/critt/#conteudo-main",
+      "texto": "Ir para o conteúdo1"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "BRASIL"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique",
+      "texto": "Simplifique!"
+    },
+    {
+      "href": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+      "texto": "Comunica BR"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "Participe"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "http://www.planalto.gov.br/legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://gov.br/pt-br/canais-do-executivo-federal",
+      "texto": "Canais"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/#conteudo-main",
+      "texto": "Ir para o conteúdo1"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/#menu-menu-principal",
+      "texto": "Ir para o menu2"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/#s",
+      "texto": "Ir para a busca3"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/#footer",
+      "texto": "Ir para o rodapé4"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/sitemap/",
+      "texto": "Mapa do Site"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/#",
+      "texto": "Alto Contraste"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/wp-content/themes/setoresMD_v4/acessibilidade.php",
+      "texto": "Acessibilidade"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/institucional/",
+      "texto": "SOBRE O CRITT"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/sobre-o-critt/",
+      "texto": "O que é o Critt?"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/institucional/organizacao/",
+      "texto": "Organização"
+    },
+    {
+      "href": "http://www2.ufjf.br/critt/proinova/",
+      "texto": "Pró-reitoria de Inovação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/institucional/portarias/",
+      "texto": "Portarias e Resoluções"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/institucional/marco-legal-da-inovacao-da-ufjf/",
+      "texto": "Marco Legal da Inovação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/institucional/politica-de-inovacao-da_universidade-federal-de-juiz-de-fora/",
+      "texto": "Política de Inovação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/institucional/servicos/",
+      "texto": "Nossos Serviços"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/contato-2/comunicacao/blog-do-critt/cases-de-sucesso/",
+      "texto": "Cases de sucesso"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/institucional/portarias/",
+      "texto": "Portarias e Resoluções"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/projetos/",
+      "texto": "Projetos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/contato-2/contato/contatos-do-critt/",
+      "texto": "Contatos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/institucional/manual-lgpd/",
+      "texto": "Manual LGPD"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/",
+      "texto": "EMPREENDEDORISMO"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/o-que-e-a-incubadora/",
+      "texto": "Sobre o Setor"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/o-que-e-a-incubadora/trilha-empreendedora/",
+      "texto": "Trilha Empreendedora"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/pre-incubacao/",
+      "texto": "Pré-Incubação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/adas-tech/",
+      "texto": "Adas Tech"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/pre-incubacao/curso-start-empreendedorismo-cientifico/",
+      "texto": "Start"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/pre-incubacao/speed-idea/",
+      "texto": "Speed Idea"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/pre-incubacao/pia/",
+      "texto": "PIA"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/pre-incubacao/programa-speedlab/",
+      "texto": "Speed Lab"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/pre-incubacao/speed-plan/",
+      "texto": "Speed Plan"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/pre-incubacao/programa-de-palestras-e-visitas/",
+      "texto": "Palestras e Visitas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/pre-incubacao/critt-no-campus/",
+      "texto": "Critt no Campus"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/incubacao/ibt-6/",
+      "texto": "Incubadora de Base Tecnológica"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/condominio-de-empresas-2/",
+      "texto": "Condomínio de Empresas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/incubacao/empresas-incubadas/",
+      "texto": "Empresas Incubadas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/incubacao/empresas-graduadas-na-incubadora-de-base-tecnologica-do-critt/",
+      "texto": "Empresas Graduadas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/condominio-de-empresas-2/empresas-do-condominio-de-empresas-do-critt-ufjf/",
+      "texto": "Empresas do Condomínio"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/crittworking/",
+      "texto": "CrittWorking"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/",
+      "texto": "INOVAÇÃO"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/sobre-o-setor/",
+      "texto": "Sobre o Setor"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/manual-trl/",
+      "texto": "Manual TRL"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/manual-de-boas-praticas/",
+      "texto": "Manual de Boas Práticas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/oportunidades-em-aberto/",
+      "texto": "Chamada de docentes"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/protecao-ao-conhecimento/",
+      "texto": "Proteção ao Conhecimento"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/comunicacao-de-invencao/",
+      "texto": "Comunicação de Invenção"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/comunicacao-de-software/",
+      "texto": "Comunicação de Software"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/transferencia-de-tecnologia/",
+      "texto": "Transferência de Tecnologia"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/registro-de-marcas/",
+      "texto": "Registro de marcas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/orientacoes-para-tramitacao-de-projetos-perante-o-critt-ufjf/cadastro-no-sisgen/",
+      "texto": "Cadastro no SisGen"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/vitrine-tecnologica-2/",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/transferencia-de-tecnologia/demandas-tecnologicas/demandas-a-serem-atendidas/",
+      "texto": "Demanda Tecnológica Externa"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/nossos-servicos-crtitt-ufjf/crittlab-laboratorio-de-ideacao-e-prototipagem-do-critt/",
+      "texto": "CrittLab"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/nossos-numeros-nucleo-de-inovacao-tecnologica-da-universidade-federal-de-juiz-de-fora/",
+      "texto": "Nossos Números"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/projetos-firmados/",
+      "texto": "Projetos Firmados"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/orientacoes-para-tramitacao-de-projetos-perante-o-critt-ufjf/",
+      "texto": "Orientações para projetos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/nossos-numeros-nucleo-de-inovacao-tecnologica-da-universidade-federal-de-juiz-de-fora/prestacao-de-contas-projetos-2/",
+      "texto": "Prestação de Contas – Projetos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/treinamento/",
+      "texto": "TREINAMENTO"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/treinamento/sobre-o-setor/",
+      "texto": "Sobre o Setor"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/treinamento/sejavoluntario/",
+      "texto": "Seja Palestrante"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/treinamento/semana-qualifique-se/",
+      "texto": "Semana Qualifique-se"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/",
+      "texto": "PARTECJF"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/",
+      "texto": "Sobre o ParTecJF"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/plano-de-negocios-parque-cientifico-e-tecnologico-de-juiz-de-fora-e-regiao-partec-jf/",
+      "texto": "Plano de Negócios"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/laboratorio-de-conexoes/",
+      "texto": "LabConexões"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/editaispartecjf/",
+      "texto": "Editais Partec JF"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/projeto-biodiesel/",
+      "texto": "Projeto Biodiesel"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/contato-2/comunicacao/",
+      "texto": "MÍDIA"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/category/noticias/",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/treinamento/proximos-eventos-2/",
+      "texto": "Próximos Eventos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/contato-2/comunicacao/blog-do-critt/",
+      "texto": "Blog Critt"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/contato-2/comunicacao/critt-na-midia/",
+      "texto": "Critt na Mídia"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/",
+      "texto": "EDITAIS"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/controle-de-editais-2026/",
+      "texto": "Controle de Editais 2026"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/2025/09/08/resultados-de-selecao/",
+      "texto": "Resultados – Processos seletivos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/edital-equipes-de-competicao/",
+      "texto": "Equipes de Competição"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/condominio-de-empresas-2/editais-condominio-de-empresas-critt-ufjf/",
+      "texto": "Condomínio de Empresas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/incubacao/ibt-6/incubadora-de-empresas-de-base-tecnologica-do-critt/",
+      "texto": "Incubadora de Empresas de Base Tecnológica do Critt"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/controle-de-editais-2025/",
+      "texto": "Controle de Editais 2025"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/controle-de-editais-2025/controle-de-editais-2024/",
+      "texto": "Controle de Editais 2024"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/controle-de-editais-2025/controle-de-editais-2023/",
+      "texto": "Controle de Editais 2023"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/editaispartecjf/controle-de-editais/controle-de-editais-2022/",
+      "texto": "Controle de Editais 2022"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/#",
+      "texto": "Fechar menu lateral"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/institucional/",
+      "texto": "Sobre o Critt"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/sobre-o-critt/",
+      "texto": "O que é o Critt?"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/institucional/organizacao/",
+      "texto": "Organização"
+    },
+    {
+      "href": "http://www2.ufjf.br/critt/proinova/",
+      "texto": "Pró-reitoria de Inovação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/institucional/servicos/",
+      "texto": "Nossos Serviços"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/contato-2/comunicacao/blog-do-critt/cases-de-sucesso/",
+      "texto": "Cases de sucesso"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/institucional/portarias/",
+      "texto": "Portarias e Resoluções"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/contato-2/contato/contatos-do-critt/",
+      "texto": "Contatos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/institucional/manual-lgpd/",
+      "texto": "Manual LGPD"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/o-que-e-a-incubadora/",
+      "texto": "Sobre o Setor"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/o-que-e-a-incubadora/trilha-empreendedora/",
+      "texto": "Trilha Empreendedora"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/pre-incubacao/",
+      "texto": "Pré-Incubação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/incubacao/ibt-6/",
+      "texto": "Incubadora de Base Tecnológica"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/condominio-de-empresas-2/",
+      "texto": "Condomínio de Empresas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/incubacao/empresas-incubadas/",
+      "texto": "Empresas Incubadas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/incubacao/empresas-graduadas-na-incubadora-de-base-tecnologica-do-critt/",
+      "texto": "Empresas Graduadas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/condominio-de-empresas-2/empresas-do-condominio-de-empresas-do-critt-ufjf/",
+      "texto": "Empresas do Condomínio"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/crittworking/",
+      "texto": "CrittWorking"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/sobre-o-setor/",
+      "texto": "Sobre o Setor"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/manual-trl/",
+      "texto": "Manual TRL"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/manual-de-boas-praticas/",
+      "texto": "Manual de Boas Práticas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/oportunidades-em-aberto/",
+      "texto": "Chamada de docentes"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/protecao-ao-conhecimento/",
+      "texto": "Proteção ao Conhecimento"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/comunicacao-de-invencao/",
+      "texto": "Comunicação de Invenção"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/comunicacao-de-software/",
+      "texto": "Comunicação de Software"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/transferencia-de-tecnologia/",
+      "texto": "Transferência de Tecnologia"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/registro-de-marcas/",
+      "texto": "Registro de marcas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/orientacoes-para-tramitacao-de-projetos-perante-o-critt-ufjf/cadastro-no-sisgen/",
+      "texto": "Cadastro no SisGen"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/vitrine-tecnologica-2/",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/transferencia-de-tecnologia/demandas-tecnologicas/demandas-a-serem-atendidas/",
+      "texto": "Demanda Tecnológica Externa"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/nossos-servicos-crtitt-ufjf/crittlab-laboratorio-de-ideacao-e-prototipagem-do-critt/",
+      "texto": "CrittLab"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/nossos-numeros-nucleo-de-inovacao-tecnologica-da-universidade-federal-de-juiz-de-fora/",
+      "texto": "Nossos Números"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/projetos-firmados/",
+      "texto": "Projetos Firmados"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/orientacoes-para-tramitacao-de-projetos-perante-o-critt-ufjf/",
+      "texto": "Orientações para projetos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/nossos-numeros-nucleo-de-inovacao-tecnologica-da-universidade-federal-de-juiz-de-fora/prestacao-de-contas-projetos-2/",
+      "texto": "Prestação de Contas – Projetos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/treinamento/",
+      "texto": "Treinamento"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/treinamento/sobre-o-setor/",
+      "texto": "Sobre o Setor"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/treinamento/sejavoluntario/",
+      "texto": "Seja Palestrante"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/treinamento/semana-qualifique-se/",
+      "texto": "Semana Qualifique-se"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/",
+      "texto": "PartecJF"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/",
+      "texto": "Sobre o ParTecJF"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/plano-de-negocios-parque-cientifico-e-tecnologico-de-juiz-de-fora-e-regiao-partec-jf/",
+      "texto": "Plano de Negócios"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/laboratorio-de-conexoes/",
+      "texto": "LabConexões"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/editaispartecjf/",
+      "texto": "Editais Partec JF"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/projeto-biodiesel/",
+      "texto": "Projeto Biodiesel"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/contato-2/comunicacao/",
+      "texto": "Mídia"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/category/noticias/",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/treinamento/proximos-eventos-2/",
+      "texto": "Próximos Eventos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/contato-2/comunicacao/blog-do-critt/",
+      "texto": "Blog Critt"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/contato-2/comunicacao/critt-na-midia/",
+      "texto": "Critt na Mídia"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/controle-de-editais-2026/",
+      "texto": "Controle de Editais 2026"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/2025/09/08/resultados-de-selecao/",
+      "texto": "Resultados – Processos seletivos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/edital-equipes-de-competicao/",
+      "texto": "Equipes de Competição"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/condominio-de-empresas-2/editais-condominio-de-empresas-critt-ufjf/",
+      "texto": "Condomínio de Empresas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/incubacao/ibt-6/incubadora-de-empresas-de-base-tecnologica-do-critt/",
+      "texto": "Incubadora de Empresas de Base Tecnológica do Critt"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/controle-de-editais-2025/",
+      "texto": "Controle de Editais 2025"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/controle-de-editais-2025/controle-de-editais-2024/",
+      "texto": "Controle de Editais 2024"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/controle-de-editais-2025/controle-de-editais-2023/",
+      "texto": "Controle de Editais 2023"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/editaispartecjf/controle-de-editais/controle-de-editais-2022/",
+      "texto": "Controle de Editais 2022"
+    },
+    {
+      "href": "https://www2.ufjf.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www2.ufjf.br/critt",
+      "texto": "Critt"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/nossos-servicos-crtitt-ufjf/radar-de-oportunidade/",
+      "texto": "Radar de Oportunidades"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/institucional/politica-de-inovacao/",
+      "texto": "Política de Inovação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/vitrine-tecnologica-2/",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/o-que-e-a-incubadora/",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/nossos-servicos-crtitt-ufjf/",
+      "texto": "Nossos Serviços"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/2026/10/23/critt-promove-2a-edicao-do-desafio-de-inovacao/",
+      "texto": "Critt promove 2ª edição do Desafio de Inovação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/2026/10/23/critt-promove-2a-edicao-do-desafio-de-inovacao/",
+      "texto": "Notícia sobre: Critt promove 2ª edição do Desafio de Inovação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/2026/10/09/participe-do-worskhop-analise-comportamental-como-ferramenta-para-empresas/",
+      "texto": "Participe do worskhop ‘Análise comportamental como ferramenta para empresas’"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/2026/10/09/participe-do-worskhop-analise-comportamental-como-ferramenta-para-empresas/",
+      "texto": "Notícia sobre: Participe do worskhop ‘Análise comportamental como ferramenta para empresas’"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/2026/10/07/workshop-do-caos-ao-foco-uma-metodologia-para-transformar-capital-criativo-em-objetivos/",
+      "texto": "Workshop: Do Caos ao Foco – Uma metodologia para transformar Capital Criativo em Objetivos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/2026/10/07/workshop-do-caos-ao-foco-uma-metodologia-para-transformar-capital-criativo-em-objetivos/",
+      "texto": "Notícia sobre: Workshop: Do Caos ao Foco – Uma metodologia para transformar Capital Criativo em Objetivos"
+    },
+    {
+      "href": "https://www2.ufjf.br/noticias/2026/11/12/celebracao-de-20-anos-da-revista-teoria-e-cultura-recebe-autora-de-livro-premiado/",
+      "texto": "Celebração de 20 anos da Revista Teoria e Cultura recebe autora de livro premiado"
+    },
+    {
+      "href": "https://www2.ufjf.br/noticias/2026/11/12/celebracao-de-20-anos-da-revista-teoria-e-cultura-recebe-autora-de-livro-premiado/",
+      "texto": "‘Mercado de Opinião Política’, de Allana Meirelles, analisa cenário político brasileiro"
+    },
+    {
+      "href": "https://www2.ufjf.br/noticias/2026/11/12/celebracao-de-20-anos-da-revista-teoria-e-cultura-recebe-autora-de-livro-premiado/",
+      "texto": "Notícia sobre: Celebração de 20 anos da Revista Teoria e Cultura recebe autora de livro premiado"
+    },
+    {
+      "href": "https://www2.ufjf.br/noticias/2026/11/11/encontro-debate-psicologia-politica-e-praticas-de-cuidado-em-cenarios-de-desastre/",
+      "texto": "Encontro debate psicologia política e práticas de cuidado em cenários de desastre"
+    },
+    {
+      "href": "https://www2.ufjf.br/noticias/2026/11/11/encontro-debate-psicologia-politica-e-praticas-de-cuidado-em-cenarios-de-desastre/",
+      "texto": "Evento gratuito acontece no ICH no dia 19 de novembro"
+    },
+    {
+      "href": "https://www2.ufjf.br/noticias/2026/11/11/encontro-debate-psicologia-politica-e-praticas-de-cuidado-em-cenarios-de-desastre/",
+      "texto": "Notícia sobre: Encontro debate psicologia política e práticas de cuidado em cenários de desastre"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/sobre-o-critt/",
+      "texto": "O que é o Critt?"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/nossos-servicos-crtitt-ufjf/",
+      "texto": "Nossos Serviços"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/proinova/",
+      "texto": "Pró-reitoria de Inovação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/institucional/",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/apresentacao/contato-2/",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/diagnostico-para-tuberculose-com-swab/",
+      "texto": "Diagnóstico para Tuberculose com SWAB"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/35749-2/",
+      "texto": "Programa Start: Empreendedorismo Científico"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/o-que-e-a-incubadora/",
+      "texto": "Sobre o Setor"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/crittworking/",
+      "texto": "CrittWorking"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/pre-incubacao/",
+      "texto": "Pré-Incubação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/condominio-de-empresas-2/",
+      "texto": "Condomínio de Empresas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/incubacao/",
+      "texto": "Incubadora de Empresas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/adas-tech/",
+      "texto": "Adas Tech"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/incubadora-de-empresas/speedlab-ai/",
+      "texto": "SpeedLab AI"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/edital-equipes-de-competicao/",
+      "texto": "Equipes de Competição"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/filme-de-quitosana-alquilada/",
+      "texto": "Filme de Quitosana Alquilada"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/oportunidades-em-aberto/",
+      "texto": "Chamada de docentes"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/comunicacao-de-invencao/",
+      "texto": "Comunicação de Invenção"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/comunicacao-de-software/",
+      "texto": "Comunicação de Software"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/manual-de-boas-praticas/",
+      "texto": "Manual de Boas Práticas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/manual-trl/",
+      "texto": "Manual TRL"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/nossos-numeros-nucleo-de-inovacao-tecnologica-da-universidade-federal-de-juiz-de-fora/",
+      "texto": "Nossos números"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/orientacoes-para-tramitacao-de-projetos-perante-o-critt-ufjf/",
+      "texto": "Orientações para projetos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/projetos-firmados/",
+      "texto": "Projetos firmados"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/protecao-do-conhecimento/",
+      "texto": "Proteção do Conhecimento"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/registro-de-marcas/",
+      "texto": "Registro de marcas"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/sobre-o-setor/",
+      "texto": "Sobre o Setor"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/vitrine-tecnologica-2/",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/transferencia-de-tecnologia/",
+      "texto": "Transferência de Tecnologia"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/setores/protecao-ao-conhecimento/",
+      "texto": "Proteção ao Conhecimento"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/",
+      "texto": "Parque Tecnológico"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/editaispartecjf/",
+      "texto": "Editais Partec JF"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/laboratorio-de-conexoes/",
+      "texto": "Laboratório de Conexões"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/plano-de-negocios-parque-cientifico-e-tecnologico-de-juiz-de-fora-e-regiao-partec-jf/",
+      "texto": "Plano de Negócios Partec JF"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/projeto-biodiesel/",
+      "texto": "Projeto Biodiesel"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/parque-tecnologico-2/projetos/",
+      "texto": "Projetos"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/projetos-firmados-de-abril-2026/",
+      "texto": "Projetos firmados de abril/2026"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/projetos-firmados-de-agosto-2026/",
+      "texto": "Projetos firmados de agosto/2026"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/projetos-firmados-de-maio-2026/",
+      "texto": "Projetos firmados de maio/2026"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/projetos-firmados-de-setembro-2026/",
+      "texto": "Projetos firmados de setembro/2026"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/sistema-de-vaporizacao-indireta-e-fogao-a-vapor-de-etanol/",
+      "texto": "Sistema de Vaporização Indireta e Fogão a Vapor de Etanol"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/",
+      "texto": "Vagas e bolsas do Critt"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/controle-de-editais-2025/",
+      "texto": "Controle de Editais 2025"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/vagas-e-bolsas-do-critt/controle-de-editais-2026/",
+      "texto": "Controle de Editais 2026"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/radar-de-oportunidade/",
+      "texto": "Radar de Oportunidades"
+    },
+    {
+      "href": "https://www2.ufjf.br/critt/contato/",
+      "texto": "Centro Regional de Inovação e Transferência de Tecnologia (Critt)\n4ª Plataforma do Setor Tecnológico (Próximo ao Instituto de Artes e Design – IAD) Campus Universitário – Bairro São Pedro\nJuiz de Fora – 36036-900\n (32) 2102-3435"
+    },
+    {
+      "href": "https://www.facebook.com/CrittOficial",
+      "texto": ""
+    },
+    {
+      "href": "http://instagram.com/crittufjf",
+      "texto": ""
+    },
+    {
+      "href": "https://www.youtube.com/c/CrittUFJF",
+      "texto": ""
+    }
+  ],
+  "url_final": "https://www2.ufjf.br/critt/",
+  "erro": null
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://prpi.unifei.edu.br/equipe/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:17:16",
+  "execucoes": [
+    {
+      "performance": 51,
+      "acessibilidade": 95,
+      "boas_praticas": 92,
+      "seo": 85,
+      "lcp_ms": 49382.48800000001,
+      "cls": 0,
+      "tbt_ms": 253,
+      "versao": "13.6.0",
+      "tempo_s": 22.17
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 22.17,
+  "performance": 51,
+  "acessibilidade": 95,
+  "boas_praticas": 92,
+  "seo": 85,
+  "lcp_ms": 49382.48800000001,
+  "cls": 0,
+  "tbt_ms": 253,
+  "universidade": "Universidade Federal de Itajubá",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

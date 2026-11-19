@@ -1,0 +1,53 @@
+{
+  "url": "https://inovacao.ufrj.br/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:22:36",
+  "execucoes": [
+    {
+      "performance": 57,
+      "acessibilidade": 73,
+      "boas_praticas": 73,
+      "seo": 100,
+      "lcp_ms": 18269.19574999999,
+      "cls": 0,
+      "tbt_ms": 84,
+      "versao": "13.6.0",
+      "tempo_s": 15.06
+    },
+    {
+      "performance": 56,
+      "acessibilidade": 73,
+      "boas_praticas": 73,
+      "seo": 100,
+      "lcp_ms": 21293.268799999994,
+      "cls": 0,
+      "tbt_ms": 67,
+      "versao": "13.6.0",
+      "tempo_s": 15.07
+    },
+    {
+      "performance": 56,
+      "acessibilidade": 73,
+      "boas_praticas": 73,
+      "seo": 100,
+      "lcp_ms": 21321.48435000001,
+      "cls": 0,
+      "tbt_ms": 68,
+      "versao": "13.6.0",
+      "tempo_s": 15.03
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 45.16,
+  "performance": 56,
+  "acessibilidade": 73,
+  "boas_praticas": 73,
+  "seo": 100,
+  "lcp_ms": 21293.268799999994,
+  "cls": 0,
+  "tbt_ms": 68,
+  "universidade": "Universidade Federal do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

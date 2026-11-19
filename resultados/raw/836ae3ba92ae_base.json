@@ -1,0 +1,69 @@
+{
+  "url": "https://www.unirio.br/propgpi/dit/contatos",
+  "coletado_em": "2026-11-13T07:31:25",
+  "tempos_s": {
+    "seguranca": 0.19,
+    "carregamento": 1.9,
+    "axe": 0.33,
+    "links": 0.37,
+    "total_base": 2.79
+  },
+  "seguranca": {
+    "url_final": "https://www.unirio.br/propgpi/dit/contatos",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-23",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-in-text-block",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.1"
+      ],
+      "nivel": "A",
+      "descricao": "Links must be distinguishable without relying on color",
+      "elementos": 1
+    },
+    {
+      "regra": "meta-viewport",
+      "impacto": "moderate",
+      "criterios_wcag": [
+        "1.4.4"
+      ],
+      "nivel": "AA",
+      "descricao": "Zooming and scaling must not be disabled",
+      "elementos": 4
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 5
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 20,
+    "links_testados": 20,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal do Estado do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

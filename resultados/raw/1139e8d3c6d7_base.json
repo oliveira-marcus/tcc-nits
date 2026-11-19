@@ -1,0 +1,178 @@
+{
+  "url": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/copy_of_propriedade-intelectual",
+  "coletado_em": "2026-11-13T08:17:35",
+  "tempos_s": {
+    "seguranca": 0.82,
+    "carregamento": 2.7,
+    "axe": 0.72,
+    "links": 42.32,
+    "total_base": 46.56
+  },
+  "seguranca": {
+    "url_final": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/copy_of_propriedade-intelectual",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-24",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 10
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 3
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 33
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 32,
+  "links": {
+    "links_unicos": 132,
+    "links_testados": 60,
+    "links_quebrados": 18,
+    "detalhe_quebrados": [
+      {
+        "link": "https://portal.unila.edu.br/mapadosite",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "http://facebook.com/unila.oficial",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://portal.unila.edu.br/especializacao",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/especializacao/residencia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/programas-pos-graduacao/programas-pos",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/normas",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/estagio-de-pos-doutorado",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/grupos",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/projetos",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/fomento",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/agencias",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/processos-seletivos",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/bolsas-2",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/inovacao/fundacoes-de-apoio",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/apresentacao",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/noticias",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/espaco-do-inventor",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/politicas-de-inovacao",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal da Integração Latino-Americana",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://portal.ufgd.edu.br/setor/nipi/ofertas-patentes",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:51:42",
+  "execucoes": [
+    {
+      "performance": 92,
+      "acessibilidade": 64,
+      "boas_praticas": 69,
+      "seo": 75,
+      "lcp_ms": 1226.3692999999998,
+      "cls": 0.02902335220467602,
+      "tbt_ms": 2,
+      "versao": "13.6.0",
+      "tempo_s": 14.21
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 14.21,
+  "performance": 92,
+  "acessibilidade": 64,
+  "boas_praticas": 69,
+  "seo": 75,
+  "lcp_ms": 1226.3692999999998,
+  "cls": 0.02902335220467602,
+  "tbt_ms": 2,
+  "universidade": "Universidade Federal da Grande Dourados",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://sind.ufpa.br/normativas-e-resolucoes/",
+  "coletado_em": "2026-11-13T05:42:01",
+  "tempos_s": {
+    "seguranca": 3.4,
+    "carregamento": 3.56,
+    "axe": 0.16,
+    "links": 3.26,
+    "total_base": 10.38
+  },
+  "seguranca": {
+    "url_final": "https://sind.ufpa.br/normativas-e-resolucoes/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-13",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 22,
+  "links": {
+    "links_unicos": 26,
+    "links_testados": 26,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal do Pará",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

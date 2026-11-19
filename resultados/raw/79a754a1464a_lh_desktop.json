@@ -1,0 +1,31 @@
+{
+  "url": "https://wp.ufpel.edu.br/cit/contato/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:45:30",
+  "execucoes": [
+    {
+      "performance": 94,
+      "acessibilidade": 100,
+      "boas_praticas": 77,
+      "seo": 85,
+      "lcp_ms": 1287.3480000000002,
+      "cls": 0.004535681999222226,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.97
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.97,
+  "performance": 94,
+  "acessibilidade": 100,
+  "boas_praticas": 77,
+  "seo": 85,
+  "lcp_ms": 1287.3480000000002,
+  "cls": 0.004535681999222226,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Pelotas",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

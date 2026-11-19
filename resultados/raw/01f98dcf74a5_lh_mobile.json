@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufsm.br/pro-reitorias/proinova/programa-da-propriedade-intelectual-da-ufsm",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T08:56:46",
+  "execucoes": [
+    {
+      "performance": 57,
+      "acessibilidade": 88,
+      "boas_praticas": 92,
+      "seo": 100,
+      "lcp_ms": 8884.834999999995,
+      "cls": 0.04324878493317132,
+      "tbt_ms": 247,
+      "versao": "13.6.0",
+      "tempo_s": 12.51
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.51,
+  "performance": 57,
+  "acessibilidade": 88,
+  "boas_praticas": 92,
+  "seo": 100,
+  "lcp_ms": 8884.834999999995,
+  "cls": 0.04324878493317132,
+  "tbt_ms": 247,
+  "universidade": "Universidade Federal de Santa Maria",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

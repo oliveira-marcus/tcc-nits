@@ -1,0 +1,49 @@
+{
+  "url": "https://inovacao.ufes.br/legislacao/",
+  "coletado_em": "2026-11-13T06:09:01",
+  "tempos_s": {
+    "seguranca": 1.43,
+    "carregamento": 2.49,
+    "axe": 0.36,
+    "links": 1.76,
+    "total_base": 6.04
+  },
+  "seguranca": {
+    "url_final": "https://inovacao.ufes.br/legislacao/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-05-15",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 2
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 21,
+  "links": {
+    "links_unicos": 40,
+    "links_testados": 40,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal do Espírito Santo",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

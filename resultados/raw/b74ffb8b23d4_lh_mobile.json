@@ -1,0 +1,31 @@
+{
+  "url": "https://ain.ufscar.br/legislacao/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-15T17:58:39",
+  "execucoes": [
+    {
+      "performance": 62,
+      "acessibilidade": 75,
+      "boas_praticas": 96,
+      "seo": 46,
+      "lcp_ms": 9803.641,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.02
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.02,
+  "performance": 62,
+  "acessibilidade": 75,
+  "boas_praticas": 96,
+  "seo": 46,
+  "lcp_ms": 9803.641,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de São Carlos",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

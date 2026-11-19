@@ -1,0 +1,31 @@
+{
+  "url": "https://inova.ufabc.edu.br/propriedade-intelectual/portfolio",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T07:34:01",
+  "execucoes": [
+    {
+      "performance": 93,
+      "acessibilidade": 74,
+      "boas_praticas": 88,
+      "seo": 92,
+      "lcp_ms": 1281.8559999999998,
+      "cls": 0.09393417462722159,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.2
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.2,
+  "performance": 93,
+  "acessibilidade": 74,
+  "boas_praticas": 88,
+  "seo": 92,
+  "lcp_ms": 1281.8559999999998,
+  "cls": 0.09393417462722159,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do ABC",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

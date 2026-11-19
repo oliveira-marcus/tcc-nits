@@ -1,0 +1,31 @@
+{
+  "url": "https://prpi.ufj.edu.br/home/documentos/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T02:46:09",
+  "execucoes": [
+    {
+      "performance": 51,
+      "acessibilidade": 98,
+      "boas_praticas": 92,
+      "seo": 85,
+      "lcp_ms": 7215.768,
+      "cls": 0,
+      "tbt_ms": 418.5,
+      "versao": "13.6.0",
+      "tempo_s": 15.77
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 15.77,
+  "performance": 51,
+  "acessibilidade": 98,
+  "boas_praticas": 92,
+  "seo": 85,
+  "lcp_ms": 7215.768,
+  "cls": 0,
+  "tbt_ms": 418.5,
+  "universidade": "Universidade Federal de Jataí",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

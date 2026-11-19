@@ -1,0 +1,70 @@
+{
+  "url": "https://ain.ufscar.br/legislacao/",
+  "coletado_em": "2026-11-15T17:58:10",
+  "tempos_s": {
+    "seguranca": 0.57,
+    "carregamento": 2.43,
+    "axe": 0.44,
+    "links": 2.09,
+    "total_base": 5.53
+  },
+  "seguranca": {
+    "url_final": "https://ain.ufscar.br/legislacao/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-25",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 13
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 6
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 16,
+  "links": {
+    "links_unicos": 57,
+    "links_testados": 57,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal de São Carlos",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

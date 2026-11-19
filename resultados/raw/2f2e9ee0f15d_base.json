@@ -1,0 +1,107 @@
+{
+  "url": "https://cppg.catalao.ufg.br/p/46774-legislacao",
+  "coletado_em": "2026-11-13T02:37:01",
+  "tempos_s": {
+    "seguranca": 1.3,
+    "carregamento": 2.6,
+    "axe": 0.32,
+    "links": 10.22,
+    "total_base": 14.44
+  },
+  "seguranca": {
+    "url_final": "https://cppg.catalao.ufg.br/p/46774-legislacao",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-10",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 10
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 2
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 3
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 28,
+  "links": {
+    "links_unicos": 121,
+    "links_testados": 60,
+    "links_quebrados": 3,
+    "detalhe_quebrados": [
+      {
+        "link": "https://gov.br/",
+        "status": 500,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.facebook.com/cppgrc/",
+        "status": 400,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Catalão",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://aguin.uftm.edu.br/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:55:07",
+  "execucoes": [
+    {
+      "performance": 93,
+      "acessibilidade": 93,
+      "boas_praticas": 73,
+      "seo": 100,
+      "lcp_ms": 701.449,
+      "cls": 0.16800488427904353,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.89
+    },
+    {
+      "performance": 93,
+      "acessibilidade": 93,
+      "boas_praticas": 73,
+      "seo": 100,
+      "lcp_ms": 725.443,
+      "cls": 0.16800488427904353,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.78
+    },
+    {
+      "performance": 92,
+      "acessibilidade": 93,
+      "boas_praticas": 96,
+      "seo": 100,
+      "lcp_ms": 736.886,
+      "cls": 0.16800488427904353,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.76
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 32.43,
+  "performance": 93,
+  "acessibilidade": 93,
+  "boas_praticas": 73,
+  "seo": 100,
+  "lcp_ms": 725.443,
+  "cls": 0.16800488427904353,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Triângulo Mineiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

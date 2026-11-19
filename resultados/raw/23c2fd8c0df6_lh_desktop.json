@@ -1,0 +1,53 @@
+{
+  "url": "https://agir.uff.br/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T07:19:15",
+  "execucoes": [
+    {
+      "performance": 74,
+      "acessibilidade": 84,
+      "boas_praticas": 50,
+      "seo": 92,
+      "lcp_ms": 3488.4144000000006,
+      "cls": 0.0478717813810313,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 14.25
+    },
+    {
+      "performance": 76,
+      "acessibilidade": 84,
+      "boas_praticas": 50,
+      "seo": 92,
+      "lcp_ms": 3263.04075,
+      "cls": 0.04785982823735451,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 14.22
+    },
+    {
+      "performance": 75,
+      "acessibilidade": 84,
+      "boas_praticas": 50,
+      "seo": 92,
+      "lcp_ms": 3247.6959999999995,
+      "cls": 0.04785982823735451,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 14.57
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 43.04,
+  "performance": 75,
+  "acessibilidade": 84,
+  "boas_praticas": 50,
+  "seo": 92,
+  "lcp_ms": 3263.04075,
+  "cls": 0.04785982823735451,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal Fluminense",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

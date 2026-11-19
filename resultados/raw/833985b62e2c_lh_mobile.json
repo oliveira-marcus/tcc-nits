@@ -1,0 +1,18 @@
+{
+  "url": "https://www.ufrb.edu.br/ppgci/contato-ppgci",
+  "modo": "mobile",
+  "coletado_em": "2026-11-16T14:56:46",
+  "execucoes": [
+    {
+      "erro": "Runtime error encountered: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)\n",
+      "tempo_s": 135.17
+    }
+  ],
+  "execucoes_ok": 0,
+  "tempo_total_s": 135.17,
+  "erro": "Runtime error encountered: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)\n",
+  "universidade": "Universidade Federal do Recôncavo da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

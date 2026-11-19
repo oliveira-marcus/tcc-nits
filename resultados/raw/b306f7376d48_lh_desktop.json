@@ -1,0 +1,31 @@
+{
+  "url": "https://sinova.sites.ufsc.br/2023/01/16/conexao-ufsc-petrobras-reune-representantes-e-portfolio-de-solucoes-inovadoras/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T09:13:06",
+  "execucoes": [
+    {
+      "performance": 64,
+      "acessibilidade": 78,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 2594.072,
+      "cls": 0.18830479091250688,
+      "tbt_ms": 6.5,
+      "versao": "13.6.0",
+      "tempo_s": 19.6
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 19.6,
+  "performance": 64,
+  "acessibilidade": 78,
+  "boas_praticas": 96,
+  "seo": 85,
+  "lcp_ms": 2594.072,
+  "cls": 0.18830479091250688,
+  "tbt_ms": 6.5,
+  "universidade": "Universidade Federal de Santa Catarina",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

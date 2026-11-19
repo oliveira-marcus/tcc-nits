@@ -1,0 +1,31 @@
+{
+  "url": "https://prpi.unifei.edu.br/normas-diretoria-pesquisa/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T07:18:03",
+  "execucoes": [
+    {
+      "performance": 57,
+      "acessibilidade": 90,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 6890.432999999999,
+      "cls": 0.0013857939983877433,
+      "tbt_ms": 12,
+      "versao": "13.6.0",
+      "tempo_s": 20.5
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 20.5,
+  "performance": 57,
+  "acessibilidade": 90,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 6890.432999999999,
+  "cls": 0.0013857939983877433,
+  "tbt_ms": 12,
+  "universidade": "Universidade Federal de Itajubá",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

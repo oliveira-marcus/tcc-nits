@@ -1,0 +1,53 @@
+{
+  "url": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:15:37",
+  "execucoes": [
+    {
+      "performance": 95,
+      "acessibilidade": 91,
+      "boas_praticas": 65,
+      "seo": 92,
+      "lcp_ms": 1319.7520000000002,
+      "cls": 0.02091523680356523,
+      "tbt_ms": 1.5,
+      "versao": "13.6.0",
+      "tempo_s": 13.78
+    },
+    {
+      "performance": 92,
+      "acessibilidade": 91,
+      "boas_praticas": 65,
+      "seo": 92,
+      "lcp_ms": 1708.2630000000001,
+      "cls": 0.02074041144481423,
+      "tbt_ms": 1,
+      "versao": "13.6.0",
+      "tempo_s": 12.17
+    },
+    {
+      "performance": 94,
+      "acessibilidade": 91,
+      "boas_praticas": 65,
+      "seo": 92,
+      "lcp_ms": 1460.6369999999997,
+      "cls": 0.02074041144481423,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.53
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 38.48,
+  "performance": 94,
+  "acessibilidade": 91,
+  "boas_praticas": 65,
+  "seo": 92,
+  "lcp_ms": 1460.6369999999997,
+  "cls": 0.02074041144481423,
+  "tbt_ms": 1,
+  "universidade": "Universidade Federal da Integração Latino-Americana",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

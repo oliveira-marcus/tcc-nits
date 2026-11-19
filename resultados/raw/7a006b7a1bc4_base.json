@@ -1,0 +1,79 @@
+{
+  "url": "https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia",
+  "coletado_em": "2026-11-13T03:11:41",
+  "tempos_s": {
+    "seguranca": 1.23,
+    "carregamento": 2.51,
+    "axe": 0.28,
+    "links": 25.12,
+    "total_base": 29.14
+  },
+  "seguranca": {
+    "url_final": "https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-23",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 3
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 9
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 31,
+  "links": {
+    "links_unicos": 86,
+    "links_testados": 60,
+    "links_quebrados": 3,
+    "detalhe_quebrados": [
+      {
+        "link": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://ufob.edu.br/ensino/atividades-remotas",
+        "status": null,
+        "quebrado": true,
+        "erro": "TooManyRedirects"
+      },
+      {
+        "link": "https://ufob.edu.br/pesquisa/revistas",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Oeste da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://nitt.ufcg.edu.br/sistema-de-envio-de-solicitacao-de-registro-de-software/",
+  "coletado_em": "2026-11-13T04:04:52",
+  "tempos_s": {
+    "seguranca": 1.01,
+    "carregamento": 2.62,
+    "axe": 0.3,
+    "links": 2.68,
+    "total_base": 6.61
+  },
+  "seguranca": {
+    "url_final": "https://nitt.ufcg.edu.br/sistema-de-envio-de-solicitacao-de-registro-de-software/",
+    "https_final": true,
+    "http_redireciona_https": false,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-07",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 22,
+  "links": {
+    "links_unicos": 14,
+    "links_testados": 14,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal de Campina Grande",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

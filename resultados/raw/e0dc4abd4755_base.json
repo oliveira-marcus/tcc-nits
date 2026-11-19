@@ -1,0 +1,114 @@
+{
+  "url": "https://ufsb.edu.br/nit/",
+  "coletado_em": "2026-11-13T03:44:33",
+  "tempos_s": {
+    "seguranca": 7.49,
+    "carregamento": 3.16,
+    "axe": 0.36,
+    "links": 11.53,
+    "total_base": 22.54
+  },
+  "seguranca": {
+    "url_final": "https://ufsb.edu.br/nit/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-25",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 9
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 7
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 23,
+  "links": {
+    "links_unicos": 34,
+    "links_testados": 34,
+    "links_quebrados": 8,
+    "detalhe_quebrados": [
+      {
+        "link": "https://gov.br/",
+        "status": 500,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://ufsb.edu.br/nit/acessibilidade",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufsb.edu.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://pt-br.facebook.com/faceufsb/",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "http://ufsb.edu.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "http://www.acessoainformacao.gov.br/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.brasil.gov.br/",
+        "status": 500,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Sul da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://www.utfpr.edu.br/inovacao/agencia",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T08:23:24",
+  "execucoes": [
+    {
+      "performance": 47,
+      "acessibilidade": 82,
+      "boas_praticas": 69,
+      "seo": 75,
+      "lcp_ms": 11459.889499999994,
+      "cls": 0.01767235715582826,
+      "tbt_ms": 1241,
+      "versao": "13.6.0",
+      "tempo_s": 14.0
+    },
+    {
+      "performance": 47,
+      "acessibilidade": 82,
+      "boas_praticas": 69,
+      "seo": 75,
+      "lcp_ms": 16754.771,
+      "cls": 0,
+      "tbt_ms": 1309.9999999999995,
+      "versao": "13.6.0",
+      "tempo_s": 13.62
+    },
+    {
+      "performance": 47,
+      "acessibilidade": 82,
+      "boas_praticas": 69,
+      "seo": 75,
+      "lcp_ms": 16676.311500000003,
+      "cls": 0,
+      "tbt_ms": 1281,
+      "versao": "13.6.0",
+      "tempo_s": 13.47
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 41.09,
+  "performance": 47,
+  "acessibilidade": 82,
+  "boas_praticas": 69,
+  "seo": 75,
+  "lcp_ms": 16676.311500000003,
+  "cls": 0,
+  "tbt_ms": 1281,
+  "universidade": "Universidade Tecnológica Federal do Paraná",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://nit.unilab.edu.br/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:57:51",
+  "execucoes": [
+    {
+      "performance": 82,
+      "acessibilidade": 100,
+      "boas_praticas": 100,
+      "seo": 92,
+      "lcp_ms": 4380,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.13
+    },
+    {
+      "performance": 82,
+      "acessibilidade": 100,
+      "boas_praticas": 100,
+      "seo": 92,
+      "lcp_ms": 4380,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.19
+    },
+    {
+      "performance": 82,
+      "acessibilidade": 100,
+      "boas_praticas": 100,
+      "seo": 92,
+      "lcp_ms": 4380,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.15
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 33.47,
+  "performance": 82,
+  "acessibilidade": 100,
+  "boas_praticas": 100,
+  "seo": 92,
+  "lcp_ms": 4380,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade da Integração Internacional da Lusofonia Afro-Brasileira",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

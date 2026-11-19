@@ -1,0 +1,479 @@
+{
+  "url": "https://ufape.edu.br/dite",
+  "ancoras": [
+    {
+      "href": "https://ufape.edu.br/dite#main-content",
+      "texto": "Pular para o conteúdo principal"
+    },
+    {
+      "href": "https://ufape.edu.br/dite#conteudo",
+      "texto": "IR PARA O CONTEÚDO"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "GOVBR"
+    },
+    {
+      "href": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+      "texto": "COMUNICA BR"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "PARTICIPE"
+    },
+    {
+      "href": "http://www4.planalto.gov.br/legislacao/",
+      "texto": "LEGISLAÇÃO"
+    },
+    {
+      "href": "http://www.gov.br/pt-br/orgaos-do-governo",
+      "texto": "ÓRGÃOS DO GOVERNO"
+    },
+    {
+      "href": "https://ufape.edu.br/",
+      "texto": "Início"
+    },
+    {
+      "href": "javascript:;",
+      "texto": "-A"
+    },
+    {
+      "href": "javascript:;",
+      "texto": "A"
+    },
+    {
+      "href": "javascript:;",
+      "texto": "+A"
+    },
+    {
+      "href": "https://ufape.edu.br/",
+      "texto": "Início"
+    },
+    {
+      "href": "https://ufape.edu.br/selecoes",
+      "texto": "Seleções"
+    },
+    {
+      "href": "https://ufape.edu.br/",
+      "texto": "Início"
+    },
+    {
+      "href": "mailto:nite@ufape.edu.br",
+      "texto": "site@ufape.edu.br"
+    },
+    {
+      "href": "mailto:cdtt.nite@ufape.edu.br",
+      "texto": "ccdtt.site@ufape.edu.br"
+    },
+    {
+      "href": "mailto:pei.nite@ufape.edu.br",
+      "texto": "cpei.site@ufape.edu.br"
+    },
+    {
+      "href": "https://drive.google.com/drive/folders/12APYQ1Xn_Eu7r9OZhUC5Re68Ua9G35EH?usp=drive_link",
+      "texto": "Link do Diretório"
+    },
+    {
+      "href": "https://transparencia.ufape.edu.br/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "https://ufape.edu.br/encarregadodedados",
+      "texto": "Encarregado de Dados"
+    },
+    {
+      "href": "https://ufape.edu.br/ufape",
+      "texto": "A UFAPE"
+    },
+    {
+      "href": "https://eagendas.cgu.gov.br/?_token=MOJmOM8xRa2Ds3TApMnSMAm6fRIywJjut3KhtnaZ&filtro_orgao=1373&filtro_cargo=REITOR&filtro_servidor=37122&cargo_confianca_id=&is_cargo_vago=false#divcalendar",
+      "texto": "Agenda do Reitor"
+    },
+    {
+      "href": "https://ufape.edu.br/biblioteca-ariano-suassuna",
+      "texto": "Biblioteca Ariano Suassuna"
+    },
+    {
+      "href": "https://ufape.edu.br/boletins-de-servicos",
+      "texto": "Boletins de Serviços"
+    },
+    {
+      "href": "http://ufape.edu.br/secretariadecerimonial",
+      "texto": "Cerimonial"
+    },
+    {
+      "href": "https://ufape.edu.br/conselhos-superiores",
+      "texto": "Conselhos Superiores"
+    },
+    {
+      "href": "http://ufape.edu.br/node/7043",
+      "texto": "Consulta prévia para Reitor"
+    },
+    {
+      "href": "https://ufape.edu.br/comissoes",
+      "texto": "Comissões"
+    },
+    {
+      "href": "https://ufape.edu.br/comiss%C3%A3o-biosseguran%C3%A7a",
+      "texto": "Comissão de Biossegurança"
+    },
+    {
+      "href": "https://ufape.edu.br/corregedoria",
+      "texto": "Corregedoria"
+    },
+    {
+      "href": "https://ufape.edu.br/decis%C3%B5es-resolu%C3%A7%C3%B5es-portarias-of%C3%ADcios-circulares",
+      "texto": "Decisões, resoluções, portarias e ofícios circulares"
+    },
+    {
+      "href": "https://ufape.edu.br/estatuto",
+      "texto": "Estatuto"
+    },
+    {
+      "href": "https://ufape.edu.br/estrutura-administrativa",
+      "texto": "Estrutura administrativa"
+    },
+    {
+      "href": "https://ufape.edu.br/governan%C3%A7a",
+      "texto": "Governança"
+    },
+    {
+      "href": "https://ufape.edu.br/hvu",
+      "texto": "Hospital Veterinário Universitário"
+    },
+    {
+      "href": "https://ufape.edu.br/laborat%C3%B3rios",
+      "texto": "Laboratórios"
+    },
+    {
+      "href": "https://ufape.edu.br/monitoramento-covid-19-na-ufape",
+      "texto": "Monitoramento COVID-19 na UFAPE"
+    },
+    {
+      "href": "https://ufape.edu.br/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "http://ufape.edu.br/node/7089",
+      "texto": "Patrimônio-Almoxarifado"
+    },
+    {
+      "href": "https://ufape.edu.br/parcerias-interinstitucionais",
+      "texto": "Parcerias Interinstitucionais"
+    },
+    {
+      "href": "https://ufape.edu.br/plan.institucional",
+      "texto": "Planejamento Institucional"
+    },
+    {
+      "href": "http://ufape.edu.br/Pol%C3%ADticasInstitucionais",
+      "texto": "Políticas Institucionais"
+    },
+    {
+      "href": "https://ufape.edu.br/regimento-geral",
+      "texto": "Regimento Geral"
+    },
+    {
+      "href": "https://ufape.edu.br/diretoria-rela%C3%A7%C3%B5es-internacionais",
+      "texto": "Relações Internacionais"
+    },
+    {
+      "href": "https://ufape.edu.br/relat%C3%B3rio-institucional",
+      "texto": "Relatórios Institucionais"
+    },
+    {
+      "href": "https://ufape.edu.br/transpar%C3%AAncia-presta%C3%A7%C3%A3o-contas",
+      "texto": "Transparência e Prestação de Contas"
+    },
+    {
+      "href": "https://ufape.edu.br/calend%C3%A1rio-acad%C3%AAmico",
+      "texto": "Calendário acadêmico"
+    },
+    {
+      "href": "https://ufape.edu.br/graduacao",
+      "texto": "Cursos de Graduação"
+    },
+    {
+      "href": "https://ufape.edu.br/cursos-especializa%C3%A7%C3%A3o",
+      "texto": "Cursos de Especialização"
+    },
+    {
+      "href": "https://ufape.edu.br/pos-graduacao",
+      "texto": "Cursos de Mestrado e Doutorado"
+    },
+    {
+      "href": "http://www.ufape.edu.br/node/7224",
+      "texto": "Aperfeiçoamento docente"
+    },
+    {
+      "href": "https://ufape.edu.br/comiss%C3%A3o-ensino",
+      "texto": "Comissão de Ensino"
+    },
+    {
+      "href": "https://ufape.edu.br/editais-ensino",
+      "texto": "Editais"
+    },
+    {
+      "href": "http://ufape.edu.br/enade",
+      "texto": "ENADE"
+    },
+    {
+      "href": "https://ufape.edu.br/grupos-estudo",
+      "texto": "Grupos de estudo"
+    },
+    {
+      "href": "https://ufape.edu.br/per%C3%ADodo-letivo-excepcional-ple",
+      "texto": "Planejamento de Ensino"
+    },
+    {
+      "href": "https://ufape.edu.br/programas-projetos-ensino",
+      "texto": "Programas Acadêmicos"
+    },
+    {
+      "href": "https://ufape.edu.br/coordenadoria-de-regulacao-dos-cursos",
+      "texto": "Regulação dos Cursos"
+    },
+    {
+      "href": "https://ufape.edu.br/comissao-pesquisa-pos-graduacao-inovacao",
+      "texto": "Comissão de pesquisa"
+    },
+    {
+      "href": "https://ufape.edu.br/comite-pibic",
+      "texto": "Comitê PIBIC"
+    },
+    {
+      "href": "https://ufape.edu.br/editais-pesquisa",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufape.edu.br/grupos-pesquisa",
+      "texto": "Grupos de pesquisa"
+    },
+    {
+      "href": "https://ufape.edu.br/nite",
+      "texto": "Núcleo de Inovação Tecnológica e Empreendedorismo"
+    },
+    {
+      "href": "https://ufape.edu.br/programas-projetos-pesquisa",
+      "texto": "Programas e projetos"
+    },
+    {
+      "href": "http://www.ufape.edu.br/pro-reitoria-extensao-cultura",
+      "texto": "A PREC"
+    },
+    {
+      "href": "https://ufape.edu.br/casa-uag",
+      "texto": "Casa UFAPE de Extensão e Cultura"
+    },
+    {
+      "href": "https://ufape.edu.br/comiss%C3%A3o-extens%C3%A3o",
+      "texto": "Comissão de Extensão e Cultura"
+    },
+    {
+      "href": "https://ufape.edu.br/CIEJ",
+      "texto": "Comitê Interno de Empresas Juniores da UFAPE"
+    },
+    {
+      "href": "https://ufape.edu.br/editais-extens%C3%A3o",
+      "texto": "Editais e Chamadas"
+    },
+    {
+      "href": "https://ufape.edu.br/eventos",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://ufape.edu.br/normas-resolucoes-prec",
+      "texto": "Normas e Resoluções"
+    },
+    {
+      "href": "https://datastudio.google.com/u/0/reporting/89f9b488-47c7-4692-a732-169be870655f/page/eYrkF",
+      "texto": "Painel da Extensão"
+    },
+    {
+      "href": "https://ufape.edu.br/programas-projetos-extens%C3%A3o",
+      "texto": "Programas e Projetos"
+    },
+    {
+      "href": "http://ufape.edu.br/anais-de-eventos-prec",
+      "texto": "Publicações"
+    },
+    {
+      "href": "https://ufape.edu.br/sisu",
+      "texto": "SiSU"
+    },
+    {
+      "href": "https://ufape.edu.br/node/7821",
+      "texto": "Extra-SiSU"
+    },
+    {
+      "href": "https://ufape.edu.br/acoesafirmativas",
+      "texto": "Ações Afirmativas"
+    },
+    {
+      "href": "https://ufape.edu.br/mobilidadeacademica",
+      "texto": "Mobilidade Acadêmica"
+    },
+    {
+      "href": "https://ufape.edu.br/pr%C3%B3-reitoria-assist%C3%AAncia-estudantil-prae",
+      "texto": "Assistência Estudantil"
+    },
+    {
+      "href": "https://ufape.edu.br/drca",
+      "texto": "DRCA"
+    },
+    {
+      "href": "https://ufape.edu.br/editais-estudantes",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufape.edu.br/egressos",
+      "texto": "Egressos (ex-alunos)"
+    },
+    {
+      "href": "https://ufape.edu.br/est%C3%A1gios",
+      "texto": "Estágios"
+    },
+    {
+      "href": "https://ufape.edu.br/hor%C3%A1rio-letivo",
+      "texto": "Horário Letivo"
+    },
+    {
+      "href": "https://ufape.edu.br/sites/default/files/arquivos/Manual%20de%20Conduta%20e%20Conviv%C3%AAncia%20Discente%20-%20MCCD%20(final)%20-%20LUIS%20FILIPE%20ALVES%20PEREIRA.pdf",
+      "texto": "Manual de Conduta e Convivência Discente"
+    },
+    {
+      "href": "https://ufape.edu.br/manual-do-estudante",
+      "texto": "Manual do Estudante"
+    },
+    {
+      "href": "https://ufape.edu.br/orientacao-pedagogica",
+      "texto": "Orientação pedagógica"
+    },
+    {
+      "href": "https://ufape.edu.br/Perfil-estudantes",
+      "texto": "Perfil"
+    },
+    {
+      "href": "https://ufape.edu.br/professor-magist%C3%A9rio-superior-concurso",
+      "texto": "Professor do magistério superior"
+    },
+    {
+      "href": "https://ufape.edu.br/t%C3%A9cnicos-administrativos-concurso",
+      "texto": "Técnicos-administrativos"
+    },
+    {
+      "href": "https://ufape.edu.br/agenda-defesas",
+      "texto": "Agenda de defesas"
+    },
+    {
+      "href": "https://ufape.edu.br/anais-de-eventos",
+      "texto": "Anais de Eventos"
+    },
+    {
+      "href": "https://ufape.edu.br/guiasdebolso",
+      "texto": "Guias de bolso"
+    },
+    {
+      "href": "https://ufape.edu.br/monografias-disserta%C3%A7%C3%B5es-teses",
+      "texto": "Monografias, dissertações e teses"
+    },
+    {
+      "href": "https://ufape.edu.br/divulgue-sua-not%C3%ADcia",
+      "texto": "Divulgue sua notícia"
+    },
+    {
+      "href": "http://www.ufape.edu.br/node/7491",
+      "texto": "Guias e Manuais"
+    },
+    {
+      "href": "http://www.ufape.edu.br/informaufape",
+      "texto": "Informa UFAPE"
+    },
+    {
+      "href": "https://ufape.edu.br/logomarca",
+      "texto": "Logomarca"
+    },
+    {
+      "href": "https://ufape.edu.br/modelos-documentos",
+      "texto": "Modelos de documentos"
+    },
+    {
+      "href": "https://ufape.edu.br/perguntAI",
+      "texto": "PerguntAI - Assistente virtual"
+    },
+    {
+      "href": "https://ufape.edu.br/node/8621",
+      "texto": "Por trás do crachá"
+    },
+    {
+      "href": "https://ufape.edu.br/ufape-na-m%C3%ADdia",
+      "texto": "UFAPE na mídia"
+    },
+    {
+      "href": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/MjUyNzU=",
+      "texto": ""
+    },
+    {
+      "href": "http://ufape.edu.br/",
+      "texto": "Portal da UFAPE"
+    },
+    {
+      "href": "http://www3.transparencia.gov.br/busca?termo=universidade%20federal%20do%20agreste%20de%20pernambuco",
+      "texto": "Transparência Pública"
+    },
+    {
+      "href": "http://www.transparencia.gov.br/",
+      "texto": "Portal da Transparência"
+    },
+    {
+      "href": "http://www.periodicos.capes.gov.br/",
+      "texto": "Periódicos"
+    },
+    {
+      "href": "http://facebook.com/ufape.comunica",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.instagram.com/ufapeoficial/#",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://twitter.com/UFAPE_oficial",
+      "texto": "Twitter"
+    },
+    {
+      "href": "https://www.youtube.com/channel/UCPGY8eKRMvAqiGaPoQqfOIw",
+      "texto": "Youtube"
+    },
+    {
+      "href": "https://www.linkedin.com/in/ufape",
+      "texto": "Linkedin"
+    },
+    {
+      "href": "https://www.tiktok.com/@ufape.oficial",
+      "texto": "TikTok"
+    },
+    {
+      "href": "https://ufape.edu.br/biblioteca",
+      "texto": "Biblioteca"
+    },
+    {
+      "href": "https://ufape.edu.br/hvu",
+      "texto": "Hospital Universitário"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "https://ufape.edu.br/@poweredby",
+      "texto": "Drupal"
+    }
+  ],
+  "url_final": "https://ufape.edu.br/dite",
+  "erro": null
+}

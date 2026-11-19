@@ -1,0 +1,663 @@
+{
+  "url": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/",
+  "ancoras": [
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#content",
+      "texto": "Ir para o conteúdo [1]"
+    },
+    {
+      "href": "https://ufpr.br/prpi/?s=",
+      "texto": "Ir para a busca [3]"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#footer",
+      "texto": "Ir para o rodapé [4]"
+    },
+    {
+      "href": "https://ufpr.br/prpi/acessibilidade",
+      "texto": "Acessibilidade"
+    },
+    {
+      "href": "https://ufpr.br/prpi/mapa-do-site",
+      "texto": "Mapa do Site"
+    },
+    {
+      "href": "https://www.office.com/",
+      "texto": "Office 365"
+    },
+    {
+      "href": "https://sistemas.ufpr.br/",
+      "texto": "Sistemas UFPR"
+    },
+    {
+      "href": "https://ufpr.br/prpi/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufpr.br/prpi/rascunho-automatico/",
+      "texto": "A PRPI"
+    },
+    {
+      "href": "https://ufpr.br/prpi/a-pro-reitoria-de-pesquisa-e-inovacao/",
+      "texto": "Conheça a PRPI"
+    },
+    {
+      "href": "https://ufpr.br/prpi/unidade-de-assuntos-relacionados-a-biodiversidade-unibio/",
+      "texto": "Unidade de Assuntos Relacionados a Biodiversidade (Unibio)"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/",
+      "texto": "Núcleo de Inovação Tecnológico (NIT-UFPR)"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nit-upai-ambientes-de-inovacao/",
+      "texto": "Ambientes de Inovação"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nit-empreendedorismo/",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://ufpr.br/prpi/propriedade-intelectual/",
+      "texto": "Propriedade Intelectual"
+    },
+    {
+      "href": "https://ufpr.br/prpi/transferencia-de-tecnologia/",
+      "texto": "Transferência de Tecnologia"
+    },
+    {
+      "href": "https://ufpr.br/prpi/coordenadoria-de-projetos-institucionais-copi/",
+      "texto": "Coordenadoria de Projetos Institucionais (COPI)"
+    },
+    {
+      "href": "https://ufpr.br/prpi/coordenadoria-de-fomento-aos-projetos-institucionais-cofpi/",
+      "texto": "Coordenadoria de Fomento aos Projetos Institucionais (COFPI)"
+    },
+    {
+      "href": "https://ufpr.br/prpi/a-coordenadoria-de-indicadores-de-pesquisa-inovacao-e-sustentabilidade-cipis/",
+      "texto": "Coordenadoria de Indicadores de Pesquisa, Inovação e Sustentabilidade (CIPIS)"
+    },
+    {
+      "href": "https://ufpr.br/prpi/editais/",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufpr.br/prpi/sustentabilidade/",
+      "texto": "Sustentabilidade"
+    },
+    {
+      "href": "https://ufpr.br/prpi/novos-arranjos-de-pesquisa-e-inovacao-napis/",
+      "texto": "NAPIs"
+    },
+    {
+      "href": "https://ufpr.br/prpi/blog/2026/01/22/institutos-nacionais-de-ciencia-e-tecnologia-da-ufpr/",
+      "texto": "INCTs"
+    },
+    {
+      "href": "https://ufpr.br/prpi/comites-e-comissoes/",
+      "texto": "Comitês e comissões"
+    },
+    {
+      "href": "https://ufpr.br/prpi/legislacao-transparencia/",
+      "texto": "Atos Normativos | Documentos"
+    },
+    {
+      "href": "https://ufpr.br/prpi/todas-as-noticias/",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://ufpr.br/prpi/agenda/",
+      "texto": "Agenda PRPI"
+    },
+    {
+      "href": "https://ufpr.br/prpi/contatos/",
+      "texto": "Contatos"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufpr.br/apresentacao/",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "https://ufpr.br/missao-visao-valores/",
+      "texto": "Missão, visão e valores"
+    },
+    {
+      "href": "https://ufpr.br/palavras-do-reitor/",
+      "texto": "Palavras do Reitor"
+    },
+    {
+      "href": "https://ufpr.br/gabinete-do-reitor/",
+      "texto": "Gabinete do Reitor"
+    },
+    {
+      "href": "https://ufpr.br/avaliacao-institucional/",
+      "texto": "Avaliação Institucional"
+    },
+    {
+      "href": "http://www.proplan.ufpr.br/portal/pdi-ufpr/",
+      "texto": "Plano de Desenvolvimento Institucional"
+    },
+    {
+      "href": "https://ufpr.br/procuradoria-federal-especializada-junto-a-ufpr/",
+      "texto": "Procuradoria Federal na UFPR"
+    },
+    {
+      "href": "https://ufpr.br/panorama/",
+      "texto": "Panorama de Gestão"
+    },
+    {
+      "href": "https://ufpr.br/politica-de-sustentabilidade-da-ufpr/",
+      "texto": "Desenvolvimento Sustentável"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufpr.br/historico/",
+      "texto": "Histórico"
+    },
+    {
+      "href": "https://ufpr.br/linha-do-tempo/",
+      "texto": "Linha do Tempo"
+    },
+    {
+      "href": "https://ufpr.br/a-mais-antiga-do-brasil/",
+      "texto": "A mais antiga do Brasil"
+    },
+    {
+      "href": "https://projetos.ufpr.br/memoria/",
+      "texto": "Biblioteca Memória da UFPR"
+    },
+    {
+      "href": "https://ufpr.br/galeria-de-reitores/",
+      "texto": "Galeria de Reitores"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": "Graduação"
+    },
+    {
+      "href": "https://ufpr.br/cursos-em-curitiba/",
+      "texto": "Cursos em Curitiba"
+    },
+    {
+      "href": "https://ufpr.br/cursos-em-jandaia-do-sul/",
+      "texto": "Cursos em Jandaia do Sul"
+    },
+    {
+      "href": "https://ufpr.br/cursos-em-matinhos/",
+      "texto": "Cursos em Matinhos"
+    },
+    {
+      "href": "https://ufpr.br/cursos-em-palotina/",
+      "texto": "Cursos em Palotina"
+    },
+    {
+      "href": "https://ufpr.br/cursos-em-pontal-do-parana/",
+      "texto": "Cursos em Pontal do Paraná"
+    },
+    {
+      "href": "https://ufpr.br/cursos-em-toledo/",
+      "texto": "Cursos em Toledo"
+    },
+    {
+      "href": "https://ufpr.br/cursos-de-graduacao-a-distancia/",
+      "texto": "Cursos de Graduação a Distância"
+    },
+    {
+      "href": "https://ufpr.br/gradeecorpodocente/",
+      "texto": "Grade e Corpo Docente"
+    },
+    {
+      "href": "https://ufpr.br/especializacao-e-mba/",
+      "texto": "Especialização e MBA"
+    },
+    {
+      "href": "https://ufpr.br/mestrado-e-doutorado/",
+      "texto": "Mestrado e Doutorado"
+    },
+    {
+      "href": "http://www.sept.ufpr.br/portal/",
+      "texto": "Educação Profissional"
+    },
+    {
+      "href": "https://ufpraberta.ufpr.br/",
+      "texto": "Educação Aberta"
+    },
+    {
+      "href": "http://www.prograd.ufpr.br/portal/calendario-academico/",
+      "texto": "Calendário Acadêmico"
+    },
+    {
+      "href": "https://ufpr.br/mapa-campi-ufpr/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufpr.br/conselhos-superiores/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": ""
+    },
+    {
+      "href": "https://pra.ufpr.br/",
+      "texto": "Administração"
+    },
+    {
+      "href": "http://www.prae.ufpr.br/prae/",
+      "texto": "Assuntos Estudantis"
+    },
+    {
+      "href": "http://www.proec.ufpr.br/",
+      "texto": "Extensão e Cultura"
+    },
+    {
+      "href": "http://progepe.ufpr.br/portal/",
+      "texto": "Gestão de Pessoas"
+    },
+    {
+      "href": "http://www.prograd.ufpr.br/portal/",
+      "texto": "Graduação e Educação Profissional"
+    },
+    {
+      "href": "http://www.prppg.ufpr.br/site/",
+      "texto": "Pesquisa e Pós-Graduação"
+    },
+    {
+      "href": "http://www.proplan.ufpr.br/portal/",
+      "texto": "Planejamento, Orçamento e Finanças"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufpr.br/comunicacao/",
+      "texto": "Comunicação"
+    },
+    {
+      "href": "http://www.suinfra.ufpr.br/portal/",
+      "texto": "Infraestrutura"
+    },
+    {
+      "href": "https://spin.ufpr.br/",
+      "texto": "Parcerias e Inovação"
+    },
+    {
+      "href": "http://www.sipad.ufpr.br/portal/",
+      "texto": "Políticas Afirmativas e Diversidade"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.sacod.ufpr.br/portal/",
+      "texto": "Setor de Artes, Comunicação e Design"
+    },
+    {
+      "href": "http://www.agrarias.ufpr.br/portal/",
+      "texto": "Setor de Ciências Agrárias"
+    },
+    {
+      "href": "http://www.bio.ufpr.br/",
+      "texto": "Setor de Ciências Biológicas"
+    },
+    {
+      "href": "http://www.terra.ufpr.br/portal/",
+      "texto": "Setor de Ciências da Terra"
+    },
+    {
+      "href": "http://www.saude.ufpr.br/portal/",
+      "texto": "Setor de Ciências da Saúde"
+    },
+    {
+      "href": "https://educacao.ufpr.br/",
+      "texto": "Setor de Educação"
+    },
+    {
+      "href": "http://www.sept.ufpr.br/portal/",
+      "texto": "Setor de Educação Profissional e Tecnológica"
+    },
+    {
+      "href": "http://www.exatas.ufpr.br/portal/",
+      "texto": "Setor de Ciências Exatas"
+    },
+    {
+      "href": "http://www.humanas.ufpr.br/portal/",
+      "texto": "Setor de Ciências Humanas"
+    },
+    {
+      "href": "http://www.direito.ufpr.br/portal/",
+      "texto": "Setor de Ciências Jurídicas"
+    },
+    {
+      "href": "http://www.sociaisaplicadas.ufpr.br/portal/",
+      "texto": "Setor de Ciências Sociais Aplicadas"
+    },
+    {
+      "href": "http://www.tecnologia.ufpr.br/portal/",
+      "texto": "Setor de Tecnologia"
+    },
+    {
+      "href": "https://litoral.ufpr.br/",
+      "texto": "Setor Litoral"
+    },
+    {
+      "href": "https://palotina.ufpr.br/",
+      "texto": "Setor Palotina"
+    },
+    {
+      "href": "https://jandaiadosul.ufpr.br/",
+      "texto": "Campus Jandaia do Sul"
+    },
+    {
+      "href": "http://www.cem.ufpr.br/portal/",
+      "texto": "Campus Pontal do Paraná – Centro de Estudos do Mar"
+    },
+    {
+      "href": "http://www.toledo.ufpr.br/portal/",
+      "texto": "Campus Toledo"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.saude.ufpr.br/portal/cometica/",
+      "texto": "Comitê de Ética em Pesquisa"
+    },
+    {
+      "href": "http://www.humanas.ufpr.br/portal/cep-chs/",
+      "texto": "Comitê de Ética em Pesquisa – Ciências Humanas e Sociais"
+    },
+    {
+      "href": "https://comissaodeetica.ufpr.br/",
+      "texto": "Comissão de Ética da UFPR"
+    },
+    {
+      "href": "https://cis.ufpr.br/portal/",
+      "texto": "Comissão Interna de Supervisão de Carreira dos TAEs"
+    },
+    {
+      "href": "http://www.cppd.ufpr.br/portal/",
+      "texto": "Comissão Permanente de Pessoal Docente"
+    },
+    {
+      "href": "https://cpa.ufpr.br/portal/",
+      "texto": "Comissão Própria de Avaliação"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": ""
+    },
+    {
+      "href": "https://internacional.ufpr.br/portal/",
+      "texto": "Agência UFPR Internacional"
+    },
+    {
+      "href": "https://ufpr.br/agtic/",
+      "texto": "Agência de Tecnologia da Informação e Comunicação"
+    },
+    {
+      "href": "https://audin.ufpr.br/",
+      "texto": "Auditoria Interna"
+    },
+    {
+      "href": "http://www.diretoriadisciplinar.ufpr.br/portal/",
+      "texto": "Diretoria Disciplinar"
+    },
+    {
+      "href": "https://integra.ufpr.br/",
+      "texto": "Diretoria de Desenvolvimento e Integração dos Campi"
+    },
+    {
+      "href": "https://servicos.nc.ufpr.br/PortalNC/Home",
+      "texto": "Núcleo de Concursos"
+    },
+    {
+      "href": "https://bibliotecas.ufpr.br/",
+      "texto": "Sistema de Bibliotecas"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/chc-ufpr",
+      "texto": "Complexo Hospital de Clínicas"
+    },
+    {
+      "href": "https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/chc-ufpr/acesso-a-informacao/institucional/maternidade-victor-ferreira-do-amaral",
+      "texto": "Maternidade Victor Ferreira do Amaral"
+    },
+    {
+      "href": "http://www.agrarias.ufpr.br/portal/hv/",
+      "texto": "Hospital Veterinário – Curitiba"
+    },
+    {
+      "href": "https://hvp.ufpr.br/",
+      "texto": "Hospital Veterinário – Palotina"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.funpar.ufpr.br/",
+      "texto": "Fundação da Universidade Federal do Paraná"
+    },
+    {
+      "href": "https://fupef.org.br/",
+      "texto": "Fundação de Pesquisas Florestais do Paraná"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.sic.ufpr.br/portal/convenios-e-transferencias/",
+      "texto": "Convênios e Transferências"
+    },
+    {
+      "href": "https://ufpr.br/demonstracoes-contabeis-da-ufpr/",
+      "texto": "Demonstrações Contábeis"
+    },
+    {
+      "href": "https://pra.ufpr.br/licitacoes/",
+      "texto": "Licitações"
+    },
+    {
+      "href": "http://www.proplan.ufpr.br/orcamentoanual/",
+      "texto": "Orçamento"
+    },
+    {
+      "href": "http://www.sic.ufpr.br/portal/receitas-e-despesas/",
+      "texto": "Receitas e Despesas"
+    },
+    {
+      "href": "http://www.proplan.ufpr.br/portal/relatorio-de-gestao/",
+      "texto": "Relatório de Gestão"
+    },
+    {
+      "href": "http://www.proplan.ufpr.br/pdi-ufpr/",
+      "texto": "Plano de Desenvolvimento Insitucional"
+    },
+    {
+      "href": "http://cgr.ufpr.br/",
+      "texto": "Governança e Riscos"
+    },
+    {
+      "href": "https://ufpr.br/lgpd/",
+      "texto": "Lei Geral de Proteção de Dados Pessoais"
+    },
+    {
+      "href": "https://transparencia.ufpr.br/public/index.jsf",
+      "texto": "Portal da Transparência da UFPR"
+    },
+    {
+      "href": "https://sic.ufpr.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.ouvidoriageral.ufpr.br/portal/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufpr.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufpr.br/prpi/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufpr.br/prpi/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/#",
+      "texto": "A PRPI"
+    },
+    {
+      "href": "https://ufpr.br/prpi/a-pro-reitoria-de-pesquisa-e-inovacao/",
+      "texto": "Conheça a PRPI"
+    },
+    {
+      "href": "https://ufpr.br/prpi/unidade-de-assuntos-relacionados-a-biodiversidade-unibio/",
+      "texto": "Unidade de Assuntos Relacionados a Biodiversidade (Unibio)"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/",
+      "texto": "Núcleo de Inovação Tecnológico (NIT-UFPR)"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nit-upai-ambientes-de-inovacao/",
+      "texto": "Ambientes de Inovação"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nit-empreendedorismo/",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://ufpr.br/prpi/propriedade-intelectual/",
+      "texto": "Propriedade Intelectual"
+    },
+    {
+      "href": "https://ufpr.br/prpi/transferencia-de-tecnologia/",
+      "texto": "Transferência de Tecnologia"
+    },
+    {
+      "href": "https://ufpr.br/prpi/coordenadoria-de-projetos-institucionais-copi/",
+      "texto": "Coordenadoria de Projetos Institucionais (COPI)"
+    },
+    {
+      "href": "https://ufpr.br/prpi/coordenadoria-de-fomento-aos-projetos-institucionais-cofpi/",
+      "texto": "Coordenadoria de Fomento aos Projetos Institucionais (COFPI)"
+    },
+    {
+      "href": "https://ufpr.br/prpi/a-coordenadoria-de-indicadores-de-pesquisa-inovacao-e-sustentabilidade-cipis/",
+      "texto": "Coordenadoria de Indicadores de Pesquisa, Inovação e Sustentabilidade (CIPIS)"
+    },
+    {
+      "href": "https://ufpr.br/prpi/editais/",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufpr.br/prpi/sustentabilidade/",
+      "texto": "Sustentabilidade"
+    },
+    {
+      "href": "https://ufpr.br/prpi/novos-arranjos-de-pesquisa-e-inovacao-napis/",
+      "texto": "NAPIs"
+    },
+    {
+      "href": "https://ufpr.br/prpi/blog/2026/01/22/institutos-nacionais-de-ciencia-e-tecnologia-da-ufpr/",
+      "texto": "INCTs"
+    },
+    {
+      "href": "https://ufpr.br/prpi/comites-e-comissoes/",
+      "texto": "Comitês e comissões"
+    },
+    {
+      "href": "https://ufpr.br/prpi/legislacao-transparencia/",
+      "texto": "Atos Normativos | Documentos"
+    },
+    {
+      "href": "https://ufpr.br/prpi/todas-as-noticias/",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://ufpr.br/prpi/agenda/",
+      "texto": "Agenda PRPI"
+    },
+    {
+      "href": "https://ufpr.br/prpi/contatos/",
+      "texto": "Contatos"
+    },
+    {
+      "href": "https://ufpr.br/prpi",
+      "texto": "Home"
+    },
+    {
+      "href": "https://ufpr.br/prpi/propriedade-intelectual/",
+      "texto": "Propriedade Intelectual\ncoord.pi@ufpr.br"
+    },
+    {
+      "href": "https://ufpr.br/prpi/transferencia-de-tecnologia/",
+      "texto": "Transferência de Tecnologia\ncoord.tt@ufpr.br\napoio.tt@ufpr.br"
+    },
+    {
+      "href": "https://ufpr.br/prpi/unidade-promotora-de-ambientes-de-inovacao-upai/",
+      "texto": "Empreendedorismo\nempreendedorismo@ufpr.br\namanda.mss@ufpr.br"
+    },
+    {
+      "href": "https://ufpr.br/prpi/nit-orientacoes-para-instrucao-de-procedimentos-vinculados-a-inovacao/",
+      "texto": "Orientações para instrução de procedimentos vinculados à Inovação"
+    },
+    {
+      "href": "https://ufpr.br/prpi",
+      "texto": ""
+    },
+    {
+      "href": "https://ufpr.br/prpi",
+      "texto": ""
+    },
+    {
+      "href": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTcx",
+      "texto": ""
+    },
+    {
+      "href": "https://www.youtube.com/user/TVUFPR",
+      "texto": ""
+    },
+    {
+      "href": "https://www.facebook.com/UFPRoficial",
+      "texto": ""
+    },
+    {
+      "href": "https://www.instagram.com/ufpr_oficial/",
+      "texto": ""
+    },
+    {
+      "href": "https://twitter.com/ufpr",
+      "texto": ""
+    },
+    {
+      "href": "https://www.linkedin.com/school/ufpr/",
+      "texto": ""
+    }
+  ],
+  "url_final": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/",
+  "erro": null
+}

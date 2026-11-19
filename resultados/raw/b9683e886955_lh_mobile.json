@@ -1,0 +1,31 @@
+{
+  "url": "https://portalpadrao.ufma.br/vitrine-tecnologica/pagina-inicial",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:01:47",
+  "execucoes": [
+    {
+      "performance": 56,
+      "acessibilidade": 88,
+      "boas_praticas": 69,
+      "seo": 69,
+      "lcp_ms": 11631.673000000003,
+      "cls": 0,
+      "tbt_ms": 62.5,
+      "versao": "13.6.0",
+      "tempo_s": 17.68
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 17.68,
+  "performance": 56,
+  "acessibilidade": 88,
+  "boas_praticas": 69,
+  "seo": 69,
+  "lcp_ms": 11631.673000000003,
+  "cls": 0,
+  "tbt_ms": 62.5,
+  "universidade": "Universidade Federal do Maranhão",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

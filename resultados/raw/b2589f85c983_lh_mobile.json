@@ -1,0 +1,31 @@
+{
+  "url": "https://ufob.edu.br/extensao/documentos",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:14:33",
+  "execucoes": [
+    {
+      "performance": 57,
+      "acessibilidade": 92,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 9342.0845,
+      "cls": 0.03167233123125392,
+      "tbt_ms": 107,
+      "versao": "13.6.0",
+      "tempo_s": 12.3
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.3,
+  "performance": 57,
+  "acessibilidade": 92,
+  "boas_praticas": 92,
+  "seo": 77,
+  "lcp_ms": 9342.0845,
+  "cls": 0.03167233123125392,
+  "tbt_ms": 107,
+  "universidade": "Universidade Federal do Oeste da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

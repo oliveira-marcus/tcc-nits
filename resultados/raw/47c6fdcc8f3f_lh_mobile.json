@@ -1,0 +1,53 @@
+{
+  "url": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:10:36",
+  "execucoes": [
+    {
+      "performance": 67,
+      "acessibilidade": 91,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 7145.0070000000005,
+      "cls": 0,
+      "tbt_ms": 77,
+      "versao": "13.6.0",
+      "tempo_s": 12.84
+    },
+    {
+      "performance": 67,
+      "acessibilidade": 91,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 7000.460500000001,
+      "cls": 0,
+      "tbt_ms": 79,
+      "versao": "13.6.0",
+      "tempo_s": 13.1
+    },
+    {
+      "performance": 67,
+      "acessibilidade": 91,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 6824.013999999999,
+      "cls": 0,
+      "tbt_ms": 72.5,
+      "versao": "13.6.0",
+      "tempo_s": 12.74
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 38.68,
+  "performance": 67,
+  "acessibilidade": 91,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 7000.460500000001,
+  "cls": 0,
+  "tbt_ms": 77,
+  "universidade": "Universidade Federal de Alagoas",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

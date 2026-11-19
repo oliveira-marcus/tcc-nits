@@ -1,0 +1,31 @@
+{
+  "url": "https://proiti.furg.br/protecao-da-propriedade-intelectual/ferramentas-para-pesquisa-de-patentes",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:29:09",
+  "execucoes": [
+    {
+      "performance": 94,
+      "acessibilidade": 89,
+      "boas_praticas": 96,
+      "seo": 100,
+      "lcp_ms": 1540.3990000000001,
+      "cls": 0.015686789116252306,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.32
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.32,
+  "performance": 94,
+  "acessibilidade": 89,
+  "boas_praticas": 96,
+  "seo": 100,
+  "lcp_ms": 1540.3990000000001,
+  "cls": 0.015686789116252306,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Rio Grande",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

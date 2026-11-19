@@ -1,0 +1,179 @@
+{
+  "url": "https://www.utfpr.edu.br/documentos",
+  "coletado_em": "2026-11-13T08:25:59",
+  "tempos_s": {
+    "seguranca": 0.78,
+    "carregamento": 2.6,
+    "axe": 0.26,
+    "links": 23.65,
+    "total_base": 27.29
+  },
+  "seguranca": {
+    "url_final": "https://www.utfpr.edu.br/documentos",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-16",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 1
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "list",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "elementos": 3
+    },
+    {
+      "regra": "select-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Select element must have an accessible name",
+      "elementos": 3
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 28,
+  "links": {
+    "links_unicos": 95,
+    "links_testados": 60,
+    "links_quebrados": 13,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.utfpr.edu.br/cursos/mestrado-e-doutorado",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.utfpr.edu.br/cursos/outros",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.utfpr.edu.br/pesquisa-e-pos-graduacao/napi",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.utfpr.edu.br/inovacao/empreendedorismo/incubadora-de-inovacoes-da-utfpr",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.utfpr.edu.br/cultura",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.utfpr.edu.br/comunicacao",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.utfpr.edu.br/comissoes",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.utfpr.edu.br/acesso-a-informacao/convenios-e-transferencias",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.utfpr.edu.br/acesso-a-informacao/receitas-e-despesas",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.utfpr.edu.br/acesso-a-informacao/assessoria-de-processos-disciplinares/assessoria-de-processos-disciplinares",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.utfpr.edu.br/documentos/conselhos/couni",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.utfpr.edu.br/documentos/conselhos/cogep",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.utfpr.edu.br/documentos/graduacao-e-educacao-profissional/prograd",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      }
+    ]
+  },
+  "universidade": "Universidade Tecnológica Federal do Paraná",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

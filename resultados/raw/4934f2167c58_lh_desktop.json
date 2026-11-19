@@ -1,0 +1,53 @@
+{
+  "url": "https://inova.ufabc.edu.br/sobre/sobre-a-inova",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T07:33:04",
+  "execucoes": [
+    {
+      "performance": 96,
+      "acessibilidade": 82,
+      "boas_praticas": 88,
+      "seo": 92,
+      "lcp_ms": 1249.6869999999997,
+      "cls": 0.07291420996733998,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.81
+    },
+    {
+      "performance": 97,
+      "acessibilidade": 82,
+      "boas_praticas": 88,
+      "seo": 92,
+      "lcp_ms": 1000.9960000000001,
+      "cls": 0.07529282902035259,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.91
+    },
+    {
+      "performance": 73,
+      "acessibilidade": 82,
+      "boas_praticas": 88,
+      "seo": 92,
+      "lcp_ms": 1144.1335000000001,
+      "cls": 0.8236342771168477,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.73
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 32.45,
+  "performance": 96,
+  "acessibilidade": 82,
+  "boas_praticas": 88,
+  "seo": 92,
+  "lcp_ms": 1144.1335000000001,
+  "cls": 0.07529282902035259,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do ABC",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

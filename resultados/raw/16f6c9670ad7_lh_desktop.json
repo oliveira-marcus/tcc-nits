@@ -1,0 +1,53 @@
+{
+  "url": "https://ait.ufopa.edu.br/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T05:11:23",
+  "execucoes": [
+    {
+      "performance": 93,
+      "acessibilidade": 87,
+      "boas_praticas": 88,
+      "seo": 91,
+      "lcp_ms": 1332.832,
+      "cls": 0.01906744898947437,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.09
+    },
+    {
+      "performance": 93,
+      "acessibilidade": 87,
+      "boas_praticas": 88,
+      "seo": 91,
+      "lcp_ms": 1335.2520000000002,
+      "cls": 0.01906744898947437,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.03
+    },
+    {
+      "performance": 93,
+      "acessibilidade": 87,
+      "boas_praticas": 88,
+      "seo": 91,
+      "lcp_ms": 1341.2520000000002,
+      "cls": 0.01906744898947437,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.05
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 36.17,
+  "performance": 93,
+  "acessibilidade": 87,
+  "boas_praticas": 88,
+  "seo": 91,
+  "lcp_ms": 1335.2520000000002,
+  "cls": 0.01906744898947437,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Oeste do Pará",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

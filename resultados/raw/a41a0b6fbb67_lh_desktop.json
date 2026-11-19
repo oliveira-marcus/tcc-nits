@@ -1,0 +1,31 @@
+{
+  "url": "https://ufsj.edu.br/formularios_eletronicos.php",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:54:20",
+  "execucoes": [
+    {
+      "performance": 95,
+      "acessibilidade": 78,
+      "boas_praticas": 88,
+      "seo": 82,
+      "lcp_ms": 1449.291,
+      "cls": 0.06482667409112086,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.05
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.05,
+  "performance": 95,
+  "acessibilidade": 78,
+  "boas_praticas": 88,
+  "seo": 82,
+  "lcp_ms": 1449.291,
+  "cls": 0.06482667409112086,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de São João del-Rei",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

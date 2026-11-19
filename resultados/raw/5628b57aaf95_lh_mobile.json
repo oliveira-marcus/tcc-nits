@@ -1,0 +1,31 @@
+{
+  "url": "https://inovacao.ufes.br/legislacao/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T06:09:35",
+  "execucoes": [
+    {
+      "performance": 74,
+      "acessibilidade": 98,
+      "boas_praticas": 69,
+      "seo": 85,
+      "lcp_ms": 6518.072,
+      "cls": 0,
+      "tbt_ms": 13.5,
+      "versao": "13.6.0",
+      "tempo_s": 13.69
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.69,
+  "performance": 74,
+  "acessibilidade": 98,
+  "boas_praticas": 69,
+  "seo": 85,
+  "lcp_ms": 6518.072,
+  "cls": 0,
+  "tbt_ms": 13.5,
+  "universidade": "Universidade Federal do Espírito Santo",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

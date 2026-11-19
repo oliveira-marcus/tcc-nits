@@ -1,0 +1,915 @@
+{
+  "url": "https://nit.ufv.br/",
+  "ancoras": [
+    {
+      "href": "https://nit.ufv.br/#content",
+      "texto": "Go to content"
+    },
+    {
+      "href": "https://nit.ufv.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/",
+      "texto": "Home"
+    },
+    {
+      "href": "https://nit.ufv.br/quem-somos/",
+      "texto": "Who We Are"
+    },
+    {
+      "href": "https://nit.ufv.br/comunidade-academica/",
+      "texto": "Academic Community"
+    },
+    {
+      "href": "https://nit.ufv.br/sociedade/",
+      "texto": "Society"
+    },
+    {
+      "href": "https://nit.ufv.br/parceiros/",
+      "texto": "Partners"
+    },
+    {
+      "href": "https://nit.ufv.br/empresa-filha/",
+      "texto": "Subsidiary company"
+    },
+    {
+      "href": "https://nit.ufv.br/conexao/infraestrutura-de-pesquisa-e-prestacao-de-servicos-em-desenvolvimento/",
+      "texto": "Research Infrastructure and Service Delivery"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "Intellectual Property"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/patentes-ufv/",
+      "texto": "Patents"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/marcas/",
+      "texto": "Brands"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/programas-de-computador/",
+      "texto": "Computer Programs"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/cultivares/",
+      "texto": "Cultivars"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/direito-autoral/",
+      "texto": "Copyright"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/desenho-industrial/",
+      "texto": "Industrial Design"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/indicacao-geografica/",
+      "texto": "Geographical Indication"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/topografias-de-circuito-integrado/",
+      "texto": "Integrated Circuit Topographies"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/segredo-industrial/",
+      "texto": "Trade secret"
+    },
+    {
+      "href": "https://nit.ufv.br/programas/",
+      "texto": "Programs"
+    },
+    {
+      "href": "https://nit.ufv.br/repositorio/",
+      "texto": "Repository"
+    },
+    {
+      "href": "https://nit.ufv.br/vitrine-tecnologica/",
+      "texto": "Technological Showcase"
+    },
+    {
+      "href": "https://nit.ufv.br/noticias/",
+      "texto": "News"
+    },
+    {
+      "href": "https://nit.ufv.br/contato/",
+      "texto": "Contact"
+    },
+    {
+      "href": "https://nit.ufv.br/",
+      "texto": "Home"
+    },
+    {
+      "href": "https://nit.ufv.br/quem-somos/",
+      "texto": "Who We Are"
+    },
+    {
+      "href": "https://nit.ufv.br/comunidade-academica/",
+      "texto": "Academic Community"
+    },
+    {
+      "href": "https://nit.ufv.br/sociedade/",
+      "texto": "Society"
+    },
+    {
+      "href": "https://nit.ufv.br/parceiros/",
+      "texto": "Partners"
+    },
+    {
+      "href": "https://nit.ufv.br/empresa-filha/",
+      "texto": "Subsidiary company"
+    },
+    {
+      "href": "https://nit.ufv.br/conexao/infraestrutura-de-pesquisa-e-prestacao-de-servicos-em-desenvolvimento/",
+      "texto": "Research Infrastructure and Service Delivery"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "Intellectual Property"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/patentes-ufv/",
+      "texto": "Patents"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/marcas/",
+      "texto": "Brands"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/programas-de-computador/",
+      "texto": "Computer Programs"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/cultivares/",
+      "texto": "Cultivars"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/direito-autoral/",
+      "texto": "Copyright"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/desenho-industrial/",
+      "texto": "Industrial Design"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/indicacao-geografica/",
+      "texto": "Geographical Indication"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/topografias-de-circuito-integrado/",
+      "texto": "Integrated Circuit Topographies"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/segredo-industrial/",
+      "texto": "Trade secret"
+    },
+    {
+      "href": "https://nit.ufv.br/programas/",
+      "texto": "Programs"
+    },
+    {
+      "href": "https://nit.ufv.br/repositorio/",
+      "texto": "Repository"
+    },
+    {
+      "href": "https://nit.ufv.br/vitrine-tecnologica/",
+      "texto": "Technological Showcase"
+    },
+    {
+      "href": "https://nit.ufv.br/noticias/",
+      "texto": "News"
+    },
+    {
+      "href": "https://nit.ufv.br/contato/",
+      "texto": "Contact"
+    },
+    {
+      "href": "https://nit.ufv.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/",
+      "texto": "Home"
+    },
+    {
+      "href": "https://nit.ufv.br/quem-somos/",
+      "texto": "Who We Are"
+    },
+    {
+      "href": "https://nit.ufv.br/comunidade-academica/",
+      "texto": "Academic Community"
+    },
+    {
+      "href": "https://nit.ufv.br/sociedade/",
+      "texto": "Society"
+    },
+    {
+      "href": "https://nit.ufv.br/parceiros/",
+      "texto": "Partners"
+    },
+    {
+      "href": "https://nit.ufv.br/empresa-filha/",
+      "texto": "Subsidiary company"
+    },
+    {
+      "href": "https://nit.ufv.br/conexao/infraestrutura-de-pesquisa-e-prestacao-de-servicos-em-desenvolvimento/",
+      "texto": "Research Infrastructure and Service Delivery"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "Intellectual Property"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/patentes-ufv/",
+      "texto": "Patents"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/marcas/",
+      "texto": "Brands"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/programas-de-computador/",
+      "texto": "Computer Programs"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/cultivares/",
+      "texto": "Cultivars"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/direito-autoral/",
+      "texto": "Copyright"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/desenho-industrial/",
+      "texto": "Industrial Design"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/indicacao-geografica/",
+      "texto": "Geographical Indication"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/topografias-de-circuito-integrado/",
+      "texto": "Integrated Circuit Topographies"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/segredo-industrial/",
+      "texto": "Trade secret"
+    },
+    {
+      "href": "https://nit.ufv.br/programas/",
+      "texto": "Programs"
+    },
+    {
+      "href": "https://nit.ufv.br/repositorio/",
+      "texto": "Repository"
+    },
+    {
+      "href": "https://nit.ufv.br/vitrine-tecnologica/",
+      "texto": "Technological Showcase"
+    },
+    {
+      "href": "https://nit.ufv.br/noticias/",
+      "texto": "News"
+    },
+    {
+      "href": "https://nit.ufv.br/contato/",
+      "texto": "Contact"
+    },
+    {
+      "href": "https://nit.ufv.br/",
+      "texto": "Home"
+    },
+    {
+      "href": "https://nit.ufv.br/quem-somos/",
+      "texto": "Who We Are"
+    },
+    {
+      "href": "https://nit.ufv.br/comunidade-academica/",
+      "texto": "Academic Community"
+    },
+    {
+      "href": "https://nit.ufv.br/sociedade/",
+      "texto": "Society"
+    },
+    {
+      "href": "https://nit.ufv.br/parceiros/",
+      "texto": "Partners"
+    },
+    {
+      "href": "https://nit.ufv.br/empresa-filha/",
+      "texto": "Subsidiary company"
+    },
+    {
+      "href": "https://nit.ufv.br/conexao/infraestrutura-de-pesquisa-e-prestacao-de-servicos-em-desenvolvimento/",
+      "texto": "Research Infrastructure and Service Delivery"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "Intellectual Property"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/patentes-ufv/",
+      "texto": "Patents"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/marcas/",
+      "texto": "Brands"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/programas-de-computador/",
+      "texto": "Computer Programs"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/cultivares/",
+      "texto": "Cultivars"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/direito-autoral/",
+      "texto": "Copyright"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/desenho-industrial/",
+      "texto": "Industrial Design"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/indicacao-geografica/",
+      "texto": "Geographical Indication"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/topografias-de-circuito-integrado/",
+      "texto": "Integrated Circuit Topographies"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/segredo-industrial/",
+      "texto": "Trade secret"
+    },
+    {
+      "href": "https://nit.ufv.br/programas/",
+      "texto": "Programs"
+    },
+    {
+      "href": "https://nit.ufv.br/repositorio/",
+      "texto": "Repository"
+    },
+    {
+      "href": "https://nit.ufv.br/vitrine-tecnologica/",
+      "texto": "Technological Showcase"
+    },
+    {
+      "href": "https://nit.ufv.br/noticias/",
+      "texto": "News"
+    },
+    {
+      "href": "https://nit.ufv.br/contato/",
+      "texto": "Contact"
+    },
+    {
+      "href": "https://nit.ufv.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "Brazil - gov.br"
+    },
+    {
+      "href": "http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique",
+      "texto": "Keep it simple!"
+    },
+    {
+      "href": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+      "texto": "Comunica BR"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "Participate"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Access to information"
+    },
+    {
+      "href": "http://www.planalto.gov.br/legislacao",
+      "texto": "Legislation"
+    },
+    {
+      "href": "https://gov.br/pt-br/canais-do-executivo-federal",
+      "texto": "Channels"
+    },
+    {
+      "href": "http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique",
+      "texto": "Keep it simple!"
+    },
+    {
+      "href": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+      "texto": "Comunica BR"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "Participate"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Access to information"
+    },
+    {
+      "href": "http://www.planalto.gov.br/legislacao",
+      "texto": "Legislation"
+    },
+    {
+      "href": "https://gov.br/pt-br/canais-do-executivo-federal",
+      "texto": "Channels"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "EN"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "PT"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "ES"
+    },
+    {
+      "href": "https://nit.ufv.br/",
+      "texto": "Home"
+    },
+    {
+      "href": "https://nit.ufv.br/quem-somos/",
+      "texto": "Who We Are"
+    },
+    {
+      "href": "https://nit.ufv.br/comunidade-academica/",
+      "texto": "Academic Community"
+    },
+    {
+      "href": "https://nit.ufv.br/sociedade/",
+      "texto": "Society"
+    },
+    {
+      "href": "https://nit.ufv.br/parceiros/",
+      "texto": "Partners"
+    },
+    {
+      "href": "https://nit.ufv.br/empresa-filha/",
+      "texto": "Subsidiary company"
+    },
+    {
+      "href": "https://nit.ufv.br/conexao/infraestrutura-de-pesquisa-e-prestacao-de-servicos-em-desenvolvimento/",
+      "texto": "Research Infrastructure and Service Delivery"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "Intellectual Property"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/patentes-ufv/",
+      "texto": "Patents"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/marcas/",
+      "texto": "Brands"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/programas-de-computador/",
+      "texto": "Computer Programs"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/cultivares/",
+      "texto": "Cultivars"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/direito-autoral/",
+      "texto": "Copyright"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/desenho-industrial/",
+      "texto": "Industrial Design"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/indicacao-geografica/",
+      "texto": "Geographical Indication"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/topografias-de-circuito-integrado/",
+      "texto": "Integrated Circuit Topographies"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/segredo-industrial/",
+      "texto": "Trade secret"
+    },
+    {
+      "href": "https://nit.ufv.br/programas/",
+      "texto": "Programs"
+    },
+    {
+      "href": "https://nit.ufv.br/repositorio/",
+      "texto": "Repository"
+    },
+    {
+      "href": "https://nit.ufv.br/vitrine-tecnologica/",
+      "texto": "Technological Showcase"
+    },
+    {
+      "href": "https://nit.ufv.br/noticias/",
+      "texto": "News"
+    },
+    {
+      "href": "https://nit.ufv.br/contato/",
+      "texto": "Contact"
+    },
+    {
+      "href": "https://nit.ufv.br/",
+      "texto": "Home"
+    },
+    {
+      "href": "https://nit.ufv.br/quem-somos/",
+      "texto": "Who We Are"
+    },
+    {
+      "href": "https://nit.ufv.br/comunidade-academica/",
+      "texto": "Academic Community"
+    },
+    {
+      "href": "https://nit.ufv.br/sociedade/",
+      "texto": "Society"
+    },
+    {
+      "href": "https://nit.ufv.br/parceiros/",
+      "texto": "Partners"
+    },
+    {
+      "href": "https://nit.ufv.br/empresa-filha/",
+      "texto": "Subsidiary company"
+    },
+    {
+      "href": "https://nit.ufv.br/conexao/infraestrutura-de-pesquisa-e-prestacao-de-servicos-em-desenvolvimento/",
+      "texto": "Research Infrastructure and Service Delivery"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "Intellectual Property"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/patentes-ufv/",
+      "texto": "Patents"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/marcas/",
+      "texto": "Brands"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/programas-de-computador/",
+      "texto": "Computer Programs"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/cultivares/",
+      "texto": "Cultivars"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/direito-autoral/",
+      "texto": "Copyright"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/desenho-industrial/",
+      "texto": "Industrial Design"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/indicacao-geografica/",
+      "texto": "Geographical Indication"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/topografias-de-circuito-integrado/",
+      "texto": "Integrated Circuit Topographies"
+    },
+    {
+      "href": "https://nit.ufv.br/propriedade/segredo-industrial/",
+      "texto": "Trade secret"
+    },
+    {
+      "href": "https://nit.ufv.br/programas/",
+      "texto": "Programs"
+    },
+    {
+      "href": "https://nit.ufv.br/repositorio/",
+      "texto": "Repository"
+    },
+    {
+      "href": "https://nit.ufv.br/vitrine-tecnologica/",
+      "texto": "Technological Showcase"
+    },
+    {
+      "href": "https://nit.ufv.br/noticias/",
+      "texto": "News"
+    },
+    {
+      "href": "https://nit.ufv.br/contato/",
+      "texto": "Contact"
+    },
+    {
+      "href": "https://nit.ufv.br/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjQ5NzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+      "texto": "Search"
+    },
+    {
+      "href": "https://nit.ufv.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "EN"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "PT"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "ES"
+    },
+    {
+      "href": "https://nit.ufv.br/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjQ5NzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+      "texto": "Search"
+    },
+    {
+      "href": "https://nit.ufv.br/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEzODkiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "EN"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "PT"
+    },
+    {
+      "href": "https://nit.ufv.br/#",
+      "texto": "ES"
+    },
+    {
+      "href": "https://nit.ufv.br/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjQ5NzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+      "texto": "Search"
+    },
+    {
+      "href": "https://nit.ufv.br/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEzODkiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/quem-somos/",
+      "texto": "Get to know NIT.UFV"
+    },
+    {
+      "href": "https://nit.ufv.br/contato/",
+      "texto": "Get in touch"
+    },
+    {
+      "href": "https://heyzine.com/flip-book/15bccdd8ba.html",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/quem-somos/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/contato/",
+      "texto": ""
+    },
+    {
+      "href": "https://heyzine.com/flip-book/15bccdd8ba.html",
+      "texto": "Read the first chapter."
+    },
+    {
+      "href": "https://nit.ufv.br/quem-somos/",
+      "texto": "Get to know NIT.UFV"
+    },
+    {
+      "href": "https://nit.ufv.br/contato/",
+      "texto": "Get in touch"
+    },
+    {
+      "href": "https://nit.ufv.br/quem-somos/",
+      "texto": "Get to know NIT.UFV"
+    },
+    {
+      "href": "https://nit.ufv.br/contato/",
+      "texto": "Get in touch"
+    },
+    {
+      "href": "https://nit.ufv.br/quem-somos/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/quem-somos/",
+      "texto": "Get to know NIT.UFV"
+    },
+    {
+      "href": "https://nit.ufv.br/oficina-de-transferencia-de-tecnologia-oferecida-pelo-nit-ufv-e-pgp-fortalece-a-cultura-de-inovacao-na-comunidade-universitaria/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/oficina-de-transferencia-de-tecnologia-oferecida-pelo-nit-ufv-e-pgp-fortalece-a-cultura-de-inovacao-na-comunidade-universitaria/",
+      "texto": "Technology transfer workshop offered by NIT.UFV and PGP strengthens the culture of innovation in the university community."
+    },
+    {
+      "href": "https://nit.ufv.br/oficina-de-transferencia-de-tecnologia-oferecida-pelo-nit-ufv-e-pgp-fortalece-a-cultura-de-inovacao-na-comunidade-universitaria/",
+      "texto": "read more"
+    },
+    {
+      "href": "https://nit.ufv.br/programa-maturacao-realiza-segundo-encontro-presencial/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/programa-maturacao-realiza-segundo-encontro-presencial/",
+      "texto": "The MATUR(ação) program holds its second in-person meeting."
+    },
+    {
+      "href": "https://nit.ufv.br/programa-maturacao-realiza-segundo-encontro-presencial/",
+      "texto": "read more"
+    },
+    {
+      "href": "https://nit.ufv.br/nit-ufv-marca-presenca-no-xix-encontro-nacional-fortec/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/nit-ufv-marca-presenca-no-xix-encontro-nacional-fortec/",
+      "texto": "NIT.UFV is present at the XIX National FORTEC Meeting."
+    },
+    {
+      "href": "https://nit.ufv.br/nit-ufv-marca-presenca-no-xix-encontro-nacional-fortec/",
+      "texto": "read more"
+    },
+    {
+      "href": "https://nit.ufv.br/nit-ufv-recebe-visita-d-administracao-superior-da-ufv/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/nit-ufv-recebe-visita-d-administracao-superior-da-ufv/",
+      "texto": "NIT.UFV receives a visit from the UFV Senior Administration."
+    },
+    {
+      "href": "https://nit.ufv.br/nit-ufv-recebe-visita-d-administracao-superior-da-ufv/",
+      "texto": "read more"
+    },
+    {
+      "href": "https://nit.ufv.br/ufv-consolida-protagonismo-na-inovacao-nacional-e-se-destaca-em-novo-ranking-de-patentes-e-softwares-do-inpi/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/ufv-consolida-protagonismo-na-inovacao-nacional-e-se-destaca-em-novo-ranking-de-patentes-e-softwares-do-inpi/",
+      "texto": "UFV consolidates its leading role in national innovation and stands out in the new INPI ranking of patents and software."
+    },
+    {
+      "href": "https://nit.ufv.br/ufv-consolida-protagonismo-na-inovacao-nacional-e-se-destaca-em-novo-ranking-de-patentes-e-softwares-do-inpi/",
+      "texto": "read more"
+    },
+    {
+      "href": "https://nit.ufv.br/oferta-tecnologica-tecnologia-para-licenca-de-direito-de-uso-e-exploracao/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/oferta-tecnologica-tecnologia-para-licenca-de-direito-de-uso-e-exploracao/",
+      "texto": "TECHNOLOGY OFFER – Technology for Licensing of Right of Use and Exploitation"
+    },
+    {
+      "href": "https://nit.ufv.br/oferta-tecnologica-tecnologia-para-licenca-de-direito-de-uso-e-exploracao/",
+      "texto": "read more"
+    },
+    {
+      "href": "https://nit.ufv.br/oficina-de-transferencia-de-tecnologia-oferecida-pelo-nit-ufv-e-pgp-fortalece-a-cultura-de-inovacao-na-comunidade-universitaria/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/oficina-de-transferencia-de-tecnologia-oferecida-pelo-nit-ufv-e-pgp-fortalece-a-cultura-de-inovacao-na-comunidade-universitaria/",
+      "texto": "Technology transfer workshop offered by NIT.UFV and PGP strengthens the culture of innovation in the university community."
+    },
+    {
+      "href": "https://nit.ufv.br/oficina-de-transferencia-de-tecnologia-oferecida-pelo-nit-ufv-e-pgp-fortalece-a-cultura-de-inovacao-na-comunidade-universitaria/",
+      "texto": "read more"
+    },
+    {
+      "href": "https://nit.ufv.br/programa-maturacao-realiza-segundo-encontro-presencial/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/programa-maturacao-realiza-segundo-encontro-presencial/",
+      "texto": "The MATUR(ação) program holds its second in-person meeting."
+    },
+    {
+      "href": "https://nit.ufv.br/programa-maturacao-realiza-segundo-encontro-presencial/",
+      "texto": "read more"
+    },
+    {
+      "href": "https://nit.ufv.br/nit-ufv-marca-presenca-no-xix-encontro-nacional-fortec/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/nit-ufv-marca-presenca-no-xix-encontro-nacional-fortec/",
+      "texto": "NIT.UFV is present at the XIX National FORTEC Meeting."
+    },
+    {
+      "href": "https://nit.ufv.br/nit-ufv-marca-presenca-no-xix-encontro-nacional-fortec/",
+      "texto": "read more"
+    },
+    {
+      "href": "https://nit.ufv.br/nit-ufv-recebe-visita-d-administracao-superior-da-ufv/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/nit-ufv-recebe-visita-d-administracao-superior-da-ufv/",
+      "texto": "NIT.UFV receives a visit from the UFV Senior Administration."
+    },
+    {
+      "href": "https://nit.ufv.br/nit-ufv-recebe-visita-d-administracao-superior-da-ufv/",
+      "texto": "read more"
+    },
+    {
+      "href": "https://nit.ufv.br/ufv-consolida-protagonismo-na-inovacao-nacional-e-se-destaca-em-novo-ranking-de-patentes-e-softwares-do-inpi/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/ufv-consolida-protagonismo-na-inovacao-nacional-e-se-destaca-em-novo-ranking-de-patentes-e-softwares-do-inpi/",
+      "texto": "UFV consolidates its leading role in national innovation and stands out in the new INPI ranking of patents and software."
+    },
+    {
+      "href": "https://nit.ufv.br/ufv-consolida-protagonismo-na-inovacao-nacional-e-se-destaca-em-novo-ranking-de-patentes-e-softwares-do-inpi/",
+      "texto": "read more"
+    },
+    {
+      "href": "https://nit.ufv.br/oferta-tecnologica-tecnologia-para-licenca-de-direito-de-uso-e-exploracao/",
+      "texto": ""
+    },
+    {
+      "href": "https://nit.ufv.br/oferta-tecnologica-tecnologia-para-licenca-de-direito-de-uso-e-exploracao/",
+      "texto": "TECHNOLOGY OFFER – Technology for Licensing of Right of Use and Exploitation"
+    },
+    {
+      "href": "https://nit.ufv.br/oferta-tecnologica-tecnologia-para-licenca-de-direito-de-uso-e-exploracao/",
+      "texto": "read more"
+    },
+    {
+      "href": "https://nit.ufv.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.youtube.com/@nucleodeinovacaotecnologic7893",
+      "texto": "YouTube"
+    },
+    {
+      "href": "https://www.linkedin.com/school/nitufv/",
+      "texto": "LinkedIn"
+    },
+    {
+      "href": "https://www.instagram.com/nitufv/",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://wa.link/9wjqmv",
+      "texto": "Patents: (31) 3612-2397"
+    },
+    {
+      "href": "https://wa.link/rwnrxc",
+      "texto": "Registrations: (31) 3612-2398"
+    },
+    {
+      "href": "http://wa.link/hkentm",
+      "texto": "Contracts: (31) 9 8445-9686"
+    },
+    {
+      "href": "https://wa.link/psgqzz",
+      "texto": "Strategic Alliances: (31) 3612-2396"
+    },
+    {
+      "href": "https://wa.link/8y6xan",
+      "texto": "RMPI: (31) 3612-2399"
+    },
+    {
+      "href": "https://digitalpixel.com.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.youtube.com/@nucleodeinovacaotecnologic7893",
+      "texto": "YouTube"
+    },
+    {
+      "href": "https://www.linkedin.com/in/nit-ufv/",
+      "texto": "LinkedIn"
+    },
+    {
+      "href": "http://wa.link/hkentm",
+      "texto": "WhatsApp"
+    },
+    {
+      "href": "https://www.instagram.com/nitufv/",
+      "texto": "Instagram"
+    }
+  ],
+  "url_final": "https://nit.ufv.br/",
+  "erro": null
+}

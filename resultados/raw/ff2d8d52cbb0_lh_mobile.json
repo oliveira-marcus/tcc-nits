@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufac.br/site/acesso-a-informacao/documentos-institucionais",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:53:18",
+  "execucoes": [
+    {
+      "performance": 67,
+      "acessibilidade": 93,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 6108.5845,
+      "cls": 0,
+      "tbt_ms": 2,
+      "versao": "13.6.0",
+      "tempo_s": 12.01
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.01,
+  "performance": 67,
+  "acessibilidade": 93,
+  "boas_praticas": 92,
+  "seo": 77,
+  "lcp_ms": 6108.5845,
+  "cls": 0,
+  "tbt_ms": 2,
+  "universidade": "Universidade Federal do Acre",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

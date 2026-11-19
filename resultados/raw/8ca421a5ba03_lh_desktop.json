@@ -1,0 +1,31 @@
+{
+  "url": "https://portalpadrao.ufma.br/ageufma/inovacao/propriedade-intelectual-e-transferencia-de-tecnologias/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:02:15",
+  "execucoes": [
+    {
+      "performance": 67,
+      "acessibilidade": 89,
+      "boas_praticas": 88,
+      "seo": 77,
+      "lcp_ms": 2431.0389999999998,
+      "cls": 0.16951221232431796,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.75
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.75,
+  "performance": 67,
+  "acessibilidade": 89,
+  "boas_praticas": 88,
+  "seo": 77,
+  "lcp_ms": 2431.0389999999998,
+  "cls": 0.16951221232431796,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Maranhão",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

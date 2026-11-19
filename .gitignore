@@ -1,0 +1,20 @@
+# Ambientes e dependências (reinstaláveis)
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Microdados do INEP (arquivo grande; baixar no site do INEP)
+microdados_censo_da_educacao_superior_*.zip
+*.zip
+
+# Testes e cópias de segurança locais
+teste/
+tmpout/
+*_backup.csv
+
+# Sistema e editores
+.DS_Store
+*.log
+.vscode/

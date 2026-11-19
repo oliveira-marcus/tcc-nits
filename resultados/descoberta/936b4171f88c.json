@@ -1,0 +1,443 @@
+{
+  "url": "https://portalpadrao.ufma.br/ageufma/inovacao",
+  "ancoras": [
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#conteudo",
+      "texto": "IR PARA O CONTEÚDO"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "GOVBR"
+    },
+    {
+      "href": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+      "texto": "COMUNICA BR"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "PARTICIPE"
+    },
+    {
+      "href": "http://www4.planalto.gov.br/legislacao/",
+      "texto": "LEGISLAÇÃO"
+    },
+    {
+      "href": "http://www.gov.br/pt-br/orgaos-do-governo",
+      "texto": "ÓRGÃOS DO GOVERNO"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#content",
+      "texto": "Ir para o conteúdo"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#main-navigation",
+      "texto": "Ir para o menu"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#portal-searchbox",
+      "texto": "Ir para a busca"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#portal-footer",
+      "texto": "Ir para o rodapé"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma",
+      "texto": "AGEUFMA - Agência de Inovação, Empreendedorismo, Pesquisa, Pós-Graduação e Internacionalização"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/acessibilidade",
+      "texto": "ACESSIBILIDADE"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#",
+      "texto": "ALTO CONTRASTE"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/mapadosite",
+      "texto": "MAPA DO SITE"
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": "VLIBRAS"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#",
+      "texto": "Portuguese"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#",
+      "texto": "English"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#",
+      "texto": "Spanish"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#",
+      "texto": "French"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#",
+      "texto": "German"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#",
+      "texto": "Italian"
+    },
+    {
+      "href": "https://translate.google.com/",
+      "texto": "Tradutor"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/pagina-inicial",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/mapa/",
+      "texto": "Mapa do site"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#",
+      "texto": "Fechar menu"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/pesquisa",
+      "texto": "Pesquisa"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/pesquisa/resultados",
+      "texto": "resultados"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/pos-graduacao",
+      "texto": "Pós-graduação"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/pos-graduacao/edital-ageufma-no-23-2026-especializacao-em-ensino-da-matematica-no-ensino-medio-na-modalidade-educacao-a-distancia",
+      "texto": "EDITAL AGEUFMA Nº 23/2026-ESPECIALIZAÇÃO EM ENSINO DA MATEMÁTICA NO ENSINO MÉDIO, NA MODALIDADE EDUCAÇÃO A DISTÂNCIA"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/inct",
+      "texto": "Institutos Nacionais e Estaduais de Ciência e Tecnologia (INCT/IECT)"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps",
+      "texto": "Documentos e normas da CPPS"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/empreendedorismo",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/empreendedorismo/coordenacao-de-formacao-empreendedora-e-empresas-juniores",
+      "texto": "Coordenação de Formação Empreendedora e Empresas Juniores"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/empreendedorismo/coordenacao-de-incubadora-startups-e-parque-tecnologico",
+      "texto": "Coordenação de Incubadora, Startups e Parque Tecnológico"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/empreendedorismo/nucleo-avancado-de-empreendedorismo",
+      "texto": "Núcleo Avançado de Empreendedorismo"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/empreendedorismo/legislacoes-demp",
+      "texto": "Legislações DEMP"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/empreendedorismo/documentos-ejs",
+      "texto": "Documentos EJ's"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/internacionalizacao",
+      "texto": "Internacionalização"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/internacionalizacao/Sobre%20a%20DIN",
+      "texto": "Diretoria de Relações Internacionais"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/internacionalizacao/legislacoes-ccpi",
+      "texto": "Legislações CCPI"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/internacionalizacao/Documentos%20CCPI",
+      "texto": "Acordos de Cooperação Internacionais"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/internacionalizacao/Formularios%20CCPI",
+      "texto": "Formulários CCPI"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/internacionalizacao/legislacoes-cmap",
+      "texto": "Legislações CMAP"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/internacionalizacao/documentos-cmap",
+      "texto": "Documentos CMAP"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/internacionalizacao/formularios-cmap",
+      "texto": "Formulários CMAP"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/internacionalizacao/colecao-do-ufma-internatinal-student-guide",
+      "texto": "UFMA Internatinal Student Guide"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/internacionalizacao/legislacoes-din",
+      "texto": "Legislações DIN"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/edital-especializacao-em-analise-de-dados-e-inteligencia-artificial-da-ufma-na-modalidade-educacao-a-distancia",
+      "texto": "EDITAL AGEUFMA Nº 22/2026 -ESPECIALIZAÇÃO EM ANÁLISE DE DADOS E INTELIGÊNCIA ARTIFICIAL DA UFMA , NA MODALIDADE EDUCAÇÃO A DISTÂNCIA"
+    },
+    {
+      "href": "https://www.facebook.com/ufma.ageufma",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.instagram.com/ufma_ageufma",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://www.twitter.com/ufma_ageufma",
+      "texto": "Twitter"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/institucional/",
+      "texto": "INSTITUCIONAL"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/pos-graduacao",
+      "texto": "PÓS-GRADUAÇÃO"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/pesquisa/",
+      "texto": "PESQUISA"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/",
+      "texto": "INOVAÇÃO"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/empreendedorismo",
+      "texto": "EMPREENDEDORISMO"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/internacionalizacao",
+      "texto": "RELAÇÕES INTERNACIONAIS"
+    },
+    {
+      "href": "http://lattes.cnpq.br/6559294166471207",
+      "texto": "Lattes/CNPq"
+    },
+    {
+      "href": "http://lattes.cnpq.br/9401592801312218",
+      "texto": "Lattes/CNPq"
+    },
+    {
+      "href": "https://lattes.cnpq.br/6434212774237352",
+      "texto": "Lattes/CNPq"
+    },
+    {
+      "href": "http://lattes.cnpq.br/7184917302049920",
+      "texto": "Lattes/CNPq"
+    },
+    {
+      "href": "https://lattes.cnpq.br/7333639960860276",
+      "texto": "Lattes/CNPq"
+    },
+    {
+      "href": "http://lattes.cnpq.br/8884753187336263",
+      "texto": "Lattes/CNPq"
+    },
+    {
+      "href": "http://lattes.cnpq.br/0656744291809067",
+      "texto": "Lattes/CNPq"
+    },
+    {
+      "href": "http://lattes.cnpq.br/6914043504194840",
+      "texto": "Lattes/CNPq"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao",
+      "texto": "POLÍTICA DE INOVAÇÃO\n\nDiretrizes e ações"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/propriedade-intelectual-e-transferencia-de-tecnologias/",
+      "texto": "PROPRIEDADE INTELECTUAL\n\nPatentes, registros"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/transferencia-de-tecnologia",
+      "texto": "TRANSFERÊNCIA DE TECNOLOGIA\n\nParcerias e licenciamento"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/projetos-de-inovacao",
+      "texto": "PROJETOS DE INOVAÇÃO\n\nFomento e aceleração"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/projetos-de-prestacao-de-servicos",
+      "texto": "PRESTAÇÃO DE SERVIÇOS\n\nConsultorias e ensaios"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/difusao-tecnologica",
+      "texto": "DIFUSÃO TECNOLÓGICA\n\nComunicação e divulgação"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/coordenacao-de-projetos-de-inovacao",
+      "texto": "Acessar portal da CPIN"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/coordenacao-de-prestacao_de_servicos",
+      "texto": "Acessar portal da CPPS"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/vitrine-tecnologica/pagina-inicial",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/coordenacao_propriedade_intelectual_transferencia_tecnologica",
+      "texto": "Acessar portal da CPIT"
+    },
+    {
+      "href": "mailto:antonio.jardson@ufma.br",
+      "texto": "antonio.jardson@ufma.br"
+    },
+    {
+      "href": "http://lattes.cnpq.br/7184917302049920",
+      "texto": "Acessar lattes"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/vitrine-tecnologica/pagina-inicial",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://conheca.ufma.br/",
+      "texto": "Conheça UFMA"
+    },
+    {
+      "href": "https://pacte.ufma.br/",
+      "texto": "PACTE"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#",
+      "texto": "IEE"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#",
+      "texto": "INCT - IPA"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/centrais_multiusuarios",
+      "texto": "Acessar →"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/ptse",
+      "texto": "Acessar →"
+    },
+    {
+      "href": "http://www.ufma.br/portalUFMA/arquivo/estatuto_ufma.pdf",
+      "texto": "Estatuto da UFMA\nRESOLUÇÃO"
+    },
+    {
+      "href": "http://www.ufma.br/portalUFMA/arquivo/regimento_geral_ufma.pdf",
+      "texto": "Regimento Geral\nREGIMENTO"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/legislacoes-dist/resolucao-no-2-713-consepe-27-de-outubro-de-2022",
+      "texto": "Resolução 2.713/2022\nPOLÍTICA INOVAÇÃO"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/legislacoes-dist/portaria-no-3396-2025-fuma-oec-reitoria-gr",
+      "texto": "Portaria 3396/2025\nATRIBUIÇÃO NIT"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/resolveuid/4dffb3ee9d1a489e804c91661a4d91b5",
+      "texto": "Resolução PACTE\nPARQUE TECNOLÓGICO"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/site/noticias/ageufma-faz-consulta-publica-sobre-prestacao-de-servicos",
+      "texto": "Resolução Prestação de Serviços\nPSTE"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/legislacoes-dist/formulario-de-relatorio-final-de-projeto-inovacao_ajustado.docx",
+      "texto": "Relatório Final\n.DOCX"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/legislacoes-dist/formulario-de-prorrogacao-de-projeto-inovacao_ajustado.docx",
+      "texto": "Prorrogação de Projetos\n.DOCX"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps/orcamento.pdf",
+      "texto": "Baixar"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps/plano_de_trabalho_ufma_fundacao.docx",
+      "texto": "Baixar"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps/minutaappdisemrepasseverso280723.doc",
+      "texto": "Baixar"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps/minutaappdicomrepasseverso280723.doc",
+      "texto": "Baixar"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps/declaracao-parceria-ufma_empresa.docx",
+      "texto": "Baixar"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps/declaracao-de-ausencia-de-conflito-de-interesses.docx",
+      "texto": "Baixar"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps/checklist-acordo-de-parceria-para-pd-i.docx",
+      "texto": "Baixar"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#wrapper",
+      "texto": "Voltar ao topo"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-nd/3.0/deed.pt_BR",
+      "texto": "Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada"
+    },
+    {
+      "href": "https://www.facebook.com/ufma.ageufma",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.instagram.com/ufma_ageufma",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://www.twitter.com/ufma_ageufma",
+      "texto": "Twitter"
+    },
+    {
+      "href": "https://portalpadrao.ufma.br/ageufma/inovacao#",
+      "texto": "Voltar ao topo do site"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    }
+  ],
+  "url_final": "https://portalpadrao.ufma.br/ageufma/inovacao",
+  "erro": null
+}

@@ -1,0 +1,627 @@
+{
+  "url": "https://ufnt.edu.br/inova-in/",
+  "ancoras": [
+    {
+      "href": "https://ufnt.edu.br/inova-in/#main",
+      "texto": "Ir para o conteúdo"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/#conteudo",
+      "texto": "IR PARA O CONTEÚDO"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "GOVBR"
+    },
+    {
+      "href": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+      "texto": "COMUNICA BR"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "PARTICIPE"
+    },
+    {
+      "href": "http://www4.planalto.gov.br/legislacao/",
+      "texto": "LEGISLAÇÃO"
+    },
+    {
+      "href": "http://www.gov.br/pt-br/orgaos-do-governo",
+      "texto": "ÓRGÃOS DO GOVERNO"
+    },
+    {
+      "href": "https://ufnt.edu.br/",
+      "texto": "UFNT"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/#",
+      "texto": "ALTO CONTRASTE"
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": "VLIBRAS"
+    },
+    {
+      "href": "https://ufnt.edu.br/acesso-a-informacao/",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/04/11/contatos/",
+      "texto": "Contatos"
+    },
+    {
+      "href": "https://ufnt.edu.br/",
+      "texto": "UFNT"
+    },
+    {
+      "href": "https://ufnt.edu.br/universidade-da-maturidade/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufnt.edu.br/clinicaveterinaria/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufnt.edu.br/hospital-universitario/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufnt.edu.br/cursos-de-araguaina-2/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufnt.edu.br/logo/cursos-de-tocantinopolis/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/11/12/estudantes-de-ciencias-sociais-da-ufnt-participam-de-atividade-de-campo-em-comunidades-do-mst/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/11/12/ufnt-avanca-nas-tratativas-para-iniciar-implantacao-de-centro-em-guarai/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/11/12/professora-da-ufnt-atua-como-visitante-na-universidade-de-tyumen-na-russia/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/11/11/ufnt-promove-primeira-semana-academica-de-engenharia-de-software-com-debates-sobre-inteligencia-artificial/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/11/11/ufnt-abre-selecao-para-ingresso-no-curso-de-educacao-do-campo-em-tocantinopolis/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/11/10/com-debates-sobre-reproducao-e-mercado-na-pecuaria-ufnt-recebe-i-ciclo-de-palestras-da-laera/",
+      "texto": ""
+    },
+    {
+      "href": "https://sieweb.uft.edu.br/RDWeb/webclient/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufnt.edu.br/sei/",
+      "texto": ""
+    },
+    {
+      "href": "https://twitter.com/ufnttocantins",
+      "texto": ""
+    },
+    {
+      "href": "https://www.youtube.com/channel/UCHzqawxq5QQh_UMpUjSwpwQ",
+      "texto": ""
+    },
+    {
+      "href": "https://www.facebook.com/UFNTOficial/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.instagram.com/ufnt.oficial/",
+      "texto": ""
+    },
+    {
+      "href": "https://twitter.com/ufnttocantins",
+      "texto": "Twitter"
+    },
+    {
+      "href": "https://www.youtube.com/channel/UCHzqawxq5QQh_UMpUjSwpwQ",
+      "texto": "Youtube"
+    },
+    {
+      "href": "https://www.facebook.com/UFNTOficial/",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.instagram.com/ufnt.oficial/",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://ufnt.edu.br/",
+      "texto": "Início"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-estrutura-e-contatos/",
+      "texto": "INOVA-IN: estrutura e contatos"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-documentos/",
+      "texto": "INOVA-IN: documentos"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-horario-de-funcionamento/",
+      "texto": "INOVA-IN: horário de funcionamento"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-consulta-publica/",
+      "texto": "INOVA-IN: consulta pública"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-editais/",
+      "texto": "INOVA-IN: editais"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-eventos/",
+      "texto": "INOVA-IN: eventos"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-politicas/",
+      "texto": "INOVA-IN: políticas"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/",
+      "texto": "Informações Gerais"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in-coordenacao-de-inovacao/",
+      "texto": "Coordenação de Inovação"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in-coordenacao-de-empreendedorismo-economico-e-social/",
+      "texto": "Coordenação de Empreendedorismo Econômico e Social"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in-coordenacao-de-internacionalizacao/",
+      "texto": "Coordenação de Internacionalização"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in-coordenacao-de-linguas-e-interculturalidades/",
+      "texto": "Coordenação de Línguas e Interculturalidade"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in-coordenacao-de-educacao-a-distancia-e-tecnologias-educacionais/",
+      "texto": "Coordenação de EaD e Tecnologias Educacionais"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-estrutura-e-contatos/",
+      "texto": "Estrutura e Contatos"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-documentos/",
+      "texto": "Documentos"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-horario-de-funcionamento/",
+      "texto": "Horário de funcionamento"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-consulta-publica/",
+      "texto": "Consulta pública"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-editais/",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-eventos/",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://www.instagram.com/inovain.ufnt?igsh=MXM3anJqNjBnZWJ5Ng%3D%3D&utm_source=qr",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/inova-in-politicas/",
+      "texto": "Políticas"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in-oficios/",
+      "texto": "Oficios"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in-noticias/",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in-portarias/",
+      "texto": "Portarias"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in-atas-de-reunioes/",
+      "texto": "Atas de Reuniões"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in-perguntas-frequentes/",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/#main-single",
+      "texto": "VOLTAR AO TOPO"
+    },
+    {
+      "href": "https://twitter.com/ufnttocantins",
+      "texto": "Twitter"
+    },
+    {
+      "href": "https://www.youtube.com/channel/UCHzqawxq5QQh_UMpUjSwpwQ",
+      "texto": "Youtube"
+    },
+    {
+      "href": "https://www.facebook.com/UFNTOficial/",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.instagram.com/ufnt.oficial/",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/11/",
+      "texto": "novembro 2026"
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/10/",
+      "texto": "outubro 2026"
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/09/",
+      "texto": "setembro 2026"
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/08/",
+      "texto": "agosto 2026"
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/07/",
+      "texto": "julho 2026"
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/06/",
+      "texto": "junho 2026"
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/05/",
+      "texto": "maio 2026"
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/04/",
+      "texto": "abril 2026"
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/03/",
+      "texto": "março 2026"
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/02/",
+      "texto": "fevereiro 2026"
+    },
+    {
+      "href": "https://ufnt.edu.br/2026/01/",
+      "texto": "janeiro 2026"
+    },
+    {
+      "href": "https://ufnt.edu.br/2025/12/",
+      "texto": "dezembro 2025"
+    },
+    {
+      "href": "https://ufnt.edu.br/2025/11/",
+      "texto": "novembro 2025"
+    },
+    {
+      "href": "https://ufnt.edu.br/2025/10/",
+      "texto": "outubro 2025"
+    },
+    {
+      "href": "https://ufnt.edu.br/2025/09/",
+      "texto": "setembro 2025"
+    },
+    {
+      "href": "https://ufnt.edu.br/2025/08/",
+      "texto": "agosto 2025"
+    },
+    {
+      "href": "https://ufnt.edu.br/2025/07/",
+      "texto": "julho 2025"
+    },
+    {
+      "href": "https://ufnt.edu.br/2025/06/",
+      "texto": "junho 2025"
+    },
+    {
+      "href": "https://ufnt.edu.br/2025/05/",
+      "texto": "maio 2025"
+    },
+    {
+      "href": "https://ufnt.edu.br/2025/04/",
+      "texto": "abril 2025"
+    },
+    {
+      "href": "https://ufnt.edu.br/2025/03/",
+      "texto": "março 2025"
+    },
+    {
+      "href": "https://ufnt.edu.br/2025/02/",
+      "texto": "fevereiro 2025"
+    },
+    {
+      "href": "https://ufnt.edu.br/2025/01/",
+      "texto": "janeiro 2025"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/12/",
+      "texto": "dezembro 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/11/",
+      "texto": "novembro 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/10/",
+      "texto": "outubro 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/09/",
+      "texto": "setembro 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/08/",
+      "texto": "agosto 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/07/",
+      "texto": "julho 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/06/",
+      "texto": "junho 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/05/",
+      "texto": "maio 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/04/",
+      "texto": "abril 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/03/",
+      "texto": "março 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/02/",
+      "texto": "fevereiro 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/2024/01/",
+      "texto": "janeiro 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/2023/12/",
+      "texto": "dezembro 2023"
+    },
+    {
+      "href": "https://ufnt.edu.br/2023/11/",
+      "texto": "novembro 2023"
+    },
+    {
+      "href": "https://ufnt.edu.br/2023/10/",
+      "texto": "outubro 2023"
+    },
+    {
+      "href": "https://ufnt.edu.br/2023/09/",
+      "texto": "setembro 2023"
+    },
+    {
+      "href": "https://ufnt.edu.br/2023/08/",
+      "texto": "agosto 2023"
+    },
+    {
+      "href": "https://ufnt.edu.br/2023/06/",
+      "texto": "junho 2023"
+    },
+    {
+      "href": "https://ufnt.edu.br/2023/05/",
+      "texto": "maio 2023"
+    },
+    {
+      "href": "https://ufnt.edu.br/2023/04/",
+      "texto": "abril 2023"
+    },
+    {
+      "href": "https://ufnt.edu.br/2023/03/",
+      "texto": "março 2023"
+    },
+    {
+      "href": "https://ufnt.edu.br/2023/02/",
+      "texto": "fevereiro 2023"
+    },
+    {
+      "href": "https://ufnt.edu.br/2023/01/",
+      "texto": "janeiro 2023"
+    },
+    {
+      "href": "https://ufnt.edu.br/2022/12/",
+      "texto": "dezembro 2022"
+    },
+    {
+      "href": "https://ufnt.edu.br/2022/11/",
+      "texto": "novembro 2022"
+    },
+    {
+      "href": "https://ufnt.edu.br/2022/10/",
+      "texto": "outubro 2022"
+    },
+    {
+      "href": "https://ufnt.edu.br/2022/09/",
+      "texto": "setembro 2022"
+    },
+    {
+      "href": "https://ufnt.edu.br/2022/08/",
+      "texto": "agosto 2022"
+    },
+    {
+      "href": "https://ufnt.edu.br/2022/07/",
+      "texto": "julho 2022"
+    },
+    {
+      "href": "https://ufnt.edu.br/2022/06/",
+      "texto": "junho 2022"
+    },
+    {
+      "href": "https://ufnt.edu.br/2022/04/",
+      "texto": "abril 2022"
+    },
+    {
+      "href": "https://ufnt.edu.br/2022/03/",
+      "texto": "março 2022"
+    },
+    {
+      "href": "https://ufnt.edu.br/2021/09/",
+      "texto": "setembro 2021"
+    },
+    {
+      "href": "https://ufnt.edu.br/2021/06/",
+      "texto": "junho 2021"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/33/",
+      "texto": "33"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/acesso-rapido/",
+      "texto": "Acesso Rápido"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/assuntos-em-alta/",
+      "texto": "Assuntos em Alta"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/defeso/",
+      "texto": "Defeso"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/editas/",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/eventos/",
+      "texto": "Eventos"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/noticias/",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/ocultos_politica/",
+      "texto": "ocultos_politica"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/post-padrao/",
+      "texto": "Post Padrão"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/publicacoes-principais/",
+      "texto": "Publicações principais"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/servicos/",
+      "texto": "Serviços"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/sisu-2024/",
+      "texto": "SISU 2024"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/ti_conectividade/",
+      "texto": "TI Conectividade"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/ti_destaque/",
+      "texto": "TI Destaque"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/ti_emalta/",
+      "texto": "TI EmAlta"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/ti_gestao_governanca/",
+      "texto": "TI Gestao e Governanca"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/ti_noticias/",
+      "texto": "TI Noticias"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/ti_quem_somos/",
+      "texto": "TI Quem_Somos"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/ti_sistemas/",
+      "texto": "TI Sistemas"
+    },
+    {
+      "href": "https://ufnt.edu.br/category/ufnt/",
+      "texto": "UFNT"
+    },
+    {
+      "href": "http://www.acessoainformacao.gov.br/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "http://www.brasil.gov.br/",
+      "texto": "Governo Federal"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/#",
+      "texto": "Arabic"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/#",
+      "texto": "Dutch"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/#",
+      "texto": "English"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/#",
+      "texto": "French"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/#",
+      "texto": "German"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/#",
+      "texto": "Italian"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/#",
+      "texto": "Portuguese"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/#",
+      "texto": "Russian"
+    },
+    {
+      "href": "https://ufnt.edu.br/inova-in/#",
+      "texto": "Spanish"
+    }
+  ],
+  "url_final": "https://ufnt.edu.br/inova-in/",
+  "erro": null
+}

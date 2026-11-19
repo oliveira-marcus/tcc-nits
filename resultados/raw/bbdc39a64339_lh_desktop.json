@@ -1,0 +1,53 @@
+{
+  "url": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:55:46",
+  "execucoes": [
+    {
+      "performance": 67,
+      "acessibilidade": 82,
+      "boas_praticas": 88,
+      "seo": 69,
+      "lcp_ms": 2203.9715,
+      "cls": 0.2936677914336102,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.64
+    },
+    {
+      "performance": 67,
+      "acessibilidade": 82,
+      "boas_praticas": 88,
+      "seo": 69,
+      "lcp_ms": 2093.8365,
+      "cls": 0.29466709513687617,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.46
+    },
+    {
+      "performance": 66,
+      "acessibilidade": 82,
+      "boas_praticas": 88,
+      "seo": 69,
+      "lcp_ms": 2227.7060000000006,
+      "cls": 0.30012454298998115,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.7
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 40.8,
+  "performance": 67,
+  "acessibilidade": 82,
+  "boas_praticas": 88,
+  "seo": 69,
+  "lcp_ms": 2203.9715,
+  "cls": 0.29466709513687617,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Mato Grosso do Sul",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

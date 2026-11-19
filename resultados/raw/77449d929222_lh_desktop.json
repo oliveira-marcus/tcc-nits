@@ -1,0 +1,53 @@
+{
+  "url": "https://www.ufpi.br/nintec",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:31:52",
+  "execucoes": [
+    {
+      "performance": 80,
+      "acessibilidade": 93,
+      "boas_praticas": 73,
+      "seo": 75,
+      "lcp_ms": 2066.473,
+      "cls": 0.0005941145167870786,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 53.31
+    },
+    {
+      "performance": 79,
+      "acessibilidade": 93,
+      "boas_praticas": 73,
+      "seo": 75,
+      "lcp_ms": 2184.563,
+      "cls": 0.0005829886918187075,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 45.71
+    },
+    {
+      "performance": 79,
+      "acessibilidade": 93,
+      "boas_praticas": 73,
+      "seo": 75,
+      "lcp_ms": 2123.8559999999998,
+      "cls": 0.0005829886918187075,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 45.61
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 144.63,
+  "performance": 79,
+  "acessibilidade": 93,
+  "boas_praticas": 73,
+  "seo": 75,
+  "lcp_ms": 2123.8559999999998,
+  "cls": 0.0005829886918187075,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Piauí",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

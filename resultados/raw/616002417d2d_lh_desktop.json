@@ -1,0 +1,31 @@
+{
+  "url": "https://cdt.unb.br/pt-br/inovacao/vitrine-tec-2",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:32:45",
+  "execucoes": [
+    {
+      "performance": 91,
+      "acessibilidade": 87,
+      "boas_praticas": 92,
+      "seo": 83,
+      "lcp_ms": 1219.37,
+      "cls": 0.1348091524295921,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.92
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 10.92,
+  "performance": 91,
+  "acessibilidade": 87,
+  "boas_praticas": 92,
+  "seo": 83,
+  "lcp_ms": 1219.37,
+  "cls": 0.1348091524295921,
+  "tbt_ms": 0,
+  "universidade": "Universidade de Brasília",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

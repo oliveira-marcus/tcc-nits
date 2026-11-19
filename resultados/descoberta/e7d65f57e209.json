@@ -1,0 +1,211 @@
+{
+  "url": "https://prpi.ufj.edu.br/sobre/",
+  "ancoras": [
+    {
+      "href": "https://prpi.ufj.edu.br/sobre/#content",
+      "texto": "Ir para o conteúdo (1/4)\n1"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/sobre/#-navigation",
+      "texto": "Ir para o menu (2/4)\n2"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/sobre/#main-searchbox",
+      "texto": "Ir para a busca (3/4)\n3"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/sobre/#footer",
+      "texto": "Ir para o rodapé (4/4)\n4"
+    },
+    {
+      "href": "https://www.gov.br/mec/pt-br",
+      "texto": "Ministério da Educação"
+    },
+    {
+      "href": "https://ufj.edu.br/ouvidoria/",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://sic.ufj.edu.br/",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "https://ufj.edu.br/servicos/",
+      "texto": "Serviços"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/",
+      "texto": "Pró-Reitoria de Pesquisa e Inovação"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/",
+      "texto": ""
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "PRPI"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/home/missao-e-metas/",
+      "texto": "O que é a PRPI?"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/equipe-prpi/",
+      "texto": "Equipe PRPI"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/contatos-prpi/",
+      "texto": "Contatos PRPI"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/2574-2/",
+      "texto": "Horários de Atendimento PRPI"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/home/documentos/",
+      "texto": "Documentos"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "PESQUISA"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/home/projetos-e-grupos-de-pesquisa/",
+      "texto": "Projetos e Grupos de Pesquisa"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/home/iniciacao-a-pesquisa/",
+      "texto": "Iniciação à Pesquisa"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/elementor-2782/",
+      "texto": "Programa Jovem Pesquisador"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/home/projetos-e-grupos-de-pesquisa/coordenadores-de-pesquisa/",
+      "texto": "Coordenadores de pesquisa"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "INOVAÇÃO"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/propriedade-intelectual/",
+      "texto": "Propriedade intelectual"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/vitrine-tecnologica/",
+      "texto": "Vitríne tecnológica"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "NIT"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/sobre/",
+      "texto": "Sobre"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/quem-somos/",
+      "texto": "Serviços"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/equipe-do-nucleo-de-inovacao-e-tecnologia/",
+      "texto": "Equipe NIT"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/perguntas-frequentes/",
+      "texto": "Perguntas frequentes"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/empresas-juniores/",
+      "texto": "Empresas Juniores"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/escritorio-de-projetos-em-pesquisa-e-inovacao/",
+      "texto": "ESCRITÓRIO DE PROJETOS"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "ESTRUTURAS VINCULADAS"
+    },
+    {
+      "href": "https://ceua.ufj.edu.br/",
+      "texto": "Comissão de Ética no Uso de Animais - CEUA"
+    },
+    {
+      "href": "https://cep.ufj.edu.br/",
+      "texto": "Comitê de Ética em Pesquisa - CEP"
+    },
+    {
+      "href": "javascript: void(0)",
+      "texto": "BEELAB"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/sobre-o-beelab/",
+      "texto": "Sobre o Beelab"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/inovacao-e-impacto/",
+      "texto": "Nossa Equipe Beelab"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/espaco-fisico-e-seguranca/",
+      "texto": "Infraestrutura"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/inovacao-impacto/",
+      "texto": "Inovação & Impacto"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/servicos-e-acesso/",
+      "texto": "Serviços e Acesso"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/contato-e-localizacao/",
+      "texto": "Contato e localização"
+    },
+    {
+      "href": "https://pnipe.mcti.gov.br/laboratory/11208",
+      "texto": "Solicitar uso de equipamento"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/",
+      "texto": "Início"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/wp-content/uploads/sites/19/2026/03/regimento-interno-nit.pdf",
+      "texto": "regimento-interno-nit"
+    },
+    {
+      "href": "https://prpi.ufj.edu.br/wp-content/uploads/sites/19/2026/03/Regimento.Empresas.Juniores.13.08.2025_1.pdf",
+      "texto": "Regimento.Empresas.Juniores.13.08.2025_(1)"
+    },
+    {
+      "href": "mailto:pesquisa.prpi@ufj.edu.br",
+      "texto": "pesquisa.prpi@ufj.edu.br"
+    },
+    {
+      "href": "mailto:nit@ufj.edu.br",
+      "texto": "nit@ufj.edu.br"
+    },
+    {
+      "href": "mailto:prpi@ufj.edu.br",
+      "texto": "prpi@ufj.edu.br"
+    },
+    {
+      "href": "https://www.instagram.com/prpiufj?igsh=ZmVrdnZjMTRnMXkx",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://wa.me/message/FRRLK2RN2PTEJ1",
+      "texto": "WhatsApp"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-nd/3.0/deed.pt_BR",
+      "texto": "Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada"
+    }
+  ],
+  "url_final": "https://prpi.ufj.edu.br/sobre/",
+  "erro": null
+}

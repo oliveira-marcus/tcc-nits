@@ -1,0 +1,49 @@
+{
+  "url": "https://inovacao.ufrj.br/prestacaodeservicos/documentos/",
+  "coletado_em": "2026-11-13T07:24:42",
+  "tempos_s": {
+    "seguranca": 0.18,
+    "carregamento": 1.73,
+    "axe": 0.21,
+    "links": 0.0,
+    "total_base": 2.12
+  },
+  "seguranca": {
+    "url_final": "https://inovacao.ufrj.br/prestacaodeservicos/documentos/",
+    "https_final": true,
+    "http_redireciona_https": false,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-31",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 2
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 13,
+  "links": {
+    "links_unicos": 0,
+    "links_testados": 0,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

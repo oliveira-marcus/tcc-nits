@@ -1,0 +1,855 @@
+{
+  "url": "https://www.ufac.br/site/ufac/inovacao-e-tecnologia",
+  "ancoras": [
+    {
+      "href": "https://www.ufac.br/site/ufac/inovacao-e-tecnologia#conteudo",
+      "texto": "IR PARA O CONTEÚDO"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "GOVBR"
+    },
+    {
+      "href": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+      "texto": "COMUNICA BR"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "PARTICIPE"
+    },
+    {
+      "href": "http://www4.planalto.gov.br/legislacao/",
+      "texto": "LEGISLAÇÃO"
+    },
+    {
+      "href": "http://www.gov.br/pt-br/orgaos-do-governo",
+      "texto": "ÓRGÃOS DO GOVERNO"
+    },
+    {
+      "href": "https://www3.ufac.br/conselho-universitario/edital-de-eleicao-para-o-mandato-2027-consu",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/inovacao-e-tecnologia#content",
+      "texto": "Ir para o conteúdo"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/inovacao-e-tecnologia#main-navigation",
+      "texto": "Ir para o menu"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/inovacao-e-tecnologia#portal-searchbox",
+      "texto": "Ir para a busca"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/inovacao-e-tecnologia#portal-footer",
+      "texto": "Ir para o rodapé"
+    },
+    {
+      "href": "https://www.ufac.br/site",
+      "texto": "Universidade Federal do\nAcre\nMINISTÉRIO DA EDUCAÇÃO"
+    },
+    {
+      "href": "https://translate.google.com/",
+      "texto": "Tradutor"
+    },
+    {
+      "href": "http://www.ufac.br/site/noticias/2021/cartilha-da-ufac-oferece-orientacoes-sobre-assedios-moral-e-sexual",
+      "texto": "DENÚNCIA ASSÉDIO"
+    },
+    {
+      "href": "https://www.ufac.br/transparencia",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://falabr.cgu.gov.br/publico/Manifestacao/SelecionarTipoManifestacao.aspx",
+      "texto": "FALA.BR"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/inovacao-e-tecnologia#",
+      "texto": "ALTO CONTRASTE"
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": "VLIBRAS"
+    },
+    {
+      "href": "javascript:trocarIdioma('es')",
+      "texto": "ESPAÑOL"
+    },
+    {
+      "href": "javascript:trocarIdioma('en')",
+      "texto": "ENGLISH"
+    },
+    {
+      "href": "http://www.ufac.br/site/ufac/institucional",
+      "texto": "A Ufac"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico",
+      "texto": "Acadêmico"
+    },
+    {
+      "href": "http://www2.ufac.br/portaldoservidor",
+      "texto": "Servidor"
+    },
+    {
+      "href": "http://www.ufac.br/floresta",
+      "texto": "Campus Floresta"
+    },
+    {
+      "href": "http://www.ufac.br/cap",
+      "texto": "Colégio de Aplicação"
+    },
+    {
+      "href": "https://www3.ufac.br/",
+      "texto": "Editais e Concursos"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao",
+      "texto": "Acesso a informação"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/institucional-1",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/acoes-e-programas",
+      "texto": "Ações e Programas"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/participacao-social",
+      "texto": "Participação Social"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/auditorias-1",
+      "texto": "Auditorias"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/convenios-e-transferencias",
+      "texto": "Convênios e Transferências"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/receitas-e-despesas",
+      "texto": "Receitas e Despesas"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/licitacoes-e-contratos",
+      "texto": "Licitações e Contratos"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/servidores",
+      "texto": "Servidores"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/informacoes-classificadas",
+      "texto": "Informações Classificadas"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/servico-de-informacao-ao-cidadao",
+      "texto": "Serviço de Informação ao Cidadão"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/perguntas-frequentes",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/dados-abertos",
+      "texto": "Dados Abertos"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/documentos-institucionais",
+      "texto": "Documentos Institucionais"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/bolsas-e-auxilios-estudantis",
+      "texto": "Bolsas e Auxílios Estudantis"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac",
+      "texto": "A Ufac"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/institucional",
+      "texto": "Reitoria"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/acesso-a-informacao",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/cooperacao-interinstitucional",
+      "texto": "Cooperação Interinstitucional"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/prad",
+      "texto": "Administração"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/proaes",
+      "texto": "Assuntos Estudantis"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/prodgep",
+      "texto": "Desenvolvimento e Gestão de Pessoas"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/proex",
+      "texto": "Extensão e Cultura"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/prograd",
+      "texto": "Graduação"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/proplan",
+      "texto": "Planejamento"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/inovacao-e-tecnologia",
+      "texto": "Inovação e Tecnologia"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/proppi",
+      "texto": "Pesquisa, Pós-Graduação e Inovação"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/orgao-dos-colegiados-superiores",
+      "texto": "Órgão dos Colegiados Superiores"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/assessoria-de-comunicacao",
+      "texto": "Assessoria de Comunicação"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/pfufac",
+      "texto": "Procuradoria Federal junto à Universidade Federal do Acre"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico",
+      "texto": "Acadêmico"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/enem-sisu",
+      "texto": "Enem/Sisu"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/portal-do-aluno",
+      "texto": "Portal do Aluno"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/portal-do-professor",
+      "texto": "Portal do Professor"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/guia-do-estudante",
+      "texto": "Guia do Estudante"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/calendario-academico",
+      "texto": "Calendário Acadêmico"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/graduacao",
+      "texto": "Cursos de Graduação"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/mestrados-e-doutorados",
+      "texto": "Pós-Graduação (Mestrado e Doutorado)"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/portal-de-ementas",
+      "texto": "Portal de Ementas"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/editais-e-concursos",
+      "texto": "Editais e Concursos"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/vagas-residuais-e-remanescentes",
+      "texto": "Vagas Residuais"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/vagas-remanescentes",
+      "texto": "Vagas Remanescentes"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/eventos-e-colacao-de-grau",
+      "texto": "Eventos e Colação de Grau"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/revalidacao-e-reconhecimento-de-diplomas",
+      "texto": "Revalidação e Reconhecimento de Diplomas"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/comite-de-etica-em-pesquisa-com-seres-humanos",
+      "texto": "Comitê de Ética em Pesquisa com Seres Humanos"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/coordenacoes-rio-branco",
+      "texto": "Contatos - Coordenações"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/centro-de-idiomas-da-ufac",
+      "texto": "Centro de Idiomas da Ufac"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos",
+      "texto": "Serviços"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/sistema-eletronico-de-informacoes-sei",
+      "texto": "SEI! - Acesso e Informações"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/acesso-ao-sistemas-ufac",
+      "texto": "Acesso aos Sistemas"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/portal-do-servidor",
+      "texto": "Portal do Servidor"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/consulta-de-processos-protocolo",
+      "texto": "Consulta de Processos (Protocolo)"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/consulta-eletronica-dos-registros-de-diplomas",
+      "texto": "Consulta Eletrônica dos Registros de Diplomas"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/e-mail-institucional",
+      "texto": "E-mail Institucional"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/comissoes-permanentes",
+      "texto": "Comitês e Comissões Permanentes"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/atos-oficiais-portarias-cppad",
+      "texto": "Portarias CPPAD"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/biblioteca-central",
+      "texto": "Biblioteca Central"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/carta-de-servicos-ao-cidadao",
+      "texto": "Carta de Serviços ao Cidadão"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/servico-escola-de-psicologia",
+      "texto": "Serviço Escola de Psicologia (Serpsi)"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/calendario-de-eventos",
+      "texto": "Calendário de Eventos"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/servico-de-informacao-ao-cidadao-2013-sic-1",
+      "texto": "Serviço de Informação ao Cidadão – SIC"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades",
+      "texto": "Núcleos"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/campus-floresta",
+      "texto": "Campus Floresta"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/prefcam",
+      "texto": "Prefeitura do Campus"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/colegio-de-aplicacao",
+      "texto": "Colégio de Aplicação"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/editora-da-ufac",
+      "texto": "Editora da Ufac"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/pz",
+      "texto": "Parque Zoobotânico"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/utal",
+      "texto": "Unidade de Tecnologia de Alimentos"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/niead",
+      "texto": "Núcleo de Interiorização e Educação a Distância - NIEAD"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/nti",
+      "texto": "Núcleo de Tecnologia da Informação - NTI"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/nurca",
+      "texto": "Núcleo de Registro e Controle Acadêmico - NURCA"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/nucleo-de-apoio-a-inclusao-nai",
+      "texto": "Núcleo de Apoio à Inclusão - NAI"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/ngctec",
+      "texto": "Núcleo de Gestão do Conhecimento e da Tecnologia - NGCTEC"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/arquivo-central",
+      "texto": "Arquivo Central"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/clinica-veterinaria",
+      "texto": "Clínica Veterinária"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/fale-conosco",
+      "texto": "Fale Conosco"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/telefones-da-ufac",
+      "texto": "Telefones da Ufac"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/mapa-do-campus",
+      "texto": "Mapa do Campus"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/area-de-imprensa",
+      "texto": "Área de Imprensa"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/perguntas-frequentes",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/duvidas-criticas-e-sugestoes",
+      "texto": "Dúvidas, Críticas e Sugestões"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/fala.br",
+      "texto": "Fala.BR - Plataforma Integrada de Ouvidoria e Acesso à Informação"
+    },
+    {
+      "href": "https://www.ufac.br/site/jornada",
+      "texto": "Jornada"
+    },
+    {
+      "href": "https://www.twitter.com/UFAC_oficial",
+      "texto": "Twitter"
+    },
+    {
+      "href": "https://www.youtube.com/UfacTV",
+      "texto": "YouTube"
+    },
+    {
+      "href": "https://www.facebook.com/ufacoficial",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.instagram.com/ufac_oficial",
+      "texto": "Instagram"
+    },
+    {
+      "href": "http://www.ufac.br/site/newsletter",
+      "texto": "RSS"
+    },
+    {
+      "href": "https://www.ufac.br/site",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac",
+      "texto": "A Ufac"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/inovacao-e-tecnologia#wrapper",
+      "texto": "VOLTAR AO TOPO"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-nd/3.0/deed.pt_BR",
+      "texto": "Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada"
+    },
+    {
+      "href": "https://www.twitter.com/UFAC_oficial",
+      "texto": "Twitter"
+    },
+    {
+      "href": "https://www.youtube.com/UfacTV",
+      "texto": "YouTube"
+    },
+    {
+      "href": "https://www.facebook.com/ufacoficial",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.instagram.com/ufac_oficial",
+      "texto": "Instagram"
+    },
+    {
+      "href": "http://www.ufac.br/site/newsletter",
+      "texto": "RSS"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao",
+      "texto": "ACESSO A INFORMAÇÃO"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/institucional-1",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/acoes-e-programas",
+      "texto": "Ações e Programas"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/participacao-social",
+      "texto": "Participação Social"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/auditorias-1",
+      "texto": "Auditorias"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/convenios-e-transferencias",
+      "texto": "Convênios e Transferências"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/receitas-e-despesas",
+      "texto": "Receitas e Despesas"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/licitacoes-e-contratos",
+      "texto": "Licitações e Contratos"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/servidores",
+      "texto": "Servidores"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/informacoes-classificadas",
+      "texto": "Informações Classificadas"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/servico-de-informacao-ao-cidadao",
+      "texto": "Serviço de Informação ao Cidadão"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/perguntas-frequentes",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/dados-abertos",
+      "texto": "Dados Abertos"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/documentos-institucionais",
+      "texto": "Documentos Institucionais"
+    },
+    {
+      "href": "https://www.ufac.br/site/acesso-a-informacao/bolsas-e-auxilios-estudantis",
+      "texto": "Bolsas e Auxílios Estudantis"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac",
+      "texto": "A UFAC"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/institucional",
+      "texto": "Reitoria"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/acesso-a-informacao",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/cooperacao-interinstitucional",
+      "texto": "Cooperação Interinstitucional"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/prad",
+      "texto": "Administração"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/proaes",
+      "texto": "Assuntos Estudantis"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/prodgep",
+      "texto": "Desenvolvimento e Gestão de Pessoas"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/proex",
+      "texto": "Extensão e Cultura"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/prograd",
+      "texto": "Graduação"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/proplan",
+      "texto": "Planejamento"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/inovacao-e-tecnologia",
+      "texto": "Inovação e Tecnologia"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/proppi",
+      "texto": "Pesquisa, Pós-Graduação e Inovação"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/orgao-dos-colegiados-superiores",
+      "texto": "Órgão dos Colegiados Superiores"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/assessoria-de-comunicacao",
+      "texto": "Assessoria de Comunicação"
+    },
+    {
+      "href": "https://www.ufac.br/site/ufac/pfufac",
+      "texto": "Procuradoria Federal junto à Universidade Federal do Acre"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico",
+      "texto": "ACADÊMICO"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/enem-sisu",
+      "texto": "Enem/Sisu"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/portal-do-aluno",
+      "texto": "Portal do Aluno"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/portal-do-professor",
+      "texto": "Portal do Professor"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/guia-do-estudante",
+      "texto": "Guia do Estudante"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/calendario-academico",
+      "texto": "Calendário Acadêmico"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/graduacao",
+      "texto": "Cursos de Graduação"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/mestrados-e-doutorados",
+      "texto": "Pós-Graduação (Mestrado e Doutorado)"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/portal-de-ementas",
+      "texto": "Portal de Ementas"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/editais-e-concursos",
+      "texto": "Editais e Concursos"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/vagas-residuais-e-remanescentes",
+      "texto": "Vagas Residuais"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/vagas-remanescentes",
+      "texto": "Vagas Remanescentes"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/eventos-e-colacao-de-grau",
+      "texto": "Eventos e Colação de Grau"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/revalidacao-e-reconhecimento-de-diplomas",
+      "texto": "Revalidação e Reconhecimento de Diplomas"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/comite-de-etica-em-pesquisa-com-seres-humanos",
+      "texto": "Comitê de Ética em Pesquisa com Seres Humanos"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/coordenacoes-rio-branco",
+      "texto": "Contatos - Coordenações"
+    },
+    {
+      "href": "https://www.ufac.br/site/academico/centro-de-idiomas-da-ufac",
+      "texto": "Centro de Idiomas da Ufac"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos",
+      "texto": "SERVIÇOS"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/sistema-eletronico-de-informacoes-sei",
+      "texto": "SEI! - Acesso e Informações"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/acesso-ao-sistemas-ufac",
+      "texto": "Acesso aos Sistemas"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/portal-do-servidor",
+      "texto": "Portal do Servidor"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/consulta-de-processos-protocolo",
+      "texto": "Consulta de Processos (Protocolo)"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/consulta-eletronica-dos-registros-de-diplomas",
+      "texto": "Consulta Eletrônica dos Registros de Diplomas"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/e-mail-institucional",
+      "texto": "E-mail Institucional"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/comissoes-permanentes",
+      "texto": "Comitês e Comissões Permanentes"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/atos-oficiais-portarias-cppad",
+      "texto": "Portarias CPPAD"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/biblioteca-central",
+      "texto": "Biblioteca Central"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/carta-de-servicos-ao-cidadao",
+      "texto": "Carta de Serviços ao Cidadão"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/servico-escola-de-psicologia",
+      "texto": "Serviço Escola de Psicologia (Serpsi)"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/calendario-de-eventos",
+      "texto": "Calendário de Eventos"
+    },
+    {
+      "href": "https://www.ufac.br/site/servicos/servico-de-informacao-ao-cidadao-2013-sic-1",
+      "texto": "Serviço de Informação ao Cidadão – SIC"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades",
+      "texto": "NÚCLEOS"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/campus-floresta",
+      "texto": "Campus Floresta"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/prefcam",
+      "texto": "Prefeitura do Campus"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/colegio-de-aplicacao",
+      "texto": "Colégio de Aplicação"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/editora-da-ufac",
+      "texto": "Editora da Ufac"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/pz",
+      "texto": "Parque Zoobotânico"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/utal",
+      "texto": "Unidade de Tecnologia de Alimentos"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/niead",
+      "texto": "Núcleo de Interiorização e Educação a Distância - NIEAD"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/nti",
+      "texto": "Núcleo de Tecnologia da Informação - NTI"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/nurca",
+      "texto": "Núcleo de Registro e Controle Acadêmico - NURCA"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/nucleo-de-apoio-a-inclusao-nai",
+      "texto": "Núcleo de Apoio à Inclusão - NAI"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/ngctec",
+      "texto": "Núcleo de Gestão do Conhecimento e da Tecnologia - NGCTEC"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/arquivo-central",
+      "texto": "Arquivo Central"
+    },
+    {
+      "href": "https://www.ufac.br/site/unidades/clinica-veterinaria",
+      "texto": "Clínica Veterinária"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato",
+      "texto": "CONTATO"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/fale-conosco",
+      "texto": "Fale Conosco"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/telefones-da-ufac",
+      "texto": "Telefones da Ufac"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/mapa-do-campus",
+      "texto": "Mapa do Campus"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/area-de-imprensa",
+      "texto": "Área de Imprensa"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/perguntas-frequentes",
+      "texto": "Perguntas Frequentes"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/duvidas-criticas-e-sugestoes",
+      "texto": "Dúvidas, Críticas e Sugestões"
+    },
+    {
+      "href": "https://www.ufac.br/site/contato/fala.br",
+      "texto": "Fala.BR - Plataforma Integrada de Ouvidoria e Acesso à Informação"
+    },
+    {
+      "href": "https://www.ufac.br/site/jornada",
+      "texto": "JORNADA"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    }
+  ],
+  "url_final": "https://www.ufac.br/site/ufac/inovacao-e-tecnologia",
+  "erro": null
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://ufsb.edu.br/nit/o-nit/legislacao",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:50:15",
+  "execucoes": [
+    {
+      "performance": 81,
+      "acessibilidade": 82,
+      "boas_praticas": 92,
+      "seo": 83,
+      "lcp_ms": 2783.7339999999995,
+      "cls": 0,
+      "tbt_ms": 69,
+      "versao": "13.6.0",
+      "tempo_s": 44.6
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 44.6,
+  "performance": 81,
+  "acessibilidade": 82,
+  "boas_praticas": 92,
+  "seo": 83,
+  "lcp_ms": 2783.7339999999995,
+  "cls": 0,
+  "tbt_ms": 69,
+  "universidade": "Universidade Federal do Sul da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

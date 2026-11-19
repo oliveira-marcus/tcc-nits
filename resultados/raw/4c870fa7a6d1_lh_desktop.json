@@ -1,0 +1,31 @@
+{
+  "url": "https://site.unifesp.br/agits/documentos",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:09:55",
+  "execucoes": [
+    {
+      "performance": 72,
+      "acessibilidade": 93,
+      "boas_praticas": 96,
+      "seo": 91,
+      "lcp_ms": 1505.6019999999999,
+      "cls": 0.6106756589916591,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.82
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.82,
+  "performance": 72,
+  "acessibilidade": 93,
+  "boas_praticas": 96,
+  "seo": 91,
+  "lcp_ms": 1505.6019999999999,
+  "cls": 0.6106756589916591,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de São Paulo",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

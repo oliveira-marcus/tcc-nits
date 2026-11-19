@@ -1,0 +1,50 @@
+{
+  "url": "https://dintec.ufla.br/vitrine-tecnologica/",
+  "coletado_em": "2026-11-13T06:14:57",
+  "tempos_s": {
+    "seguranca": 1.27,
+    "carregamento": 2.48,
+    "axe": 0.21,
+    "links": 1.48,
+    "total_base": 5.44
+  },
+  "seguranca": {
+    "url_final": "https://dintec.ufla.br/vitrine-tecnologica/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-11-20",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 2
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 24,
+    "links_testados": 24,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal de Lavras",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://wp.ufpel.edu.br/epitte/draft/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T08:44:39",
+  "execucoes": [
+    {
+      "performance": 87,
+      "acessibilidade": 89,
+      "boas_praticas": 100,
+      "seo": 85,
+      "lcp_ms": 3341.1789999999987,
+      "cls": 0,
+      "tbt_ms": 33.5,
+      "versao": "13.6.0",
+      "tempo_s": 11.35
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.35,
+  "performance": 87,
+  "acessibilidade": 89,
+  "boas_praticas": 100,
+  "seo": 85,
+  "lcp_ms": 3341.1789999999987,
+  "cls": 0,
+  "tbt_ms": 33.5,
+  "universidade": "Universidade Federal de Pelotas",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://www.ufgd.edu.br/setor/nipi/index",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:49:10",
+  "execucoes": [
+    {
+      "performance": 91,
+      "acessibilidade": 81,
+      "boas_praticas": 69,
+      "seo": 83,
+      "lcp_ms": 1532.7836000000007,
+      "cls": 0.032596710035238646,
+      "tbt_ms": 2,
+      "versao": "13.6.0",
+      "tempo_s": 54.55
+    },
+    {
+      "performance": 87,
+      "acessibilidade": 81,
+      "boas_praticas": 69,
+      "seo": 83,
+      "lcp_ms": 1810.8716699999998,
+      "cls": 0.03300338553021967,
+      "tbt_ms": 0.5,
+      "versao": "13.6.0",
+      "tempo_s": 54.54
+    },
+    {
+      "performance": 89,
+      "acessibilidade": 81,
+      "boas_praticas": 69,
+      "seo": 83,
+      "lcp_ms": 1612.4825000000005,
+      "cls": 0.032596710035238646,
+      "tbt_ms": 1.5,
+      "versao": "13.6.0",
+      "tempo_s": 54.55
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 163.64,
+  "performance": 89,
+  "acessibilidade": 81,
+  "boas_praticas": 69,
+  "seo": 83,
+  "lcp_ms": 1612.4825000000005,
+  "cls": 0.032596710035238646,
+  "tbt_ms": 1.5,
+  "universidade": "Universidade Federal da Grande Dourados",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

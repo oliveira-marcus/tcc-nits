@@ -1,0 +1,26 @@
+{
+  "url": "http://antigo.ufvjm.edu.br/formularios/doc_view/4643-.html?lang=pt_BR.utf8%2C+pt_BR.UT",
+  "coletado_em": "2026-11-13T07:05:01",
+  "tempos_s": {
+    "seguranca": 1.18,
+    "total_base": 1.18
+  },
+  "seguranca": {
+    "url_final": "https://antigo.ufvjm.edu.br/formularios/doc_view/4643-.html?lang=pt_BR.utf8%2C+pt_BR.UT",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-29",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "erro": "Error: Page.goto: Download is starting\nCall log:\n  - navigating to \"http://antigo.ufvjm.edu.br/formularios/doc_view/4643-.html?lang=pt_BR.utf8%2C+pt_BR.UT\", waiting until \"domcontentloaded\"\n",
+  "universidade": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

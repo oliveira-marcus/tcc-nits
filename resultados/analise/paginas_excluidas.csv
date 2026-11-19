@@ -1,0 +1,5 @@
+﻿universidade,tipo_pagina,url,status_http,erro_status
+Universidade Federal do Recôncavo da Bahia,inicial,https://www.ufrb.edu.br/ppgci/coordenacao-de-criacao-e-inovacao-cinova,,ConnectTimeout
+Universidade Federal de Mato Grosso,vitrine,https://www.ufmt.br/unidade/eit/pagina/portfolio-tecnologico/10079,504,
+Universidade Federal dos Vales do Jequitinhonha e Mucuri,contato,https://livre.ufvjm.edu.br/portal?r=universidade/contatos,,ConnectionError
+Universidade Federal do Vale do São Francisco,contato,http://portais.univasf.edu.br/nit/contato,404,

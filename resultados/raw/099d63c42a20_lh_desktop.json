@@ -1,0 +1,18 @@
+{
+  "url": "https://desenv.inovacao.ufrpe.br/sobre",
+  "modo": "desktop",
+  "coletado_em": "2026-11-15T17:26:57",
+  "execucoes": [
+    {
+      "erro": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 500)\n",
+      "tempo_s": 5.01
+    }
+  ],
+  "execucoes_ok": 0,
+  "tempo_total_s": 5.01,
+  "erro": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 500)\n",
+  "universidade": "Universidade Federal Rural de Pernambuco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

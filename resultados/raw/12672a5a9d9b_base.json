@@ -1,0 +1,93 @@
+{
+  "url": "https://agir.uff.br/contatos/",
+  "coletado_em": "2026-11-13T07:19:58",
+  "tempos_s": {
+    "seguranca": 3.17,
+    "carregamento": 4.15,
+    "axe": 0.64,
+    "links": 10.89,
+    "total_base": 18.85
+  },
+  "seguranca": {
+    "url_final": "https://agir.uff.br/contatos/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-11-25",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "label",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Form elements must have labels",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 5
+    },
+    {
+      "regra": "meta-viewport",
+      "impacto": "moderate",
+      "criterios_wcag": [
+        "1.4.4"
+      ],
+      "nivel": "AA",
+      "descricao": "Zooming and scaling must not be disabled",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 30,
+  "links": {
+    "links_unicos": 26,
+    "links_testados": 26,
+    "links_quebrados": 4,
+    "detalhe_quebrados": [
+      {
+        "link": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.pep.uff.br/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://agir.uff.br/politica-inovacao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.facebook.com/UFF.AGIR",
+        "status": 400,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal Fluminense",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

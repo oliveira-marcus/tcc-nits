@@ -1,0 +1,31 @@
+{
+  "url": "https://nit.unifesspa.edu.br/portf%C3%B3lio-de-patentes-e-software.html",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T05:49:02",
+  "execucoes": [
+    {
+      "performance": 95,
+      "acessibilidade": 70,
+      "boas_praticas": 69,
+      "seo": 83,
+      "lcp_ms": 1400.301,
+      "cls": 0.01605671766674635,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.42
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.42,
+  "performance": 95,
+  "acessibilidade": 70,
+  "boas_praticas": 69,
+  "seo": 83,
+  "lcp_ms": 1400.301,
+  "cls": 0.01605671766674635,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Sul e Sudeste do Pará",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

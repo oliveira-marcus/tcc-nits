@@ -1,0 +1,53 @@
+{
+  "url": "https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:11:04",
+  "execucoes": [
+    {
+      "performance": 90,
+      "acessibilidade": 80,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 1348.0355000000002,
+      "cls": 5.261681325309654e-05,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.73
+    },
+    {
+      "performance": 89,
+      "acessibilidade": 80,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 1425.1009999999997,
+      "cls": 0.0003697285293335518,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.98
+    },
+    {
+      "performance": 91,
+      "acessibilidade": 80,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 1341.8639999999998,
+      "cls": 0.0003928385000461114,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 14.58
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 42.29,
+  "performance": 90,
+  "acessibilidade": 80,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 1348.0355000000002,
+  "cls": 0.0003697285293335518,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Paraná",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

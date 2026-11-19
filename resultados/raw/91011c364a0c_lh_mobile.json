@@ -1,0 +1,53 @@
+{
+  "url": "https://www.uft.edu.br/inovacao",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T06:02:42",
+  "execucoes": [
+    {
+      "performance": 45,
+      "acessibilidade": 75,
+      "boas_praticas": 73,
+      "seo": 69,
+      "lcp_ms": 13296.042000000003,
+      "cls": 0.04047443666037903,
+      "tbt_ms": 390.23199999999997,
+      "versao": "13.6.0",
+      "tempo_s": 16.93
+    },
+    {
+      "performance": 46,
+      "acessibilidade": 75,
+      "boas_praticas": 73,
+      "seo": 69,
+      "lcp_ms": 13325.773999999994,
+      "cls": 0.04046082011096427,
+      "tbt_ms": 380.7440000000024,
+      "versao": "13.6.0",
+      "tempo_s": 17.08
+    },
+    {
+      "performance": 45,
+      "acessibilidade": 75,
+      "boas_praticas": 73,
+      "seo": 69,
+      "lcp_ms": 13300.525000000005,
+      "cls": 0.04046082011096427,
+      "tbt_ms": 386.7999999999993,
+      "versao": "13.6.0",
+      "tempo_s": 16.99
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 51.0,
+  "performance": 45,
+  "acessibilidade": 75,
+  "boas_praticas": 73,
+  "seo": 69,
+  "lcp_ms": 13300.525000000005,
+  "cls": 0.04046082011096427,
+  "tbt_ms": 386.7999999999993,
+  "universidade": "Universidade Federal do Tocantins",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufpb.br/inova/licenciamento-e-cessao/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:08:03",
+  "execucoes": [
+    {
+      "performance": 97,
+      "acessibilidade": 86,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 986.7220000000001,
+      "cls": 0.0026732478347797984,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.51
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.51,
+  "performance": 97,
+  "acessibilidade": 86,
+  "boas_praticas": 96,
+  "seo": 83,
+  "lcp_ms": 986.7220000000001,
+  "cls": 0.0026732478347797984,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal da Paraíba",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

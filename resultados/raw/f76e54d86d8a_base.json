@@ -1,0 +1,86 @@
+{
+  "url": "https://ufnt.edu.br/inova-in/inova-in-estrutura-e-contatos/",
+  "coletado_em": "2026-11-13T05:59:29",
+  "tempos_s": {
+    "seguranca": 0.96,
+    "carregamento": 2.72,
+    "axe": 0.45,
+    "links": 10.66,
+    "total_base": 14.79
+  },
+  "seguranca": {
+    "url_final": "https://ufnt.edu.br/inova-in/inova-in-estrutura-e-contatos/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-11-22",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 23
+    },
+    {
+      "regra": "meta-viewport",
+      "impacto": "moderate",
+      "criterios_wcag": [
+        "1.4.4"
+      ],
+      "nivel": "AA",
+      "descricao": "Zooming and scaling must not be disabled",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 26,
+  "links": {
+    "links_unicos": 125,
+    "links_testados": 60,
+    "links_quebrados": 3,
+    "detalhe_quebrados": [
+      {
+        "link": "https://sieweb.uft.edu.br/RDWeb/webclient/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://twitter.com/ufnttocantins",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.facebook.com/UFNTOficial/",
+        "status": 400,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Norte do Tocantins",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

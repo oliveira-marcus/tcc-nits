@@ -1,0 +1,53 @@
+{
+  "url": "https://nite.ufop.br/apresentacao",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T11:19:57",
+  "execucoes": [
+    {
+      "performance": 89,
+      "acessibilidade": 96,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 1325.8180000000002,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.73
+    },
+    {
+      "performance": 91,
+      "acessibilidade": 96,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 1335.7699999999998,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.78
+    },
+    {
+      "performance": 91,
+      "acessibilidade": 96,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 1318.6619999999998,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.87
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 36.38,
+  "performance": 91,
+  "acessibilidade": 96,
+  "boas_praticas": 96,
+  "seo": 85,
+  "lcp_ms": 1325.8180000000002,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Ouro Preto",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

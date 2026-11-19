@@ -1,0 +1,31 @@
+{
+  "url": "https://ufdpar.edu.br/prae/paginas/formularios-gerais-dos-beneficios-da-prae",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:28:52",
+  "execucoes": [
+    {
+      "performance": 87,
+      "acessibilidade": 89,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 998.632,
+      "cls": 0.19422314203416244,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 15.25
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 15.25,
+  "performance": 87,
+  "acessibilidade": 89,
+  "boas_praticas": 92,
+  "seo": 77,
+  "lcp_ms": 998.632,
+  "cls": 0.19422314203416244,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Delta do Parnaíba",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

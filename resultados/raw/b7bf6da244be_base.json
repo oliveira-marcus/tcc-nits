@@ -1,0 +1,50 @@
+{
+  "url": "https://sind.ufpa.br/",
+  "coletado_em": "2026-11-13T05:39:14",
+  "tempos_s": {
+    "seguranca": 3.76,
+    "carregamento": 4.33,
+    "axe": 0.21,
+    "links": 4.73,
+    "total_base": 13.03
+  },
+  "seguranca": {
+    "url_final": "https://sind.ufpa.br/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-13",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 17
+    }
+  ],
+  "axe_incompletos": 0,
+  "axe_regras_aprovadas": 23,
+  "links": {
+    "links_unicos": 31,
+    "links_testados": 31,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal do Pará",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

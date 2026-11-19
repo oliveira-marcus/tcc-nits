@@ -1,0 +1,53 @@
+{
+  "url": "https://www.uffs.edu.br/uffs/agiitec/nit",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T09:02:38",
+  "execucoes": [
+    {
+      "performance": 90,
+      "acessibilidade": 85,
+      "boas_praticas": 69,
+      "seo": 82,
+      "lcp_ms": 1746.5980000000002,
+      "cls": 0.04632783708835149,
+      "tbt_ms": 11.500000000000227,
+      "versao": "13.6.0",
+      "tempo_s": 14.69
+    },
+    {
+      "performance": 89,
+      "acessibilidade": 85,
+      "boas_praticas": 69,
+      "seo": 82,
+      "lcp_ms": 1930.1200000000001,
+      "cls": 0.05046188782668569,
+      "tbt_ms": 12.5,
+      "versao": "13.6.0",
+      "tempo_s": 12.63
+    },
+    {
+      "performance": 91,
+      "acessibilidade": 85,
+      "boas_praticas": 69,
+      "seo": 82,
+      "lcp_ms": 1732.581,
+      "cls": 0.04632783708835149,
+      "tbt_ms": 12,
+      "versao": "13.6.0",
+      "tempo_s": 14.43
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 41.75,
+  "performance": 90,
+  "acessibilidade": 85,
+  "boas_praticas": 69,
+  "seo": 82,
+  "lcp_ms": 1746.5980000000002,
+  "cls": 0.04632783708835149,
+  "tbt_ms": 12,
+  "universidade": "Universidade Federal da Fronteira Sul",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

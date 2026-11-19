@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufgd.edu.br/setor/nipi/documentos-baixar",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:54:33",
+  "execucoes": [
+    {
+      "performance": 88,
+      "acessibilidade": 81,
+      "boas_praticas": 69,
+      "seo": 83,
+      "lcp_ms": 1697.6445500000004,
+      "cls": 0.0522051955585043,
+      "tbt_ms": 1,
+      "versao": "13.6.0",
+      "tempo_s": 54.65
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 54.65,
+  "performance": 88,
+  "acessibilidade": 81,
+  "boas_praticas": 69,
+  "seo": 83,
+  "lcp_ms": 1697.6445500000004,
+  "cls": 0.0522051955585043,
+  "tbt_ms": 1,
+  "universidade": "Universidade Federal da Grande Dourados",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

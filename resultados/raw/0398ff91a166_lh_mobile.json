@@ -1,0 +1,31 @@
+{
+  "url": "https://nit.unilab.edu.br/documentos/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:58:46",
+  "execucoes": [
+    {
+      "performance": 84,
+      "acessibilidade": 95,
+      "boas_praticas": 100,
+      "seo": 83,
+      "lcp_ms": 4080,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.35
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.35,
+  "performance": 84,
+  "acessibilidade": 95,
+  "boas_praticas": 100,
+  "seo": 83,
+  "lcp_ms": 4080,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade da Integração Internacional da Lusofonia Afro-Brasileira",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

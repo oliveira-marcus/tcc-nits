@@ -1,0 +1,46 @@
+{
+  "url": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica",
+  "coletado_em": "2026-11-13T03:08:13",
+  "tempos_s": {
+    "seguranca": 35.63,
+    "carregamento": 17.52,
+    "axe": 0.28,
+    "links": 11.1,
+    "total_base": 64.53
+  },
+  "seguranca": {
+    "url_final": null,
+    "https_final": false,
+    "http_redireciona_https": null,
+    "cert_valido": true,
+    "cert_expira_em": "2027-02-04",
+    "cert_erro": null,
+    "erro_requisicao": "ReadTimeout: HTTPSConnectionPool(host='ufal.br', port=443): Read timed out. (read timeout=20)"
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 25,
+  "links": {
+    "links_unicos": 300,
+    "links_testados": 60,
+    "links_quebrados": 2,
+    "detalhe_quebrados": [
+      {
+        "link": "https://ufal.br/++theme++ufal.tema.tematico/@@search",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufal.br/ufal/ensino/pos-graduacao",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Alagoas",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

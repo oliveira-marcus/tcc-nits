@@ -1,0 +1,118 @@
+{
+  "url": "https://ufsb.edu.br/nit/o-nit/legislacao",
+  "coletado_em": "2026-11-13T03:48:47",
+  "tempos_s": {
+    "seguranca": 4.43,
+    "carregamento": 4.2,
+    "axe": 0.39,
+    "links": 10.22,
+    "total_base": 19.24
+  },
+  "seguranca": {
+    "url_final": "https://ufsb.edu.br/nit/o-nit/legislacao",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-25",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 9
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 6
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 7
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 25,
+  "links": {
+    "links_unicos": 39,
+    "links_testados": 39,
+    "links_quebrados": 7,
+    "detalhe_quebrados": [
+      {
+        "link": "https://gov.br/",
+        "status": 500,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://ufsb.edu.br/nit/acessibilidade",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://pt-br.facebook.com/faceufsb/",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.acessoainformacao.gov.br/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.brasil.gov.br/",
+        "status": 500,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Sul da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

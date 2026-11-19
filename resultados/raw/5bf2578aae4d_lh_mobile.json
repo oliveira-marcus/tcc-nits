@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufmt.br/unidade/eit/pagina/portfolio-tecnologico/9753",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:05:08",
+  "execucoes": [
+    {
+      "performance": 29,
+      "acessibilidade": 92,
+      "boas_praticas": 73,
+      "seo": 92,
+      "lcp_ms": 9420.2297,
+      "cls": 0.9076549210206561,
+      "tbt_ms": 624,
+      "versao": "13.6.0",
+      "tempo_s": 56.37
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 56.37,
+  "performance": 29,
+  "acessibilidade": 92,
+  "boas_praticas": 73,
+  "seo": 92,
+  "lcp_ms": 9420.2297,
+  "cls": 0.9076549210206561,
+  "tbt_ms": 624,
+  "universidade": "Universidade Federal de Mato Grosso",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://ufape.edu.br/normas-resolucoes-prec",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:12:04",
+  "execucoes": [
+    {
+      "performance": 98,
+      "acessibilidade": 92,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 1554.851,
+      "cls": 0,
+      "tbt_ms": 109,
+      "versao": "13.6.0",
+      "tempo_s": 11.38
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.38,
+  "performance": 98,
+  "acessibilidade": 92,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 1554.851,
+  "cls": 0,
+  "tbt_ms": 109,
+  "universidade": "Universidade Federal do Agreste de Pernambuco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

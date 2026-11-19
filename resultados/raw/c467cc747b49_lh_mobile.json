@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ctit.ufmg.br/propriedade-intelectual/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T06:19:03",
+  "execucoes": [
+    {
+      "performance": 60,
+      "acessibilidade": 95,
+      "boas_praticas": 96,
+      "seo": 100,
+      "lcp_ms": 5831.856000000001,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 19.15
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 19.15,
+  "performance": 60,
+  "acessibilidade": 95,
+  "boas_praticas": 96,
+  "seo": 100,
+  "lcp_ms": 5831.856000000001,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Minas Gerais",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://wp.ufpel.edu.br/epitte/propriedade-intelectual/deposito-de-patentes-e-registro-de-marcas-e-programas-de-computador/guias-e-formularios/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:46:01",
+  "execucoes": [
+    {
+      "performance": 97,
+      "acessibilidade": 100,
+      "boas_praticas": 100,
+      "seo": 85,
+      "lcp_ms": 1128.0199999999998,
+      "cls": 0.0006720330969267139,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.28
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.28,
+  "performance": 97,
+  "acessibilidade": 100,
+  "boas_praticas": 100,
+  "seo": 85,
+  "lcp_ms": 1128.0199999999998,
+  "cls": 0.0006720330969267139,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Pelotas",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

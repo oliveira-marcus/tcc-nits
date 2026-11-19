@@ -1,0 +1,70 @@
+{
+  "url": "https://www.inovacao.ufscar.br/pt-br/sobre-nos/relatorios-ain",
+  "coletado_em": "2026-11-15T17:55:17",
+  "tempos_s": {
+    "seguranca": 6.64,
+    "carregamento": 3.16,
+    "axe": 0.69,
+    "links": 1.85,
+    "total_base": 12.34
+  },
+  "seguranca": {
+    "url_final": "https://ain.ufscar.br",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-07",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 1
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 6
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 20,
+  "links": {
+    "links_unicos": 38,
+    "links_testados": 38,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal de São Carlos",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

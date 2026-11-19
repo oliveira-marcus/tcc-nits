@@ -1,0 +1,53 @@
+{
+  "url": "https://sites.unipampa.edu.br/nit/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T08:59:24",
+  "execucoes": [
+    {
+      "performance": 86,
+      "acessibilidade": 87,
+      "boas_praticas": 85,
+      "seo": 83,
+      "lcp_ms": 3259.4655,
+      "cls": 0,
+      "tbt_ms": 32,
+      "versao": "13.6.0",
+      "tempo_s": 11.23
+    },
+    {
+      "performance": 86,
+      "acessibilidade": 87,
+      "boas_praticas": 85,
+      "seo": 83,
+      "lcp_ms": 3260.0575,
+      "cls": 0,
+      "tbt_ms": 32,
+      "versao": "13.6.0",
+      "tempo_s": 11.16
+    },
+    {
+      "performance": 86,
+      "acessibilidade": 87,
+      "boas_praticas": 85,
+      "seo": 83,
+      "lcp_ms": 3259.508,
+      "cls": 0,
+      "tbt_ms": 31.5,
+      "versao": "13.6.0",
+      "tempo_s": 11.25
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 33.64,
+  "performance": 86,
+  "acessibilidade": 87,
+  "boas_praticas": 85,
+  "seo": 83,
+  "lcp_ms": 3259.508,
+  "cls": 0,
+  "tbt_ms": 32,
+  "universidade": "Universidade Federal do Pampa",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

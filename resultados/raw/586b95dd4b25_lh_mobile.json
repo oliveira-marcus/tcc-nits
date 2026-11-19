@@ -1,0 +1,53 @@
+{
+  "url": "https://www.ufsm.br/pro-reitorias/proinova",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T08:55:26",
+  "execucoes": [
+    {
+      "performance": 52,
+      "acessibilidade": 83,
+      "boas_praticas": 92,
+      "seo": 100,
+      "lcp_ms": 9468.434,
+      "cls": 0.0396035844471446,
+      "tbt_ms": 262.5,
+      "versao": "13.6.0",
+      "tempo_s": 14.79
+    },
+    {
+      "performance": 54,
+      "acessibilidade": 83,
+      "boas_praticas": 92,
+      "seo": 100,
+      "lcp_ms": 7387.540999999999,
+      "cls": 0.007990208598775484,
+      "tbt_ms": 223.5,
+      "versao": "13.6.0",
+      "tempo_s": 14.28
+    },
+    {
+      "performance": 54,
+      "acessibilidade": 83,
+      "boas_praticas": 92,
+      "seo": 100,
+      "lcp_ms": 19687.419500000007,
+      "cls": 0,
+      "tbt_ms": 218,
+      "versao": "13.6.0",
+      "tempo_s": 14.39
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 43.46,
+  "performance": 54,
+  "acessibilidade": 83,
+  "boas_praticas": 92,
+  "seo": 100,
+  "lcp_ms": 9468.434,
+  "cls": 0.007990208598775484,
+  "tbt_ms": 223.5,
+  "universidade": "Universidade Federal de Santa Maria",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

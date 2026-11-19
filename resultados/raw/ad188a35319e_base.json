@@ -1,0 +1,49 @@
+{
+  "url": "https://sind.ufpa.br/equipe-e-contatos/",
+  "coletado_em": "2026-11-13T05:41:23",
+  "tempos_s": {
+    "seguranca": 3.42,
+    "carregamento": 3.99,
+    "axe": 0.2,
+    "links": 3.31,
+    "total_base": 10.92
+  },
+  "seguranca": {
+    "url_final": "https://sind.ufpa.br/equipe-e-contatos/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-13",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 17
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 23,
+  "links": {
+    "links_unicos": 19,
+    "links_testados": 19,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal do Pará",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

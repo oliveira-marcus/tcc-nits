@@ -1,0 +1,31 @@
+{
+  "url": "https://prpi.ufg.br/p/documentos-institucionais-da-pro-reitoria-de-pesquisa-e-inovacao-da-ufg",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T02:41:48",
+  "execucoes": [
+    {
+      "performance": 71,
+      "acessibilidade": 87,
+      "boas_praticas": 85,
+      "seo": 92,
+      "lcp_ms": 5287.6565,
+      "cls": 0,
+      "tbt_ms": 162,
+      "versao": "13.6.0",
+      "tempo_s": 12.62
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.62,
+  "performance": 71,
+  "acessibilidade": 87,
+  "boas_praticas": 85,
+  "seo": 92,
+  "lcp_ms": 5287.6565,
+  "cls": 0,
+  "tbt_ms": 162,
+  "universidade": "Universidade Federal de Goiás",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

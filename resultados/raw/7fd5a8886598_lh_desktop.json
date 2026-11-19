@@ -1,0 +1,31 @@
+{
+  "url": "https://inovacao.ufrpe.br/sobre",
+  "modo": "desktop",
+  "coletado_em": "2026-11-16T15:05:27",
+  "execucoes": [
+    {
+      "performance": 92,
+      "acessibilidade": 82,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 1324.308,
+      "cls": 3.564546640092187e-05,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.28
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.28,
+  "performance": 92,
+  "acessibilidade": 82,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 1324.308,
+  "cls": 3.564546640092187e-05,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal Rural de Pernambuco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

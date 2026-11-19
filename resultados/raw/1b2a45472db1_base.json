@@ -1,0 +1,22 @@
+{
+  "url": "https://www.ufrb.edu.br/ppgci/coordenacao-de-criacao-e-inovacao-cinova/2-uncategorised/705-programa-de-computador",
+  "coletado_em": "2026-11-16T14:44:12",
+  "tempos_s": {
+    "seguranca": 45.05,
+    "total_base": 45.05
+  },
+  "seguranca": {
+    "url_final": null,
+    "https_final": false,
+    "http_redireciona_https": null,
+    "cert_valido": false,
+    "cert_expira_em": null,
+    "cert_erro": "TimeoutError: timed out",
+    "erro_requisicao": "ConnectTimeout: HTTPSConnectionPool(host='www.ufrb.edu.br', port=443): Max retries exceeded with url: /ppgci/coordenacao-de-criacao-e-inovacao-cinova/2-uncategorised/705-programa-de-computador (Caused"
+  },
+  "erro": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.ufrb.edu.br/ppgci/coordenacao-de-criacao-e-inovacao-cinova/2-uncategorised/705-programa-de-computador\", waiting until \"domcontentloaded\"\n [zones.py:58 run_async]",
+  "universidade": "Universidade Federal do Recôncavo da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

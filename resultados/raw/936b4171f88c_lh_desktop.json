@@ -1,0 +1,53 @@
+{
+  "url": "https://portalpadrao.ufma.br/ageufma/inovacao",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T03:59:59",
+  "execucoes": [
+    {
+      "performance": 66,
+      "acessibilidade": 84,
+      "boas_praticas": 88,
+      "seo": 77,
+      "lcp_ms": 2613.552000000001,
+      "cls": 0.14464168241392614,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 15.25
+    },
+    {
+      "performance": 67,
+      "acessibilidade": 84,
+      "boas_praticas": 88,
+      "seo": 77,
+      "lcp_ms": 2529.7915000000003,
+      "cls": 0.14462512569640862,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 15.18
+    },
+    {
+      "performance": 67,
+      "acessibilidade": 84,
+      "boas_praticas": 88,
+      "seo": 77,
+      "lcp_ms": 2624.614999999999,
+      "cls": 0.14464989415647958,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 16.68
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 47.11,
+  "performance": 67,
+  "acessibilidade": 84,
+  "boas_praticas": 88,
+  "seo": 77,
+  "lcp_ms": 2613.552000000001,
+  "cls": 0.14464168241392614,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Maranhão",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

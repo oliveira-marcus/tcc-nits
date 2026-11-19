@@ -1,0 +1,38 @@
+{
+  "url": "https://sind.ufpa.br/propriedade-intelectual/",
+  "coletado_em": "2026-11-13T05:40:47",
+  "tempos_s": {
+    "seguranca": 3.38,
+    "carregamento": 3.77,
+    "axe": 0.17,
+    "links": 3.32,
+    "total_base": 10.64
+  },
+  "seguranca": {
+    "url_final": "https://sind.ufpa.br/propriedade-intelectual/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-13",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 23,
+  "links": {
+    "links_unicos": 19,
+    "links_testados": 19,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal do Pará",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

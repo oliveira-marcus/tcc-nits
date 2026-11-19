@@ -1,0 +1,116 @@
+{
+  "url": "https://ain.ufscar.br/equipe/",
+  "coletado_em": "2026-11-15T17:57:40",
+  "tempos_s": {
+    "seguranca": 0.58,
+    "carregamento": 2.37,
+    "axe": 0.44,
+    "links": 2.37,
+    "total_base": 5.76
+  },
+  "seguranca": {
+    "url_final": "https://ain.ufscar.br/equipe/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-25",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 33
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 49
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 15,
+  "links": {
+    "links_unicos": 46,
+    "links_testados": 46,
+    "links_quebrados": 9,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.linkedin.com/in/daniel-braatz-49738925/",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/patricia-villar-martins-a3039826/",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/jnacesar/",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/mariana-boin-menossi-minozzi-549613102/",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/hamilton-sousa/",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/natalia-bachiega-magalhaes?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/isadora-ferraz-081972225/",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/ana-laura-astolfo-heidorn-111b402b5/",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/sheila-ghirello-3bb1591b5?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "status": 999,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de São Carlos",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

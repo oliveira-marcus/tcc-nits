@@ -1,0 +1,53 @@
+{
+  "url": "https://ufcinova.ufc.br/pt",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T03:51:12",
+  "execucoes": [
+    {
+      "performance": 94,
+      "acessibilidade": 87,
+      "boas_praticas": 92,
+      "seo": 100,
+      "lcp_ms": 1223.094,
+      "cls": 0.09559548824227007,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 15.16
+    },
+    {
+      "performance": 86,
+      "acessibilidade": 87,
+      "boas_praticas": 92,
+      "seo": 100,
+      "lcp_ms": 1167.3139999999999,
+      "cls": 0.2268671183492544,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 15.04
+    },
+    {
+      "performance": 93,
+      "acessibilidade": 87,
+      "boas_praticas": 92,
+      "seo": 100,
+      "lcp_ms": 1222.417,
+      "cls": 0.10793263479258684,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 15.02
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 45.22,
+  "performance": 93,
+  "acessibilidade": 87,
+  "boas_praticas": 92,
+  "seo": 100,
+  "lcp_ms": 1222.417,
+  "cls": 0.10793263479258684,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Ceará",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufrgs.br/sedetec/contato/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:52:19",
+  "execucoes": [
+    {
+      "performance": 94,
+      "acessibilidade": 80,
+      "boas_praticas": 100,
+      "seo": 85,
+      "lcp_ms": 1234.7395000000004,
+      "cls": 0.003926941912049336,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.61
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.61,
+  "performance": 94,
+  "acessibilidade": 80,
+  "boas_praticas": 100,
+  "seo": 85,
+  "lcp_ms": 1234.7395000000004,
+  "cls": 0.003926941912049336,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Rio Grande do Sul",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/solicitacao-registro-de-software/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:57:38",
+  "execucoes": [
+    {
+      "performance": 67,
+      "acessibilidade": 82,
+      "boas_praticas": 88,
+      "seo": 69,
+      "lcp_ms": 1882.0700000000002,
+      "cls": 0.32914426856833573,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.64
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.64,
+  "performance": 67,
+  "acessibilidade": 82,
+  "boas_praticas": 88,
+  "seo": 69,
+  "lcp_ms": 1882.0700000000002,
+  "cls": 0.32914426856833573,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Mato Grosso do Sul",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

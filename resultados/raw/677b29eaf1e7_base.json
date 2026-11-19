@@ -1,0 +1,222 @@
+{
+  "url": "https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/",
+  "coletado_em": "2026-11-13T08:50:31",
+  "tempos_s": {
+    "seguranca": 2.53,
+    "carregamento": 3.59,
+    "axe": 0.72,
+    "links": 31.47,
+    "total_base": 38.31
+  },
+  "seguranca": {
+    "url_final": "https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-03-22",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-required-children",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "Certain ARIA roles must contain particular children",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 1
+    },
+    {
+      "regra": "frame-title",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Frames must have an accessible name",
+      "elementos": 1
+    },
+    {
+      "regra": "link-in-text-block",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.1"
+      ],
+      "nivel": "A",
+      "descricao": "Links must be distinguishable without relying on color",
+      "elementos": 4
+    },
+    {
+      "regra": "listitem",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "<li> elements must be contained in a <ul> or <ol>",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 29,
+  "links": {
+    "links_unicos": 45,
+    "links_testados": 45,
+    "links_quebrados": 23,
+    "detalhe_quebrados": [
+      {
+        "link": "https://pt-br.facebook.com/sedetecufrgs",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/sedetec-ufrgs-17843110b?trk=hp-identity-name",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/comunicacao-institucional/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/bolsas-iniciacao-empreendedora-ufrgs-2026/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/edital-para-cooperacao-institucional/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/finova/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/maratona-de-empreendedorismo-ufrgs-2026/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/techtransfer/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/transformatec-2026-1/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/startups/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/legislacao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/category/noticia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/chamadas-publicas/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/wp-content/uploads/2026/10/SEDETEC-1-1.png",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/author/admin/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.ufrgs.br%2Fsedetec%2Fsedetec-lanca-sistema-para-propriedade-intelectual%2F&t=SEDETEC%20lan%C3%A7a%20sistema%20para%20gest%C3%A3o%20de%20Propriedade%20Intelectual%20da%20UFRGS",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/&title=SEDETEC%20lan%C3%A7a%20sistema%20para%20gest%C3%A3o%20de%20Propriedade%20Intelectual%20da%20UFRGS&summary=Parceria%20entre%20SEDETEC%2C%20PROPLAN%20e%20CPD%20viabiliza%20o%20desenvolvimento%20de%20um%20sistema%20de%20Propriedade%20Intelectual%20pr%C3%B3prio%20da%20Universidade%C2%A0%0D%0A%0D%0ANa%20segunda-feira%2C%2026%20de%20outubro%20de%202026%2C%20foi%20marcado%20um%20importante%20avan%C3%A7o%20no%20fortalecimento%20da%20cultura%20de%20inova%C3%A7%C3%A3o%20e%20de%20t",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/sedetec-participa-do-ii-encontro-tecnico-juridico-de-educacao-e-cti/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/sedetec-contribui-com-propostas-de-pi-e-governanca-nos-debates-sobre-diretrizes-de-ia-generativa-na-ufrgs/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/sedetec-disponibiliza-faq-atualizado/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufrgs.br/sedetec/old/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.facebook.com/SEDETEC.UFRGS",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/in/sedetec-ufrgs/",
+        "status": 999,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Rio Grande do Sul",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

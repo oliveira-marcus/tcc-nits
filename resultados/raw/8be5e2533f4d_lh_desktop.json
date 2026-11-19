@@ -1,0 +1,53 @@
+{
+  "url": "https://ufr.edu.br/sie/marco-legal-de-ciencia-e-tecnologia/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T03:07:12",
+  "execucoes": [
+    {
+      "performance": 100,
+      "acessibilidade": 93,
+      "boas_praticas": 96,
+      "seo": 42,
+      "lcp_ms": 304.855,
+      "cls": 0,
+      "tbt_ms": 44,
+      "versao": "13.6.0",
+      "tempo_s": 11.21
+    },
+    {
+      "performance": 100,
+      "acessibilidade": 93,
+      "boas_praticas": 96,
+      "seo": 42,
+      "lcp_ms": 294.111,
+      "cls": 0,
+      "tbt_ms": 20,
+      "versao": "13.6.0",
+      "tempo_s": 11.2
+    },
+    {
+      "performance": 90,
+      "acessibilidade": 87,
+      "boas_praticas": 69,
+      "seo": 83,
+      "lcp_ms": 1891.9435000000003,
+      "cls": 0.031746156639008795,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.22
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 34.63,
+  "performance": 100,
+  "acessibilidade": 93,
+  "boas_praticas": 96,
+  "seo": 42,
+  "lcp_ms": 304.855,
+  "cls": 0,
+  "tbt_ms": 20,
+  "universidade": "Universidade Federal de Rondonópolis",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

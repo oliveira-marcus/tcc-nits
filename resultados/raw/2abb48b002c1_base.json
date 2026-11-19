@@ -1,0 +1,218 @@
+{
+  "url": "https://ufrr.br/nit/propriedade-intelectual-2/",
+  "coletado_em": "2026-11-13T05:56:05",
+  "tempos_s": {
+    "seguranca": 1.46,
+    "carregamento": 2.62,
+    "axe": 0.18,
+    "links": 10.01,
+    "total_base": 14.27
+  },
+  "seguranca": {
+    "url_final": "https://ufrr.br/nit/propriedade-intelectual-2/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": false,
+    "cert_expira_em": null,
+    "cert_erro": "SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)",
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-hidden-focus",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "ARIA hidden element must not be focusable or contain focusable elements",
+      "elementos": 1
+    },
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 6
+    }
+  ],
+  "axe_incompletos": 0,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 32,
+    "links_testados": 32,
+    "links_quebrados": 25,
+    "detalhe_quebrados": [
+      {
+        "link": "https://ufrr.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://antigo.ufrr.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://ufrr.br/fale-conosco/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/wp-login.php",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/o-nucleo-de-inovacao-tecnologica-nit/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/missao-e-visao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/propriedade-intelectual-2/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/nit-identidade-visual/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/criatividade-e-inovacao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/estrutura-organizacional/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/transferencia-de-tecnologia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/propriedade-intelectual/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/empreendedorismo-tecnologico-e-incubadoras/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/como-registrar/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/registro-de-desenho-industrial/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/registro-de-marca/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/registro-de-patente/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/registro-de-programa-de-computador/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/localizacao/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/contatos/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://ufrr.br/nit/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fufrr.br%2Fnit%2Fpropriedade-intelectual-2%2F&t=O%20que%20%C3%A9%20Propriedade%20Intelectual%3F",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.linkedin.com/shareArticle?mini=true&title=O%20que%20%C3%A9%20Propriedade%20Intelectual%3F&url=https%3A%2F%2Fufrr.br%2Fnit%2Fpropriedade-intelectual-2%2F",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.flaticon.com/br/",
+        "status": 403,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Roraima",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

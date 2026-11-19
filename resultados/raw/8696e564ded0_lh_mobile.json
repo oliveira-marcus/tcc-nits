@@ -1,0 +1,31 @@
+{
+  "url": "https://ufal.br/contato",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:11:09",
+  "execucoes": [
+    {
+      "performance": 68,
+      "acessibilidade": 100,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 6297.642000000001,
+      "cls": 0,
+      "tbt_ms": 83,
+      "versao": "13.6.0",
+      "tempo_s": 12.55
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.55,
+  "performance": 68,
+  "acessibilidade": 100,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 6297.642000000001,
+  "cls": 0,
+  "tbt_ms": 83,
+  "universidade": "Universidade Federal de Alagoas",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

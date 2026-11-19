@@ -1,0 +1,53 @@
+{
+  "url": "https://protec.ufam.edu.br/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:54:52",
+  "execucoes": [
+    {
+      "performance": 63,
+      "acessibilidade": 78,
+      "boas_praticas": 65,
+      "seo": 92,
+      "lcp_ms": 24294.372999999996,
+      "cls": 0,
+      "tbt_ms": 16,
+      "versao": "13.6.0",
+      "tempo_s": 12.86
+    },
+    {
+      "performance": 66,
+      "acessibilidade": 78,
+      "boas_praticas": 65,
+      "seo": 92,
+      "lcp_ms": 23869.50850000001,
+      "cls": 0.005790878726715347,
+      "tbt_ms": 14,
+      "versao": "13.6.0",
+      "tempo_s": 13.32
+    },
+    {
+      "performance": 64,
+      "acessibilidade": 78,
+      "boas_praticas": 65,
+      "seo": 92,
+      "lcp_ms": 23493.490000000016,
+      "cls": 0,
+      "tbt_ms": 16.5,
+      "versao": "13.6.0",
+      "tempo_s": 12.81
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 38.99,
+  "performance": 64,
+  "acessibilidade": 78,
+  "boas_praticas": 65,
+  "seo": 92,
+  "lcp_ms": 23869.50850000001,
+  "cls": 0,
+  "tbt_ms": 16,
+  "universidade": "Universidade Federal do Amazonas",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

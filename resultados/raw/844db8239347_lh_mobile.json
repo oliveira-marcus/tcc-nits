@@ -1,0 +1,31 @@
+{
+  "url": "https://inovacao.ufes.br/contato/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T06:09:01",
+  "execucoes": [
+    {
+      "performance": 74,
+      "acessibilidade": 96,
+      "boas_praticas": 69,
+      "seo": 85,
+      "lcp_ms": 6531.5109999999995,
+      "cls": 0,
+      "tbt_ms": 9,
+      "versao": "13.6.0",
+      "tempo_s": 15.43
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 15.43,
+  "performance": 74,
+  "acessibilidade": 96,
+  "boas_praticas": 69,
+  "seo": 85,
+  "lcp_ms": 6531.5109999999995,
+  "cls": 0,
+  "tbt_ms": 9,
+  "universidade": "Universidade Federal do Espírito Santo",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

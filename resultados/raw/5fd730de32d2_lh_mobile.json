@@ -1,0 +1,31 @@
+{
+  "url": "https://ufsb.edu.br/nit/vitrine-tecnologica",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:47:44",
+  "execucoes": [
+    {
+      "performance": 87,
+      "acessibilidade": 79,
+      "boas_praticas": 92,
+      "seo": 91,
+      "lcp_ms": 2825.1489999999994,
+      "cls": 0,
+      "tbt_ms": 64.5,
+      "versao": "13.6.0",
+      "tempo_s": 15.1
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 15.1,
+  "performance": 87,
+  "acessibilidade": 79,
+  "boas_praticas": 92,
+  "seo": 91,
+  "lcp_ms": 2825.1489999999994,
+  "cls": 0,
+  "tbt_ms": 64.5,
+  "universidade": "Universidade Federal do Sul da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

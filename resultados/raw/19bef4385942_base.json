@@ -1,0 +1,123 @@
+{
+  "url": "https://site.unifesp.br/agits/",
+  "coletado_em": "2026-11-13T08:06:37",
+  "tempos_s": {
+    "seguranca": 0.76,
+    "carregamento": 2.73,
+    "axe": 0.6,
+    "links": 11.77,
+    "total_base": 15.86
+  },
+  "seguranca": {
+    "url_final": "https://site.unifesp.br/agits/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-06",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-command-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "ARIA commands must have an accessible name",
+      "elementos": 4
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 10
+    },
+    {
+      "regra": "nested-interactive",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Interactive controls must not be nested",
+      "elementos": 1
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 6
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 29,
+  "links": {
+    "links_unicos": 52,
+    "links_testados": 52,
+    "links_quebrados": 8,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.linkedin.com/in/agits-unifesp-29829a355",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.facebook.com/people/AGITS-Unifesp/61577292527348/",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.unifesp.br/sobre-o-portal-invi",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.unifesp.br/relatar-erro",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://www.facebook.com/Unifespoficial/",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://pt.linkedin.com/school/unifesp/",
+        "status": 999,
+        "quebrado": true
+      },
+      {
+        "link": "https://medium.com/@unifesp",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.unifesp.br/reitoria/proadmin/politica-de-cookies",
+        "status": 503,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de São Paulo",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

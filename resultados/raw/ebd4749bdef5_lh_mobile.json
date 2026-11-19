@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufgd.edu.br/setor/acessoainformacao/fale-conosco",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T02:53:21",
+  "execucoes": [
+    {
+      "performance": 63,
+      "acessibilidade": 84,
+      "boas_praticas": 69,
+      "seo": 83,
+      "lcp_ms": 4460.2821,
+      "cls": 0.01688875088230272,
+      "tbt_ms": 337.0000000000009,
+      "versao": "13.6.0",
+      "tempo_s": 54.33
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 54.33,
+  "performance": 63,
+  "acessibilidade": 84,
+  "boas_praticas": 69,
+  "seo": 83,
+  "lcp_ms": 4460.2821,
+  "cls": 0.01688875088230272,
+  "tbt_ms": 337.0000000000009,
+  "universidade": "Universidade Federal da Grande Dourados",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

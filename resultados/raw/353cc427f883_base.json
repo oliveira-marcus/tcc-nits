@@ -1,0 +1,22 @@
+{
+  "url": "https://www.ufrb.edu.br/ppgci/vitrinetecnologica",
+  "coletado_em": "2026-11-16T14:37:55",
+  "tempos_s": {
+    "seguranca": 45.04,
+    "total_base": 45.04
+  },
+  "seguranca": {
+    "url_final": null,
+    "https_final": false,
+    "http_redireciona_https": null,
+    "cert_valido": false,
+    "cert_expira_em": null,
+    "cert_erro": "TimeoutError: timed out",
+    "erro_requisicao": "ConnectTimeout: HTTPSConnectionPool(host='www.ufrb.edu.br', port=443): Max retries exceeded with url: /ppgci/vitrinetecnologica (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ufrb.edu.br', "
+  },
+  "erro": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.ufrb.edu.br/ppgci/vitrinetecnologica\", waiting until \"domcontentloaded\"\n [zones.py:58 run_async]",
+  "universidade": "Universidade Federal do Recôncavo da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://inovacao.ufrj.br/prestacaodeservicos/documentos/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:25:06",
+  "execucoes": [
+    {
+      "performance": 99,
+      "acessibilidade": 92,
+      "boas_praticas": 100,
+      "seo": 91,
+      "lcp_ms": 1686.049,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.8
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 10.8,
+  "performance": 99,
+  "acessibilidade": 92,
+  "boas_praticas": 100,
+  "seo": 91,
+  "lcp_ms": 1686.049,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

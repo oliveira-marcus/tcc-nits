@@ -1,0 +1,31 @@
+{
+  "url": "https://ufcspa.edu.br/acesso-a-informacao/lei-geral-de-protecao-de-dados-pessoais-lgpd",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T08:38:14",
+  "execucoes": [
+    {
+      "performance": 56,
+      "acessibilidade": 80,
+      "boas_praticas": 88,
+      "seo": 92,
+      "lcp_ms": 10768.876999999999,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 51.24
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 51.24,
+  "performance": 56,
+  "acessibilidade": 80,
+  "boas_praticas": 88,
+  "seo": 92,
+  "lcp_ms": 10768.876999999999,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Ciências da Saúde de Porto Alegre",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://prpi.ufg.br/p/propriedade-intelectual-da-universidade-federal-de-goias",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T02:40:25",
+  "execucoes": [
+    {
+      "performance": 70,
+      "acessibilidade": 87,
+      "boas_praticas": 85,
+      "seo": 92,
+      "lcp_ms": 6000.259999999998,
+      "cls": 0,
+      "tbt_ms": 156,
+      "versao": "13.6.0",
+      "tempo_s": 12.63
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.63,
+  "performance": 70,
+  "acessibilidade": 87,
+  "boas_praticas": 85,
+  "seo": 92,
+  "lcp_ms": 6000.259999999998,
+  "cls": 0,
+  "tbt_ms": 156,
+  "universidade": "Universidade Federal de Goiás",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

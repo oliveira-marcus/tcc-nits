@@ -1,0 +1,31 @@
+{
+  "url": "https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:03:09",
+  "execucoes": [
+    {
+      "performance": 61,
+      "acessibilidade": 93,
+      "boas_praticas": 85,
+      "seo": 77,
+      "lcp_ms": 6447.628,
+      "cls": 0.0116993846775671,
+      "tbt_ms": 104.5,
+      "versao": "13.6.0",
+      "tempo_s": 12.88
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.88,
+  "performance": 61,
+  "acessibilidade": 93,
+  "boas_praticas": 85,
+  "seo": 77,
+  "lcp_ms": 6447.628,
+  "cls": 0.0116993846775671,
+  "tbt_ms": 104.5,
+  "universidade": "Universidade Federal do Maranhão",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

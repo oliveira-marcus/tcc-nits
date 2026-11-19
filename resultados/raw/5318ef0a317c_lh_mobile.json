@@ -1,0 +1,31 @@
+{
+  "url": "http://www.propp.ufu.br/agencia-intelecto/central-de-conteudos/documentos",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:01:18",
+  "execucoes": [
+    {
+      "performance": 57,
+      "acessibilidade": 74,
+      "boas_praticas": 74,
+      "seo": 85,
+      "lcp_ms": 9327.970999999996,
+      "cls": 0,
+      "tbt_ms": 46.5,
+      "versao": "13.6.0",
+      "tempo_s": 11.98
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.98,
+  "performance": 57,
+  "acessibilidade": 74,
+  "boas_praticas": 74,
+  "seo": 85,
+  "lcp_ms": 9327.970999999996,
+  "cls": 0,
+  "tbt_ms": 46.5,
+  "universidade": "Universidade Federal de Uberlândia",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

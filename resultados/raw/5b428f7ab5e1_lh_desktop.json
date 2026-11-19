@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufrgs.br/sedetec/legislacao/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:53:26",
+  "execucoes": [
+    {
+      "performance": 99,
+      "acessibilidade": 83,
+      "boas_praticas": 100,
+      "seo": 85,
+      "lcp_ms": 608.934,
+      "cls": 0.007763588661286708,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.08
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.08,
+  "performance": 99,
+  "acessibilidade": 83,
+  "boas_praticas": 100,
+  "seo": 85,
+  "lcp_ms": 608.934,
+  "cls": 0.007763588661286708,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Rio Grande do Sul",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

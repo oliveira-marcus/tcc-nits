@@ -1,0 +1,31 @@
+{
+  "url": "https://agir.ufrn.br/documentos",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:46:41",
+  "execucoes": [
+    {
+      "performance": 99,
+      "acessibilidade": 65,
+      "boas_praticas": 100,
+      "seo": 92,
+      "lcp_ms": 654.763,
+      "cls": 0.028044346713318243,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.68
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.68,
+  "performance": 99,
+  "acessibilidade": 65,
+  "boas_praticas": 100,
+  "seo": 92,
+  "lcp_ms": 654.763,
+  "cls": 0.028044346713318243,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Rio Grande do Norte",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

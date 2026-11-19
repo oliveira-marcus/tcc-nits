@@ -1,0 +1,96 @@
+{
+  "url": "https://www.unirio.br/propgpi/dit/pasta-institucional/legislacoes-e-normativas",
+  "coletado_em": "2026-11-13T07:31:49",
+  "tempos_s": {
+    "seguranca": 0.19,
+    "carregamento": 1.89,
+    "axe": 0.34,
+    "links": 13.73,
+    "total_base": 16.15
+  },
+  "seguranca": {
+    "url_final": "https://www.unirio.br/propgpi/dit/pasta-institucional/legislacoes-e-normativas",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-23",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-in-text-block",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.1"
+      ],
+      "nivel": "A",
+      "descricao": "Links must be distinguishable without relying on color",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "list",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.3.1"
+      ],
+      "nivel": "A",
+      "descricao": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "elementos": 3
+    },
+    {
+      "regra": "meta-viewport",
+      "impacto": "moderate",
+      "criterios_wcag": [
+        "1.4.4"
+      ],
+      "nivel": "AA",
+      "descricao": "Zooming and scaling must not be disabled",
+      "elementos": 4
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 5
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 25,
+  "links": {
+    "links_unicos": 34,
+    "links_testados": 34,
+    "links_quebrados": 1,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.unirio.br/propgpi/propg/diretoria-de-inovacao-tecnologica-cultural-e-social/resolveuid/3bc6aa826cf54abe8ae952de4f474c7f",
+        "status": 404,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Estado do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

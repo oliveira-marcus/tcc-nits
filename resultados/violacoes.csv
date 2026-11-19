@@ -1,0 +1,882 @@
+﻿universidade,regiao,url,regra,impacto,criterios_wcag,nivel,elementos,descricao
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/prppg/manuais-documentos-de-auxilio,color-contrast,serious,1.4.3,AA,8,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/prppg/manuais-documentos-de-auxilio,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/prppg/manuais-documentos-de-auxilio,target-size,serious,2.5.8,AA,33,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/vitrinetecnologica/?portfolioCats=48,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/vitrinetecnologica/?portfolioCats=48,select-name,critical,4.1.2,A,1,Select element must have an accessible name
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova/programa-da-propriedade-intelectual-da-ufsm,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova/programa-da-propriedade-intelectual-da-ufsm,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova/programa-da-propriedade-intelectual-da-ufsm,target-size,serious,2.5.8,AA,14,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Ouro Preto,Sudeste,https://nite.ufop.br/politica-de-inovacao,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal do Piauí,Nordeste,https://ufpi.br/patentes-nintec,aria-hidden-focus,serious,4.1.2,A,3,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal do Piauí,Nordeste,https://ufpi.br/patentes-nintec,target-size,serious,2.5.8,AA,18,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/servicos/depositar-uma-patente,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/servicos/depositar-uma-patente,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/servicos/depositar-uma-patente,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/servicos/depositar-uma-patente,link-name,serious,2.4.4;4.1.2,A,7,Links must have discernible text
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/servicos/depositar-uma-patente,target-size,serious,2.5.8,AA,4,"All touch targets must be 24px large, or leave sufficient space"
+Universidade da Integração Internacional da Lusofonia Afro-Brasileira,Nordeste,https://nit.unilab.edu.br/documentos/,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/legislacao/,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/legislacao/,color-contrast,serious,1.4.3,AA,19,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/legislacao/,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/,color-contrast,serious,1.4.3,AA,6,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/,link-name,serious,2.4.4;4.1.2,A,490,Links must have discernible text
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/en/inovacao,aria-allowed-attr,critical,4.1.2,A,1,Elements must only use supported ARIA attributes
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/en/inovacao,aria-valid-attr-value,critical,4.1.2,A,1,ARIA attributes must conform to valid values
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/en/inovacao,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/en/inovacao,color-contrast,serious,1.4.3,AA,17,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/en/inovacao,label-content-name-mismatch,serious,2.5.3,A,1,Elements must have their visible text as part of their accessible name
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/en/inovacao,label,critical,4.1.2,A,1,Form elements must have labels
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/en/inovacao,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/en/inovacao,target-size,serious,2.5.8,AA,2,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Pampa,Sul,https://sites.unipampa.edu.br/nit/equipe/,color-contrast,serious,1.4.3,AA,13,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/propriedade-intelectual-da-universidade-federal-de-goias,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/propriedade-intelectual-da-universidade-federal-de-goias,color-contrast,serious,1.4.3,AA,27,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/propriedade-intelectual-da-universidade-federal-de-goias,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/propriedade-intelectual-da-universidade-federal-de-goias,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/propriedade-intelectual-da-universidade-federal-de-goias,listitem,serious,1.3.1,A,4,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal do Piauí,Nordeste,https://ufpi.br/portfolio-de-tecnologias-nintec,aria-hidden-focus,serious,4.1.2,A,3,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal do Piauí,Nordeste,https://ufpi.br/portfolio-de-tecnologias-nintec,target-size,serious,2.5.8,AA,17,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=93&Itemid=296,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=93&Itemid=296,color-contrast,serious,1.4.3,AA,6,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=93&Itemid=296,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=93&Itemid=296,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=93&Itemid=296,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=93&Itemid=296,target-size,serious,2.5.8,AA,9,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/propriedade-intelectual/bases-de-patente,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/propriedade-intelectual/bases-de-patente,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/propriedade-intelectual/bases-de-patente,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/propriedade-intelectual/bases-de-patente,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/propriedade-intelectual/bases-de-patente,target-size,serious,2.5.8,AA,14,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Itajubá,Sudeste,https://prpi.unifei.edu.br/normas-diretoria-pesquisa/,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Itajubá,Sudeste,https://prpi.unifei.edu.br/normas-diretoria-pesquisa/,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Itajubá,Sudeste,https://prpi.unifei.edu.br/normas-diretoria-pesquisa/,nested-interactive,serious,4.1.2,A,6,Interactive controls must not be nested
+Universidade Federal de Itajubá,Sudeste,https://prpi.unifei.edu.br/equipe/,link-name,serious,2.4.4;4.1.2,A,41,Links must have discernible text
+Universidade Federal de Itajubá,Sudeste,https://prpi.unifei.edu.br/equipe/,nested-interactive,serious,4.1.2,A,6,Interactive controls must not be nested
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/formularios.html,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/formularios.html,color-contrast,serious,1.4.3,AA,23,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/formularios.html,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/formularios.html,target-size,serious,2.5.8,AA,22,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Mato Grosso,Centro-Oeste,https://www.ufmt.br/unidade/eit/pagina/formularios/10844,color-contrast,serious,1.4.3,AA,15,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Mato Grosso,Centro-Oeste,https://www.ufmt.br/unidade/eit/pagina/formularios/10844,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/,color-contrast,serious,1.4.3,AA,14,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/,frame-title,serious,4.1.2,A,2,Frames must have an accessible name
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/,link-name,serious,2.4.4;4.1.2,A,7,Links must have discernible text
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/,target-size,serious,2.5.8,AA,32,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Uberlândia,Sudeste,https://propp.ufu.br/fale-conosco,aria-roles,critical,4.1.2,A,1,ARIA roles used must conform to valid values
+Universidade Federal de Uberlândia,Sudeste,https://propp.ufu.br/fale-conosco,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Uberlândia,Sudeste,https://propp.ufu.br/fale-conosco,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal de Uberlândia,Sudeste,https://propp.ufu.br/fale-conosco,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal do Pampa,Sul,https://sites.unipampa.edu.br/nit/vitrine/,color-contrast,serious,1.4.3,AA,13,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Pampa,Sul,https://sites.unipampa.edu.br/nit/vitrine/,link-name,serious,2.4.4;4.1.2,A,9,Links must have discernible text
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/copy_of_propriedade-intelectual,color-contrast,serious,1.4.3,AA,10,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/copy_of_propriedade-intelectual,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/copy_of_propriedade-intelectual,target-size,serious,2.5.8,AA,33,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal Fluminense,Sudeste,https://agir.uff.br/contatos/,label,critical,4.1.2,A,1,Form elements must have labels
+Universidade Federal Fluminense,Sudeste,https://agir.uff.br/contatos/,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal Fluminense,Sudeste,https://agir.uff.br/contatos/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/documentos-e-formul%C3%A1rios.html,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/documentos-e-formul%C3%A1rios.html,color-contrast,serious,1.4.3,AA,4,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/documentos-e-formul%C3%A1rios.html,image-alt,critical,1.1.1,A,4,Images must have alternative text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/documentos-e-formul%C3%A1rios.html,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/documentos-e-formul%C3%A1rios.html,link-name,serious,2.4.4;4.1.2,A,13,Links must have discernible text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/documentos-e-formul%C3%A1rios.html,list,serious,1.3.1,A,10,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/documentos-e-formul%C3%A1rios.html,target-size,serious,2.5.8,AA,5,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/programa-de-computador.html,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/programa-de-computador.html,color-contrast,serious,1.4.3,AA,4,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/programa-de-computador.html,image-alt,critical,1.1.1,A,4,Images must have alternative text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/programa-de-computador.html,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/programa-de-computador.html,link-name,serious,2.4.4;4.1.2,A,8,Links must have discernible text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/programa-de-computador.html,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/institucional/politica-de-inovacao/,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/institucional/politica-de-inovacao/,image-alt,critical,1.1.1,A,3,Images must have alternative text
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/institucional/politica-de-inovacao/,link-name,serious,2.4.4;4.1.2,A,9,Links must have discernible text
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/institucional/politica-de-inovacao/,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal Rural do Semi-Árido,Nordeste,https://vitrine.ufersa.edu.br/programas-de-computador/cdapi-uma-ferramenta-para-auxiliar-na-criacao-de-documentos-clinicos/,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural do Semi-Árido,Nordeste,https://vitrine.ufersa.edu.br/programas-de-computador/cdapi-uma-ferramenta-para-auxiliar-na-criacao-de-documentos-clinicos/,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal do Recôncavo da Bahia,Nordeste,https://www.ufrb.edu.br/ppgci/coordenacao-de-criacao-e-inovacao-cinova,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Recôncavo da Bahia,Nordeste,https://www.ufrb.edu.br/ppgci/coordenacao-de-criacao-e-inovacao-cinova,color-contrast,serious,1.4.3,AA,33,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Recôncavo da Bahia,Nordeste,https://www.ufrb.edu.br/ppgci/coordenacao-de-criacao-e-inovacao-cinova,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal do Recôncavo da Bahia,Nordeste,https://www.ufrb.edu.br/ppgci/coordenacao-de-criacao-e-inovacao-cinova,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/setores/protecao-do-conhecimento/,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/setores/protecao-do-conhecimento/,image-alt,critical,1.1.1,A,3,Images must have alternative text
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/setores/protecao-do-conhecimento/,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/setores/protecao-do-conhecimento/,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Oeste do Pará,Norte,https://ait.ufopa.edu.br/,aria-input-field-name,serious,4.1.2,A,1,ARIA input fields must have an accessible name
+Universidade Federal do Oeste do Pará,Norte,https://ait.ufopa.edu.br/,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal do Oeste do Pará,Norte,https://ait.ufopa.edu.br/,link-name,serious,2.4.4;4.1.2,A,7,Links must have discernible text
+Universidade Federal do Delta do Parnaíba,Nordeste,https://ufdpar.edu.br/propopi,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal do Delta do Parnaíba,Nordeste,https://ufdpar.edu.br/propopi,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal do Delta do Parnaíba,Nordeste,https://ufdpar.edu.br/propopi,target-size,serious,2.5.8,AA,7,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Pelotas,Sul,https://wp.ufpel.edu.br/epitte/propriedade-intelectual/deposito-de-patentes-e-registro-de-marcas-e-programas-de-computador/normas-reguladoras/,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de São Paulo,Sudeste,https://site.unifesp.br/agits/,aria-command-name,serious,4.1.2,A,4,ARIA commands must have an accessible name
+Universidade Federal de São Paulo,Sudeste,https://site.unifesp.br/agits/,link-name,serious,2.4.4;4.1.2,A,10,Links must have discernible text
+Universidade Federal de São Paulo,Sudeste,https://site.unifesp.br/agits/,nested-interactive,serious,4.1.2,A,1,Interactive controls must not be nested
+Universidade Federal de São Paulo,Sudeste,https://site.unifesp.br/agits/,target-size,serious,2.5.8,AA,6,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Ceará,Nordeste,https://selinka.ufc.br/vitrines/laboratorios,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal do Ceará,Nordeste,https://selinka.ufc.br/vitrines/laboratorios,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Ceará,Nordeste,https://selinka.ufc.br/vitrines/laboratorios,select-name,critical,4.1.2,A,1,Select element must have an accessible name
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/legislacao-transparencia/,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/legislacao-transparencia/,color-contrast,serious,1.4.3,AA,10,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/legislacao-transparencia/,link-name,serious,2.4.4;4.1.2,A,7,Links must have discernible text
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/legislacao-transparencia/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/legislacao-transparencia/,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/,listitem,serious,1.3.1,A,1,<li> elements must be contained in a <ul> or <ol>
+Universidade da Integração Internacional da Lusofonia Afro-Brasileira,Nordeste,https://nit.unilab.edu.br/equipe/,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal do Ceará,Nordeste,https://ufcinova.ufc.br/pt,aria-required-parent,critical,1.3.1,A,5,Certain ARIA roles must be contained by particular parents
+Universidade Federal do Ceará,Nordeste,https://ufcinova.ufc.br/pt,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal do Ceará,Nordeste,https://ufcinova.ufc.br/pt,list,serious,1.3.1,A,1,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Federal Fluminense,Sudeste,https://agir.uff.br/,color-contrast,serious,1.4.3,AA,4,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Fluminense,Sudeste,https://agir.uff.br/,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal Fluminense,Sudeste,https://agir.uff.br/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal Fluminense,Sudeste,https://agir.uff.br/,nested-interactive,serious,4.1.2,A,1,Interactive controls must not be nested
+Universidade Federal Fluminense,Sudeste,https://agir.uff.br/,target-size,serious,2.5.8,AA,10,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova/equipe,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova/equipe,link-in-text-block,serious,1.4.1,A,2,Links must be distinguishable without relying on color
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova/equipe,target-size,serious,2.5.8,AA,14,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/resolucoes/,color-contrast,serious,1.4.3,AA,22,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/resolucoes/,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/resolucoes/,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/resolucoes/,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/resolucoes/,listitem,serious,1.3.1,A,4,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/resolucoes/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal Rural do Semi-Árido,Nordeste,https://vitrine.ufersa.edu.br/,color-contrast,serious,1.4.3,AA,9,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural do Semi-Árido,Nordeste,https://vitrine.ufersa.edu.br/,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/contato/,aria-allowed-attr,critical,4.1.2,A,1,Elements must only use supported ARIA attributes
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/contato/,label-content-name-mismatch,serious,2.5.3,A,3,Elements must have their visible text as part of their accessible name
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/contato/,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/contato/,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/propriedade-intelectual-2/,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/propriedade-intelectual-2/,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/propriedade-intelectual-2/,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal de Mato Grosso,Centro-Oeste,https://www.ufmt.br/unidade/eit/pagina/portfolio-tecnologico/10079,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=133&Itemid=324,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=133&Itemid=324,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=133&Itemid=324,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=133&Itemid=324,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=133&Itemid=324,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=133&Itemid=324,target-size,serious,2.5.8,AA,9,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/quem_somos.php,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/quem_somos.php,image-alt,critical,1.1.1,A,11,Images must have alternative text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/quem_somos.php,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/quem_somos.php,target-size,serious,2.5.8,AA,21,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/equipe.html,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/equipe.html,color-contrast,serious,1.4.3,AA,44,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/equipe.html,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/equipe.html,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/equipe.html,target-size,serious,2.5.8,AA,22,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/46774-legislacao,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/46774-legislacao,color-contrast,serious,1.4.3,AA,10,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/46774-legislacao,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/46774-legislacao,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/46774-legislacao,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de São Paulo,Sudeste,https://site.unifesp.br/agits/a-agencia/equipe,definition-list,serious,1.3.1,A,1,"<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements"
+Universidade Federal de São Paulo,Sudeste,https://site.unifesp.br/agits/a-agencia/equipe,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal do Triângulo Mineiro,Sudeste,https://aguin.uftm.edu.br/,aria-prohibited-attr,serious,4.1.2,A,8,Elements must only use permitted ARIA attributes
+Universidade Federal do Triângulo Mineiro,Sudeste,https://aguin.uftm.edu.br/,color-contrast,serious,1.4.3,AA,6,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Ceará,Nordeste,https://ufcinova.ufc.br/pt/biblioteca/legislacao,aria-required-parent,critical,1.3.1,A,5,Certain ARIA roles must be contained by particular parents
+Universidade Federal do Ceará,Nordeste,https://ufcinova.ufc.br/pt/biblioteca/legislacao,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal do Ceará,Nordeste,https://ufcinova.ufc.br/pt/biblioteca/legislacao,list,serious,1.3.1,A,1,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/portf%C3%B3lio-de-patentes-e-software.html,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/portf%C3%B3lio-de-patentes-e-software.html,color-contrast,serious,1.4.3,AA,34,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/portf%C3%B3lio-de-patentes-e-software.html,image-alt,critical,1.1.1,A,4,Images must have alternative text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/portf%C3%B3lio-de-patentes-e-software.html,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/portf%C3%B3lio-de-patentes-e-software.html,link-name,serious,2.4.4;4.1.2,A,9,Links must have discernible text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/portf%C3%B3lio-de-patentes-e-software.html,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/equipe/,color-contrast,serious,1.4.3,AA,33,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/equipe/,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/equipe/,link-name,serious,2.4.4;4.1.2,A,49,Links must have discernible text
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/vitrine/,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/vitrine/,color-contrast,serious,1.4.3,AA,10,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/vitrine/,image-alt,critical,1.1.1,A,40,Images must have alternative text
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/vitrine/,link-name,serious,2.4.4;4.1.2,A,45,Links must have discernible text
+Universidade Federal de Jataí,Centro-Oeste,https://prpi.ufj.edu.br/equipe-prpi/,aria-hidden-focus,serious,4.1.2,A,3,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Jataí,Centro-Oeste,https://prpi.ufj.edu.br/equipe-prpi/,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/ppgd/normas-e-formularios,aria-allowed-attr,critical,4.1.2,A,1,Elements must only use supported ARIA attributes
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/ppgd/normas-e-formularios,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/ppgd/normas-e-formularios,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/ppgd/normas-e-formularios,color-contrast,serious,1.4.3,AA,18,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/ppgd/normas-e-formularios,label,critical,4.1.2,A,1,Form elements must have labels
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/ppgd/normas-e-formularios,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/ppgd/normas-e-formularios,target-size,serious,2.5.8,AA,4,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal da Grande Dourados,Centro-Oeste,https://portal.ufgd.edu.br/setor/nipi/ofertas-patentes,aria-valid-attr-value,critical,4.1.2,A,1,ARIA attributes must conform to valid values
+Universidade Federal da Grande Dourados,Centro-Oeste,https://portal.ufgd.edu.br/setor/nipi/ofertas-patentes,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal da Grande Dourados,Centro-Oeste,https://portal.ufgd.edu.br/setor/nipi/ofertas-patentes,color-contrast,serious,1.4.3,AA,47,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Grande Dourados,Centro-Oeste,https://portal.ufgd.edu.br/setor/nipi/ofertas-patentes,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal da Grande Dourados,Centro-Oeste,https://portal.ufgd.edu.br/setor/nipi/ofertas-patentes,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal da Grande Dourados,Centro-Oeste,https://portal.ufgd.edu.br/setor/nipi/ofertas-patentes,listitem,serious,1.3.1,A,3,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal da Grande Dourados,Centro-Oeste,https://portal.ufgd.edu.br/setor/nipi/ofertas-patentes,target-size,serious,2.5.8,AA,9,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Ceará,Nordeste,https://ufcinova.ufc.br/pt/servicos/propriedade-intelectual,aria-required-parent,critical,1.3.1,A,5,Certain ARIA roles must be contained by particular parents
+Universidade Federal do Ceará,Nordeste,https://ufcinova.ufc.br/pt/servicos/propriedade-intelectual,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal do Ceará,Nordeste,https://ufcinova.ufc.br/pt/servicos/propriedade-intelectual,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal do Ceará,Nordeste,https://ufcinova.ufc.br/pt/servicos/propriedade-intelectual,list,serious,1.3.1,A,1,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa,color-contrast,serious,1.4.3,AA,4,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa,label,critical,4.1.2,A,1,Form elements must have labels
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa,link-in-text-block,serious,1.4.1,A,12,Links must be distinguishable without relying on color
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Lavras,Sudeste,https://dintec.ufla.br/index.php/contato/,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade de Brasília,Centro-Oeste,https://cdt.unb.br/pt-br/propriedade-intelectual/patentes,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade de Brasília,Centro-Oeste,https://cdt.unb.br/pt-br/propriedade-intelectual/patentes,target-size,serious,2.5.8,AA,30,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/,image-alt,critical,1.1.1,A,3,Images must have alternative text
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Norte do Tocantins,Norte,https://ufnt.edu.br/inova-in/,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Norte do Tocantins,Norte,https://ufnt.edu.br/inova-in/,color-contrast,serious,1.4.3,AA,23,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Norte do Tocantins,Norte,https://ufnt.edu.br/inova-in/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal do Amapá,Norte,https://www2.unifap.br/nitt/,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Amapá,Norte,https://www2.unifap.br/nitt/,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal do Amapá,Norte,https://www2.unifap.br/nitt/,link-name,serious,2.4.4;4.1.2,A,15,Links must have discernible text
+Universidade Federal do Amapá,Norte,https://www2.unifap.br/nitt/,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal da Grande Dourados,Centro-Oeste,https://www.ufgd.edu.br/setor/nipi/documentos-baixar,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal da Grande Dourados,Centro-Oeste,https://www.ufgd.edu.br/setor/nipi/documentos-baixar,color-contrast,serious,1.4.3,AA,41,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Grande Dourados,Centro-Oeste,https://www.ufgd.edu.br/setor/nipi/documentos-baixar,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal da Grande Dourados,Centro-Oeste,https://www.ufgd.edu.br/setor/nipi/documentos-baixar,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Cariri,Nordeste,https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/pro-reitorias/prpi/inovacao/,color-contrast,serious,1.4.3,AA,26,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Cariri,Nordeste,https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/pro-reitorias/prpi/inovacao/,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal do Cariri,Nordeste,https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/pro-reitorias/prpi/inovacao/,label,critical,4.1.2,A,1,Form elements must have labels
+Universidade Federal do Cariri,Nordeste,https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/pro-reitorias/prpi/inovacao/,list,serious,1.3.1,A,3,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Federal do Cariri,Nordeste,https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/pro-reitorias/prpi/inovacao/,listitem,serious,1.3.1,A,4,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal do Cariri,Nordeste,https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/pro-reitorias/prpi/inovacao/,target-size,serious,2.5.8,AA,4,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Jataí,Centro-Oeste,https://prpi.ufj.edu.br/home/documentos/,aria-hidden-focus,serious,4.1.2,A,3,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Jataí,Centro-Oeste,https://prpi.ufj.edu.br/home/documentos/,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Jataí,Centro-Oeste,https://prpi.ufj.edu.br/home/documentos/,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Vale do São Francisco,Nordeste,https://portais.univasf.edu.br/nit/portfolio-tecnologico/patentes,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal Rural de Pernambuco,Nordeste,https://empreendedorismo.ufrpe.br/sobre,color-contrast,serious,1.4.3,AA,4,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural de Pernambuco,Nordeste,https://empreendedorismo.ufrpe.br/sobre,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal Rural de Pernambuco,Nordeste,https://empreendedorismo.ufrpe.br/sobre,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal Rural de Pernambuco,Nordeste,https://empreendedorismo.ufrpe.br/sobre,link-name,serious,2.4.4;4.1.2,A,7,Links must have discernible text
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/,color-contrast,serious,1.4.3,AA,26,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/,image-alt,critical,1.1.1,A,7,Images must have alternative text
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/nit/propriedade-intelectual,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/nit/propriedade-intelectual,label-content-name-mismatch,serious,2.5.3,A,1,Elements must have their visible text as part of their accessible name
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/nit/propriedade-intelectual,link-in-text-block,serious,1.4.1,A,19,Links must be distinguishable without relying on color
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/nit/propriedade-intelectual,link-name,serious,2.4.4;4.1.2,A,20,Links must have discernible text
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/nit/propriedade-intelectual,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Uberlândia,Sudeste,http://www.propp.ufu.br/procedimento/propriedade-intelectual,aria-roles,critical,4.1.2,A,1,ARIA roles used must conform to valid values
+Universidade Federal de Uberlândia,Sudeste,http://www.propp.ufu.br/procedimento/propriedade-intelectual,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Uberlândia,Sudeste,http://www.propp.ufu.br/procedimento/propriedade-intelectual,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/39890-inovacao,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/39890-inovacao,color-contrast,serious,1.4.3,AA,10,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/39890-inovacao,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/39890-inovacao,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/39890-inovacao,target-size,serious,2.5.8,AA,6,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/projetos-de-pesquisa-desenvolvimento-e-inovacao-e-inovacao-tecnologica-da-universidade-federal-de-goias,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/projetos-de-pesquisa-desenvolvimento-e-inovacao-e-inovacao-tecnologica-da-universidade-federal-de-goias,color-contrast,serious,1.4.3,AA,28,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/projetos-de-pesquisa-desenvolvimento-e-inovacao-e-inovacao-tecnologica-da-universidade-federal-de-goias,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/projetos-de-pesquisa-desenvolvimento-e-inovacao-e-inovacao-tecnologica-da-universidade-federal-de-goias,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/projetos-de-pesquisa-desenvolvimento-e-inovacao-e-inovacao-tecnologica-da-universidade-federal-de-goias,listitem,serious,1.3.1,A,4,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal do Acre,Norte,https://www.ufac.br/site/ufac/inovacao-e-tecnologia,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica,color-contrast,serious,1.4.3,AA,8,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica,target-size,serious,2.5.8,AA,33,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/6096-como-solicitar-seu-pedido-de-patente-de-invencao-e-modelo-de-utilidade,aria-command-name,serious,4.1.2,A,13,ARIA commands must have an accessible name
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/6096-como-solicitar-seu-pedido-de-patente-de-invencao-e-modelo-de-utilidade,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/6096-como-solicitar-seu-pedido-de-patente-de-invencao-e-modelo-de-utilidade,link-in-text-block,serious,1.4.1,A,14,Links must be distinguishable without relying on color
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/6096-como-solicitar-seu-pedido-de-patente-de-invencao-e-modelo-de-utilidade,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/6096-como-solicitar-seu-pedido-de-patente-de-invencao-e-modelo-de-utilidade,target-size,serious,2.5.8,AA,6,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/,link-name,serious,2.4.4;4.1.2,A,7,Links must have discernible text
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/nucleo-de-inovacao-tecnologica-nit-ufpr/,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Alfenas,Sudeste,https://www.unifal-mg.edu.br/i9unifal/propriedade-intelectual/,color-contrast,serious,1.4.3,AA,16,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Alfenas,Sudeste,https://www.unifal-mg.edu.br/i9unifal/propriedade-intelectual/,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/sobre/sobre-a-inova,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/sobre/sobre-a-inova,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/sobre/sobre-a-inova,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/sobre/sobre-a-inova,target-size,serious,2.5.8,AA,14,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Triângulo Mineiro,Sudeste,https://aguin.uftm.edu.br/AGUIN/propriedade-intelectual,color-contrast,serious,1.4.3,AA,9,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio de Janeiro,Sudeste,https://inovacao.ufrj.br/prestacaodeservicos/documentos/,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/agiitec/nit,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/agiitec/nit,label-content-name-mismatch,serious,2.5.3,A,1,Elements must have their visible text as part of their accessible name
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/agiitec/nit,link-in-text-block,serious,1.4.1,A,12,Links must be distinguishable without relying on color
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/agiitec/nit,link-name,serious,2.4.4;4.1.2,A,20,Links must have discernible text
+Universidade Federal de São Paulo,Sudeste,https://site.unifesp.br/agits/documentos,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade de Brasília,Centro-Oeste,https://cdt.unb.br/pt-br,color-contrast,serious,1.4.3,AA,6,Elements must meet minimum color contrast ratio thresholds
+Universidade de Brasília,Centro-Oeste,https://cdt.unb.br/pt-br,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade de Brasília,Centro-Oeste,https://cdt.unb.br/pt-br,target-size,serious,2.5.8,AA,30,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2872,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2872,color-contrast,serious,1.4.3,AA,4,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2872,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2872,image-alt,critical,1.1.1,A,3,Images must have alternative text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2872,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2872,target-size,serious,2.5.8,AA,15,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Amapá,Norte,https://www2.unifap.br/nitt/vitrine-tecnologica/pedidos-de-registro-de-modelo-de-utilidade/,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Uberlândia,Sudeste,http://www.propp.ufu.br/agencia-intelecto/central-de-conteudos/documentos,aria-roles,critical,4.1.2,A,1,ARIA roles used must conform to valid values
+Universidade Federal de Uberlândia,Sudeste,http://www.propp.ufu.br/agencia-intelecto/central-de-conteudos/documentos,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Uberlândia,Sudeste,http://www.propp.ufu.br/agencia-intelecto/central-de-conteudos/documentos,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal de Alfenas,Sudeste,https://www.unifal-mg.edu.br/i9unifal/documentos/,color-contrast,serious,1.4.3,AA,12,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Alfenas,Sudeste,https://www.unifal-mg.edu.br/i9unifal/documentos/,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/documentos,aria-input-field-name,serious,4.1.2,A,1,ARIA input fields must have an accessible name
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/documentos,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/documentos,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/documentos,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/documentos,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/documentos,label,critical,4.1.2,A,1,Form elements must have labels
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/documentos,link-name,serious,2.4.4;4.1.2,A,7,Links must have discernible text
+Universidade Federal do Espírito Santo,Sudeste,https://inovacao.ufes.br/legislacao/,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Sergipe,Nordeste,https://cinttec.ufs.br,aria-command-name,serious,4.1.2,A,13,ARIA commands must have an accessible name
+Universidade Federal de Sergipe,Nordeste,https://cinttec.ufs.br,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Sergipe,Nordeste,https://cinttec.ufs.br,link-in-text-block,serious,1.4.1,A,6,Links must be distinguishable without relying on color
+Universidade Federal de Sergipe,Nordeste,https://cinttec.ufs.br,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova,aria-prohibited-attr,serious,4.1.2,A,5,Elements must only use permitted ARIA attributes
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova,link-name,serious,2.4.4;4.1.2,A,24,Links must have discernible text
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova,target-size,serious,2.5.8,AA,14,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/legislacao/,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/legislacao/,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/legislacao/,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/legislacao/,listitem,serious,1.3.1,A,1,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/fale-conosco,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/fale-conosco,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/fale-conosco,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/fale-conosco,target-size,serious,2.5.8,AA,5,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Mato Grosso,Centro-Oeste,https://www.ufmt.br/unidade/eit/pagina/portfolio-tecnologico/9753,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal de Mato Grosso,Centro-Oeste,https://www.ufmt.br/unidade/eit/pagina/portfolio-tecnologico/9753,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal dos Vales do Jequitinhonha e Mucuri,Sudeste,https://antigo.ufvjm.edu.br/citec/propriedade-intelectual.html,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/programa-de-computador.html,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/programa-de-computador.html,color-contrast,serious,1.4.3,AA,20,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/programa-de-computador.html,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/programa-de-computador.html,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal do Amazonas,Norte,https://protec.ufam.edu.br/programa-de-computador.html,target-size,serious,2.5.8,AA,22,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Uberlândia,Sudeste,https://propp.ufu.br/agencia-intelecto/institucional,aria-roles,critical,4.1.2,A,1,ARIA roles used must conform to valid values
+Universidade Federal de Uberlândia,Sudeste,https://propp.ufu.br/agencia-intelecto/institucional,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Uberlândia,Sudeste,https://propp.ufu.br/agencia-intelecto/institucional,frame-title,serious,4.1.2,A,2,Frames must have an accessible name
+Universidade Federal de Uberlândia,Sudeste,https://propp.ufu.br/agencia-intelecto/institucional,link-name,serious,2.4.4;4.1.2,A,10,Links must have discernible text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/,aria-prohibited-attr,serious,4.1.2,A,1,Elements must only use permitted ARIA attributes
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/,color-contrast,serious,1.4.3,AA,4,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/,link-name,serious,2.4.4;4.1.2,A,19,Links must have discernible text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/,target-size,serious,2.5.8,AA,9,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/vitrine-tecnologica,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/vitrine-tecnologica,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/vitrine-tecnologica,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/vitrine-tecnologica,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/vitrine-tecnologica,target-size,serious,2.5.8,AA,5,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Triângulo Mineiro,Sudeste,https://aguin.uftm.edu.br/AGUIN/portfolio,color-contrast,serious,1.4.3,AA,12,Elements must meet minimum color contrast ratio thresholds
+Universidade de Brasília,Centro-Oeste,https://cdt.unb.br/pt-br/inovacao/vitrine-tec-2,link-name,serious,2.4.4;4.1.2,A,9,Links must have discernible text
+Universidade de Brasília,Centro-Oeste,https://cdt.unb.br/pt-br/inovacao/vitrine-tec-2,target-size,serious,2.5.8,AA,30,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/propriedade-intelectual/portfolio,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/propriedade-intelectual/portfolio,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/propriedade-intelectual/portfolio,label,critical,4.1.2,A,1,Form elements must have labels
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/propriedade-intelectual/portfolio,link-in-text-block,serious,1.4.1,A,3,Links must be distinguishable without relying on color
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/propriedade-intelectual/portfolio,link-name,serious,2.4.4;4.1.2,A,10,Links must have discernible text
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/propriedade-intelectual/portfolio,target-size,serious,2.5.8,AA,14,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Agreste de Pernambuco,Nordeste,https://ufape.edu.br/normas-resolucoes-prec,color-contrast,serious,1.4.3,AA,95,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Agreste de Pernambuco,Nordeste,https://ufape.edu.br/normas-resolucoes-prec,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/,aria-required-parent,critical,1.3.1,A,5,Certain ARIA roles must be contained by particular parents
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/,button-name,critical,4.1.2,A,5,Buttons must have discernible text
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/,label-content-name-mismatch,serious,2.5.3,A,2,Elements must have their visible text as part of their accessible name
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/,link-name,serious,2.4.4;4.1.2,A,10,Links must have discernible text
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/,list,serious,1.3.1,A,1,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/,target-size,serious,2.5.8,AA,5,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Oeste da Bahia,Nordeste,https://ufob.edu.br/a-ufob/faleconosco,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Oeste da Bahia,Nordeste,https://ufob.edu.br/a-ufob/faleconosco,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/,link-in-text-block,serious,1.4.1,A,4,Links must be distinguishable without relying on color
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/,listitem,serious,1.3.1,A,1,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=78&Itemid=284,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=78&Itemid=284,color-contrast,serious,1.4.3,AA,18,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=78&Itemid=284,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=78&Itemid=284,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=78&Itemid=284,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=78&Itemid=284,target-size,serious,2.5.8,AA,9,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/documentos,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/documentos,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/documentos,image-alt,critical,1.1.1,A,11,Images must have alternative text
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/documentos,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/documentos,select-name,critical,4.1.2,A,2,Select element must have an accessible name
+Universidade Federal do Amapá,Norte,https://www2.unifap.br/nitt/coordenadoria-de-propriedade-intelectual/,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Espírito Santo,Sudeste,https://inovacao.ufes.br/vitrine-tecnologica/,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de São Paulo,Sudeste,https://site.unifesp.br/agits/vitrine-tecnologica/tecnologias-ativas,image-alt,critical,1.1.1,A,6,Images must have alternative text
+Universidade Federal de São Paulo,Sudeste,https://site.unifesp.br/agits/vitrine-tecnologica/tecnologias-ativas,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal de São Paulo,Sudeste,https://site.unifesp.br/agits/vitrine-tecnologica/tecnologias-ativas,select-name,critical,4.1.2,A,4,Select element must have an accessible name
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/3965-legislacao-em-pi,aria-command-name,serious,4.1.2,A,13,ARIA commands must have an accessible name
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/3965-legislacao-em-pi,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/3965-legislacao-em-pi,link-in-text-block,serious,1.4.1,A,27,Links must be distinguishable without relying on color
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/3965-legislacao-em-pi,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=74&Itemid=132,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=74&Itemid=132,color-contrast,serious,1.4.3,AA,6,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=74&Itemid=132,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=74&Itemid=132,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=74&Itemid=132,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal Rural da Amazônia,Norte,https://nit.ufra.edu.br/index.php?option=com_content&view=article&id=74&Itemid=132,target-size,serious,2.5.8,AA,9,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Piauí,Nordeste,https://www.ufpi.br/nintec,aria-hidden-focus,serious,4.1.2,A,3,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal do Piauí,Nordeste,https://www.ufpi.br/nintec,target-size,serious,2.5.8,AA,17,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Pampa,Sul,https://sites.unipampa.edu.br/nit/,color-contrast,serious,1.4.3,AA,13,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Pampa,Sul,https://sites.unipampa.edu.br/nit/,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/acesso-a-informacao/lei-geral-de-protecao-de-dados-pessoais-lgpd,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/acesso-a-informacao/lei-geral-de-protecao-de-dados-pessoais-lgpd,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/acesso-a-informacao/lei-geral-de-protecao-de-dados-pessoais-lgpd,label,critical,4.1.2,A,1,Form elements must have labels
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/acesso-a-informacao/lei-geral-de-protecao-de-dados-pessoais-lgpd,link-in-text-block,serious,1.4.1,A,4,Links must be distinguishable without relying on color
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/acesso-a-informacao/lei-geral-de-protecao-de-dados-pessoais-lgpd,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de São Carlos,Sudeste,https://www.inovacao.ufscar.br/pt-br/sobre-nos/relatorios-ain,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de São Carlos,Sudeste,https://www.inovacao.ufscar.br/pt-br/sobre-nos/relatorios-ain,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal de São Carlos,Sudeste,https://www.inovacao.ufscar.br/pt-br/sobre-nos/relatorios-ain,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal do Oeste da Bahia,Nordeste,https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Oeste da Bahia,Nordeste,https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia,link-name,serious,2.4.4;4.1.2,A,9,Links must have discernible text
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/apresentacao/,color-contrast,serious,1.4.3,AA,19,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/apresentacao/,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/apresentacao/,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/apresentacao/,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/apresentacao/,listitem,serious,1.3.1,A,4,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/apresentacao/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/contato/,color-contrast,serious,1.4.3,AA,9,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/contato/,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/contato/,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Minas Gerais,Sudeste,https://www.ctit.ufmg.br/,aria-required-children,critical,1.3.1,A,3,Certain ARIA roles must contain particular children
+Universidade Federal de Minas Gerais,Sudeste,https://www.ctit.ufmg.br/,color-contrast,serious,1.4.3,AA,6,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Minas Gerais,Sudeste,https://www.ctit.ufmg.br/,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/2023/05/09/politica-de-inovacao-e-empreendedorismo-da-ufsc-completa-um-ano/,color-contrast,serious,1.4.3,AA,15,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/2023/05/09/politica-de-inovacao-e-empreendedorismo-da-ufsc-completa-um-ano/,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/2023/05/09/politica-de-inovacao-e-empreendedorismo-da-ufsc-completa-um-ano/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/documentos/,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/documentos/,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal de Roraima,Norte,https://ufrr.br/nit/documentos/,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal Rural de Pernambuco,Nordeste,https://inovacao.ufrpe.br/sobre,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural de Pernambuco,Nordeste,https://inovacao.ufrpe.br/sobre,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal Rural de Pernambuco,Nordeste,https://inovacao.ufrpe.br/sobre,link-name,serious,2.4.4;4.1.2,A,7,Links must have discernible text
+Universidade Federal do Pampa,Sul,https://sites.unipampa.edu.br/nit/documentos/,color-contrast,serious,1.4.3,AA,13,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit/contatos,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit/contatos,meta-viewport,moderate,1.4.4,AA,4,Zooming and scaling must not be disabled
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit/contatos,target-size,serious,2.5.8,AA,5,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/vitrine-tecnologica-da-plataforma-de-propriedade-intelectual-e-transferencia-de-tecnologia,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/vitrine-tecnologica-da-plataforma-de-propriedade-intelectual-e-transferencia-de-tecnologia,color-contrast,serious,1.4.3,AA,27,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/vitrine-tecnologica-da-plataforma-de-propriedade-intelectual-e-transferencia-de-tecnologia,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/vitrine-tecnologica-da-plataforma-de-propriedade-intelectual-e-transferencia-de-tecnologia,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/vitrine-tecnologica-da-plataforma-de-propriedade-intelectual-e-transferencia-de-tecnologia,listitem,serious,1.3.1,A,4,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal do Espírito Santo,Sudeste,https://inovacao.ufes.br/contato/,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Alfenas,Sudeste,https://www.unifal-mg.edu.br/i9unifal/,color-contrast,serious,1.4.3,AA,13,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Alfenas,Sudeste,https://www.unifal-mg.edu.br/i9unifal/,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/,image-alt,critical,1.1.1,A,4,Images must have alternative text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/,target-size,serious,2.5.8,AA,15,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/vitrine-tecnologica,color-contrast,serious,1.4.3,AA,11,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/vitrine-tecnologica,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica/vitrine-tecnologica,target-size,serious,2.5.8,AA,33,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Alfenas,Sudeste,https://www.unifal-mg.edu.br/i9unifal/equipe/,color-contrast,serious,1.4.3,AA,18,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Alfenas,Sudeste,https://www.unifal-mg.edu.br/i9unifal/equipe/,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal do Piauí,Nordeste,https://ufpi.br/formularios-nintec,aria-hidden-focus,serious,4.1.2,A,3,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal do Piauí,Nordeste,https://ufpi.br/formularios-nintec,target-size,serious,2.5.8,AA,52,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Minas Gerais,Sudeste,https://www.ctit.ufmg.br/contato,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Minas Gerais,Sudeste,https://www.ctit.ufmg.br/contato,nested-interactive,serious,4.1.2,A,7,Interactive controls must not be nested
+Universidade Federal do Delta do Parnaíba,Nordeste,https://ufdpar.edu.br/ufdpar/paginas/lei-geral-de-protecao-de-dados-lgpd,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal do Delta do Parnaíba,Nordeste,https://ufdpar.edu.br/ufdpar/paginas/lei-geral-de-protecao-de-dados-lgpd,target-size,serious,2.5.8,AA,7,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/licenciamento-e-cessao/,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/licenciamento-e-cessao/,color-contrast,serious,1.4.3,AA,10,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/licenciamento-e-cessao/,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal de Rondonópolis,Centro-Oeste,https://ufr.edu.br/sie/marco-legal-de-ciencia-e-tecnologia/,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Rondonópolis,Centro-Oeste,https://ufr.edu.br/sie/marco-legal-de-ciencia-e-tecnologia/,label-content-name-mismatch,serious,2.5.3,A,3,Elements must have their visible text as part of their accessible name
+Universidade Federal de Rondonópolis,Centro-Oeste,https://ufr.edu.br/sie/marco-legal-de-ciencia-e-tecnologia/,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal de Rondonópolis,Centro-Oeste,https://ufr.edu.br/sie/marco-legal-de-ciencia-e-tecnologia/,target-size,serious,2.5.8,AA,31,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Maranhão,Nordeste,https://portalpadrao.ufma.br/ageufma/inovacao/propriedade-intelectual-e-transferencia-de-tecnologias/,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Maranhão,Nordeste,https://portalpadrao.ufma.br/ageufma/inovacao/propriedade-intelectual-e-transferencia-de-tecnologias/,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/contato,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/contato,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/contato,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/contato,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/contato,list,serious,1.3.1,A,3,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/contato,select-name,critical,4.1.2,A,3,Select element must have an accessible name
+Universidade Federal Rural do Semi-Árido,Nordeste,https://vitrine.ufersa.edu.br/patentes/,color-contrast,serious,1.4.3,AA,14,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural do Semi-Árido,Nordeste,https://vitrine.ufersa.edu.br/patentes/,link-name,serious,2.4.4;4.1.2,A,14,Links must have discernible text
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/propriedade-intelectual/,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/propriedade-intelectual/,link-name,serious,2.4.4;4.1.2,A,7,Links must have discernible text
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/propriedade-intelectual/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/propriedade-intelectual/,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao,aria-hidden-focus,serious,4.1.2,A,6,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao,image-alt,critical,1.1.1,A,3,Images must have alternative text
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao,link-name,serious,2.4.4;4.1.2,A,13,Links must have discernible text
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/ufv-consolida-protagonismo-na-inovacao-nacional-e-se-destaca-em-novo-ranking-de-patentes-e-softwares-do-inpi/,aria-allowed-attr,critical,4.1.2,A,1,Elements must only use supported ARIA attributes
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/ufv-consolida-protagonismo-na-inovacao-nacional-e-se-destaca-em-novo-ranking-de-patentes-e-softwares-do-inpi/,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/ufv-consolida-protagonismo-na-inovacao-nacional-e-se-destaca-em-novo-ranking-de-patentes-e-softwares-do-inpi/,label-content-name-mismatch,serious,2.5.3,A,3,Elements must have their visible text as part of their accessible name
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/ufv-consolida-protagonismo-na-inovacao-nacional-e-se-destaca-em-novo-ranking-de-patentes-e-softwares-do-inpi/,link-name,serious,2.4.4;4.1.2,A,11,Links must have discernible text
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/ufv-consolida-protagonismo-na-inovacao-nacional-e-se-destaca-em-novo-ranking-de-patentes-e-softwares-do-inpi/,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Piauí,Nordeste,https://ufpi.br/equipe-nintec,aria-hidden-focus,serious,4.1.2,A,3,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal do Piauí,Nordeste,https://ufpi.br/equipe-nintec,target-size,serious,2.5.8,AA,17,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/propriedade-intelectual/,color-contrast,serious,1.4.3,AA,15,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/propriedade-intelectual/,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/propriedade-intelectual/,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal do Rio Grande,Sul,https://proiti.furg.br/vitrine-tecnologica,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal do Rio Grande,Sul,https://proiti.furg.br/vitrine-tecnologica,color-contrast,serious,1.4.3,AA,6,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Maranhão,Nordeste,https://portalpadrao.ufma.br/ageufma/inovacao,button-name,critical,4.1.2,A,5,Buttons must have discernible text
+Universidade Federal do Maranhão,Nordeste,https://portalpadrao.ufma.br/ageufma/inovacao,color-contrast,serious,1.4.3,AA,18,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Maranhão,Nordeste,https://portalpadrao.ufma.br/ageufma/inovacao,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal do Maranhão,Nordeste,https://portalpadrao.ufma.br/ageufma/inovacao,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/,image-alt,critical,1.1.1,A,4,Images must have alternative text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/,link-name,serious,2.4.4;4.1.2,A,8,Links must have discernible text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/,target-size,serious,2.5.8,AA,13,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Campina Grande,Nordeste,https://nitt.ufcg.edu.br/formularios/,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do Maranhão,Nordeste,https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps,color-contrast,serious,1.4.3,AA,22,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Maranhão,Nordeste,https://portalpadrao.ufma.br/ageufma/inovacao/documentos-e-normas-da-cpps,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Itajubá,Sudeste,https://prpi.unifei.edu.br/design-paginas-de-vitrine/,color-contrast,serious,1.4.3,AA,4,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Itajubá,Sudeste,https://prpi.unifei.edu.br/design-paginas-de-vitrine/,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Itajubá,Sudeste,https://prpi.unifei.edu.br/design-paginas-de-vitrine/,nested-interactive,serious,4.1.2,A,6,Interactive controls must not be nested
+Universidade Federal de Campina Grande,Nordeste,https://nitt.ufcg.edu.br/nosso-portfolio/,color-contrast,serious,1.4.3,AA,7,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Campina Grande,Nordeste,https://nitt.ufcg.edu.br/nosso-portfolio/,nested-interactive,serious,4.1.2,A,3,Interactive controls must not be nested
+Universidade Federal de Itajubá,Sudeste,https://prpi.unifei.edu.br/sobre-a-diretoria-de-desenvolvimento-tecnologico-e-inovacao/,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Itajubá,Sudeste,https://prpi.unifei.edu.br/sobre-a-diretoria-de-desenvolvimento-tecnologico-e-inovacao/,nested-interactive,serious,4.1.2,A,6,Interactive controls must not be nested
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/vitrine-tecnologica/,color-contrast,serious,1.4.3,AA,21,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/vitrine-tecnologica/,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/vitrine-tecnologica/,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/vitrine-tecnologica/,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/2024/01/07/programa-de-computador-promove-a-gestao-da-protecao-radiologica-em-hospitais/,color-contrast,serious,1.4.3,AA,13,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/2024/01/07/programa-de-computador-promove-a-gestao-da-protecao-radiologica-em-hospitais/,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/2024/01/07/programa-de-computador-promove-a-gestao-da-protecao-radiologica-em-hospitais/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/contato,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/contato,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Paraíba,Nordeste,https://www.ufpb.br/inova/contato,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/33144-vitrine-tecnologica-da-ufs-muraltech,aria-command-name,serious,4.1.2,A,13,ARIA commands must have an accessible name
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/33144-vitrine-tecnologica-da-ufs-muraltech,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/33144-vitrine-tecnologica-da-ufs-muraltech,link-in-text-block,serious,1.4.1,A,6,Links must be distinguishable without relying on color
+Universidade Federal de Sergipe,Nordeste,http://cinttec.ufs.br/pagina/33144-vitrine-tecnologica-da-ufs-muraltech,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/contatos/,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/contatos/,link-name,serious,2.4.4;4.1.2,A,7,Links must have discernible text
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/contatos/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal do Paraná,Sul,https://ufpr.br/prpi/contatos/,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Lavras,Sudeste,https://dintec.ufla.br/vitrine-tecnologica/,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/portfolio-de-tecnologia/,color-contrast,serious,1.4.3,AA,13,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/portfolio-de-tecnologia/,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/portfolio-de-tecnologia/,link-name,serious,2.4.4;4.1.2,A,15,Links must have discernible text
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/portfolio-de-tecnologia/,listitem,serious,1.3.1,A,9,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/apresentacao/contato-2/,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/apresentacao/contato-2/,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/apresentacao/contato-2/,image-alt,critical,1.1.1,A,3,Images must have alternative text
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/apresentacao/contato-2/,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/apresentacao/contato-2/,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Vale do São Francisco,Nordeste,https://portais.univasf.edu.br/nit,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal do Vale do São Francisco,Nordeste,https://portais.univasf.edu.br/nit,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/portfolio_empresas-filhas_da_ufsj.php,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/portfolio_empresas-filhas_da_ufsj.php,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/portfolio_empresas-filhas_da_ufsj.php,image-alt,critical,1.1.1,A,11,Images must have alternative text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/portfolio_empresas-filhas_da_ufsj.php,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/portfolio_empresas-filhas_da_ufsj.php,target-size,serious,2.5.8,AA,21,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/formularios_eletronicos.php,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/formularios_eletronicos.php,image-alt,critical,1.1.1,A,11,Images must have alternative text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/formularios_eletronicos.php,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/formularios_eletronicos.php,target-size,serious,2.5.8,AA,21,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Rio de Janeiro,Sudeste,https://inovacao.ufrj.br/vitrine/,aria-required-children,critical,1.3.1,A,2,Certain ARIA roles must contain particular children
+Universidade Federal do Rio de Janeiro,Sudeste,https://inovacao.ufrj.br/vitrine/,link-name,serious,2.4.4;4.1.2,A,39,Links must have discernible text
+Universidade Federal do Rio de Janeiro,Sudeste,https://inovacao.ufrj.br/vitrine/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal do Vale do São Francisco,Nordeste,https://portais.univasf.edu.br/nit/portfolio-tecnologico/nivel-de-maturidade-tecnologica,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal da Grande Dourados,Centro-Oeste,https://www.ufgd.edu.br/setor/nipi/index,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal da Grande Dourados,Centro-Oeste,https://www.ufgd.edu.br/setor/nipi/index,color-contrast,serious,1.4.3,AA,43,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Grande Dourados,Centro-Oeste,https://www.ufgd.edu.br/setor/nipi/index,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal da Grande Dourados,Centro-Oeste,https://www.ufgd.edu.br/setor/nipi/index,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Pará,Norte,https://sind.ufpa.br/equipe-e-contatos/,color-contrast,serious,1.4.3,AA,17,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/portfolio-de-patentes,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/portfolio-de-patentes,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal do Tocantins,Norte,https://www.uft.edu.br/inovacao/portfolio-de-patentes,link-name,serious,2.4.4;4.1.2,A,7,Links must have discernible text
+Universidade de Brasília,Centro-Oeste,https://cdt.unb.br/pt-br/transferencia-de-tecnologia/modelos-de-documentos,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade de Brasília,Centro-Oeste,https://cdt.unb.br/pt-br/transferencia-de-tecnologia/modelos-de-documentos,target-size,serious,2.5.8,AA,30,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/nit/portfolio,frame-title,serious,4.1.2,A,5,Frames must have an accessible name
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/nit/portfolio,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/nit/portfolio,label-content-name-mismatch,serious,2.5.3,A,1,Elements must have their visible text as part of their accessible name
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/nit/portfolio,link-name,serious,2.4.4;4.1.2,A,20,Links must have discernible text
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/nit/portfolio,target-size,serious,2.5.8,AA,2,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Campina Grande,Nordeste,https://nitt.ufcg.edu.br/contato/,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Campina Grande,Nordeste,https://nitt.ufcg.edu.br/contato/,label-content-name-mismatch,serious,2.5.3,A,2,Elements must have their visible text as part of their accessible name
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/residencias-medicas/contato,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/residencias-medicas/contato,label-content-name-mismatch,serious,2.5.3,A,1,Elements must have their visible text as part of their accessible name
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/residencias-medicas/contato,link-name,serious,2.4.4;4.1.2,A,20,Links must have discernible text
+Universidade Federal do Oeste da Bahia,Nordeste,https://ufob.edu.br/extensao/documentos,color-contrast,serious,1.4.3,AA,13,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/2023/01/16/conexao-ufsc-petrobras-reune-representantes-e-portfolio-de-solucoes-inovadoras/,color-contrast,serious,1.4.3,AA,34,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/2023/01/16/conexao-ufsc-petrobras-reune-representantes-e-portfolio-de-solucoes-inovadoras/,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/2023/01/16/conexao-ufsc-petrobras-reune-representantes-e-portfolio-de-solucoes-inovadoras/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/setores/vitrine-tecnologica-2/,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/setores/vitrine-tecnologica-2/,image-alt,critical,1.1.1,A,3,Images must have alternative text
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/setores/vitrine-tecnologica-2/,link-name,serious,2.4.4;4.1.2,A,14,Links must have discernible text
+Universidade Federal de Juiz de Fora,Sudeste,https://www2.ufjf.br/critt/setores/vitrine-tecnologica-2/,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/vitrine-tecnologica,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/vitrine-tecnologica,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/vitrine-tecnologica,image-alt,critical,1.1.1,A,24,Images must have alternative text
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/vitrine-tecnologica,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/vitrine-tecnologica,select-name,critical,4.1.2,A,2,Select element must have an accessible name
+Universidade Federal dos Vales do Jequitinhonha e Mucuri,Sudeste,https://ufvjm.edu.br/citec/,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/contato,color-contrast,serious,1.4.3,AA,8,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/contato,link-name,serious,2.4.4;4.1.2,A,8,Links must have discernible text
+Universidade Federal da Integração Latino-Americana,Sul,https://portal.unila.edu.br/contato,target-size,serious,2.5.8,AA,33,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Acre,Norte,https://www.ufac.br/site/unidades/ngctec,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/legislacao/,color-contrast,serious,1.4.3,AA,13,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/legislacao/,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal de São Carlos,Sudeste,https://ain.ufscar.br/legislacao/,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova/licenciamento-da-marca-ufsm,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova/licenciamento-da-marca-ufsm,aria-prohibited-attr,serious,4.1.2,A,4,Elements must only use permitted ARIA attributes
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova/licenciamento-da-marca-ufsm,target-size,serious,2.5.8,AA,14,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Espírito Santo,Sudeste,https://inovacao.ufes.br/,color-contrast,serious,1.4.3,AA,12,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Espírito Santo,Sudeste,https://inovacao.ufes.br/,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal do Pará,Norte,https://sind.ufpa.br/,link-name,serious,2.4.4;4.1.2,A,17,Links must have discernible text
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit/propriedade-intelectual,link-in-text-block,serious,1.4.1,A,3,Links must be distinguishable without relying on color
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit/propriedade-intelectual,meta-viewport,moderate,1.4.4,AA,4,Zooming and scaling must not be disabled
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit/propriedade-intelectual,target-size,serious,2.5.8,AA,5,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Agreste de Pernambuco,Nordeste,https://ufape.edu.br/dite,color-contrast,serious,1.4.3,AA,89,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Agreste de Pernambuco,Nordeste,https://ufape.edu.br/dite,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal dos Vales do Jequitinhonha e Mucuri,Sudeste,https://livre.ufvjm.edu.br/portal?r=universidade/contatos,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2875,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2875,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2875,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2875,image-alt,critical,1.1.1,A,3,Images must have alternative text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2875,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2875,target-size,serious,2.5.8,AA,15,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Itajubá,Sudeste,https://prpi.unifei.edu.br/coordenacao-de-propriedade-intelectual/,link-name,serious,2.4.4;4.1.2,A,19,Links must have discernible text
+Universidade Federal de Itajubá,Sudeste,https://prpi.unifei.edu.br/coordenacao-de-propriedade-intelectual/,nested-interactive,serious,4.1.2,A,6,Interactive controls must not be nested
+Universidade Federal do Maranhão,Nordeste,https://portalpadrao.ufma.br/vitrine-tecnologica/pagina-inicial,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Maranhão,Nordeste,https://portalpadrao.ufma.br/vitrine-tecnologica/pagina-inicial,image-alt,critical,1.1.1,A,10,Images must have alternative text
+Universidade Federal do Maranhão,Nordeste,https://portalpadrao.ufma.br/vitrine-tecnologica/pagina-inicial,target-size,serious,2.5.8,AA,6,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/sobre-a-ufcspa/normas/proppgi,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/sobre-a-ufcspa/normas/proppgi,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/sobre-a-ufcspa/normas/proppgi,label,critical,4.1.2,A,1,Form elements must have labels
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/sobre-a-ufcspa/normas/proppgi,link-in-text-block,serious,1.4.1,A,19,Links must be distinguishable without relying on color
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/sobre-a-ufcspa/normas/proppgi,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/,color-contrast,serious,1.4.3,AA,21,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal do Vale do São Francisco,Nordeste,http://portais.univasf.edu.br/nit/contato,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/,color-contrast,serious,1.4.3,AA,9,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/,image-alt,critical,1.1.1,A,30,Images must have alternative text
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/,select-name,critical,4.1.2,A,1,Select element must have an accessible name
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/9328-equipe-da-pro-reitoria-pro-tempore-de-pesquisa-pos-graduacao-e-inovacao-propesq,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/9328-equipe-da-pro-reitoria-pro-tempore-de-pesquisa-pos-graduacao-e-inovacao-propesq,color-contrast,serious,1.4.3,AA,10,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/9328-equipe-da-pro-reitoria-pro-tempore-de-pesquisa-pos-graduacao-e-inovacao-propesq,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/9328-equipe-da-pro-reitoria-pro-tempore-de-pesquisa-pos-graduacao-e-inovacao-propesq,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal de Catalão,Centro-Oeste,https://cppg.catalao.ufg.br/p/9328-equipe-da-pro-reitoria-pro-tempore-de-pesquisa-pos-graduacao-e-inovacao-propesq,target-size,serious,2.5.8,AA,2,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Minas Gerais,Sudeste,https://www.ctit.ufmg.br/propriedade-intelectual/,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Minas Gerais,Sudeste,https://www.ctit.ufmg.br/propriedade-intelectual/,nested-interactive,serious,4.1.2,A,11,Interactive controls must not be nested
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/propriedade-intelectual,color-contrast,serious,1.4.3,AA,11,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/propriedade-intelectual,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/propriedade-intelectual,image-alt,critical,1.1.1,A,34,Images must have alternative text
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/propriedade-intelectual,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal do Rio Grande do Norte,Nordeste,https://agir.ufrn.br/propriedade-intelectual,select-name,critical,4.1.2,A,1,Select element must have an accessible name
+Universidade Federal do Rio de Janeiro,Sudeste,https://inovacao.ufrj.br/contato/,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio Grande,Sul,https://proiti.furg.br/,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal do Rio Grande,Sul,https://proiti.furg.br/,color-contrast,serious,1.4.3,AA,6,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural do Rio de Janeiro,Sudeste,http://institucional.ufrrj.br/nit/vitrine-tecnologica/,color-contrast,serious,1.4.3,AA,20,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural do Rio de Janeiro,Sudeste,http://institucional.ufrrj.br/nit/vitrine-tecnologica/,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal Rural do Rio de Janeiro,Sudeste,http://institucional.ufrrj.br/nit/vitrine-tecnologica/,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal Rural do Rio de Janeiro,Sudeste,http://institucional.ufrrj.br/nit/vitrine-tecnologica/,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal Rural do Rio de Janeiro,Sudeste,http://institucional.ufrrj.br/nit/vitrine-tecnologica/,listitem,serious,1.3.1,A,4,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal Rural do Rio de Janeiro,Sudeste,http://institucional.ufrrj.br/nit/vitrine-tecnologica/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal de Mato Grosso,Centro-Oeste,https://www.ufmt.br/unidade/eit,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal de Mato Grosso,Centro-Oeste,https://www.ufmt.br/unidade/eit,nested-interactive,serious,4.1.2,A,13,Interactive controls must not be nested
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/cdh/equipe-e-contatos,aria-allowed-attr,critical,4.1.2,A,1,Elements must only use supported ARIA attributes
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/cdh/equipe-e-contatos,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/cdh/equipe-e-contatos,label,critical,4.1.2,A,1,Form elements must have labels
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/cdh/equipe-e-contatos,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/cdh/equipe-e-contatos,target-size,serious,2.5.8,AA,2,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/portal-conhecimento/revista_sinova/rs_endereco_contato/,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/portal-conhecimento/revista_sinova/rs_endereco_contato/,link-name,serious,2.4.4;4.1.2,A,5,Links must have discernible text
+Universidade Federal de Santa Catarina,Sul,https://sinova.sites.ufsc.br/portal-conhecimento/revista_sinova/rs_endereco_contato/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal do Amapá,Norte,https://www2.unifap.br/nitt/formularios/,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio de Janeiro,Sudeste,https://inovacao.ufrj.br/propriedade-intelectual/,color-contrast,serious,1.4.3,AA,7,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio de Janeiro,Sudeste,https://inovacao.ufrj.br/propriedade-intelectual/,link-name,serious,2.4.4;4.1.2,A,7,Links must have discernible text
+Universidade Federal do Rio de Janeiro,Sudeste,https://inovacao.ufrj.br/propriedade-intelectual/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/equipe-e-contatos.html,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/equipe-e-contatos.html,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/equipe-e-contatos.html,image-alt,critical,1.1.1,A,4,Images must have alternative text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/equipe-e-contatos.html,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/equipe-e-contatos.html,link-name,serious,2.4.4;4.1.2,A,12,Links must have discernible text
+Universidade Federal do Sul e Sudeste do Pará,Norte,https://nit.unifesspa.edu.br/equipe-e-contatos.html,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Triângulo Mineiro,Sudeste,https://aguin.uftm.edu.br/AGUIN/legislacao,color-contrast,serious,1.4.3,AA,7,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Triângulo Mineiro,Sudeste,https://aguin.uftm.edu.br/AGUIN/legislacao,label-content-name-mismatch,serious,2.5.3,A,5,Elements must have their visible text as part of their accessible name
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/legislacao-ufms/,color-contrast,serious,1.4.3,AA,21,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/legislacao-ufms/,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/legislacao-ufms/,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova/documentos-oficiais-2,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova/documentos-oficiais-2,link-in-text-block,serious,1.4.1,A,11,Links must be distinguishable without relying on color
+Universidade Federal de Santa Maria,Sul,https://www.ufsm.br/pro-reitorias/proinova/documentos-oficiais-2,target-size,serious,2.5.8,AA,14,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Minas Gerais,Sudeste,https://www.ctit.ufmg.br/vitrine/,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal de Minas Gerais,Sudeste,https://www.ctit.ufmg.br/vitrine/,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Minas Gerais,Sudeste,https://www.ctit.ufmg.br/vitrine/,link-name,serious,2.4.4;4.1.2,A,15,Links must have discernible text
+Universidade de Brasília,Centro-Oeste,https://cdt.unb.br/pt-br/contato-cdt,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade de Brasília,Centro-Oeste,https://cdt.unb.br/pt-br/contato-cdt,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade de Brasília,Centro-Oeste,https://cdt.unb.br/pt-br/contato-cdt,target-size,serious,2.5.8,AA,30,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/residencias-medicas/regimento-interno-e-normas,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/residencias-medicas/regimento-interno-e-normas,label-content-name-mismatch,serious,2.5.3,A,1,Elements must have their visible text as part of their accessible name
+Universidade Federal da Fronteira Sul,Sul,https://www.uffs.edu.br/uffs/residencias-medicas/regimento-interno-e-normas,link-name,serious,2.4.4;4.1.2,A,20,Links must have discernible text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/inovacao_e_propriedade_intelectual.php,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/inovacao_e_propriedade_intelectual.php,image-alt,critical,1.1.1,A,11,Images must have alternative text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/inovacao_e_propriedade_intelectual.php,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/netec/inovacao_e_propriedade_intelectual.php,target-size,serious,2.5.8,AA,21,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Uberlândia,Sudeste,https://propp.ufu.br/agencia-intelecto/vitrine-tecnologica,aria-roles,critical,4.1.2,A,1,ARIA roles used must conform to valid values
+Universidade Federal de Uberlândia,Sudeste,https://propp.ufu.br/agencia-intelecto/vitrine-tecnologica,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Uberlândia,Sudeste,https://propp.ufu.br/agencia-intelecto/vitrine-tecnologica,link-name,serious,2.4.4;4.1.2,A,9,Links must have discernible text
+Universidade Federal do Espírito Santo,Sudeste,https://inovacao.ufes.br/pedido-de-patentes,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal do Espírito Santo,Sudeste,https://inovacao.ufes.br/pedido-de-patentes,nested-interactive,serious,4.1.2,A,3,Interactive controls must not be nested
+Universidade Federal do Espírito Santo,Sudeste,https://inovacao.ufes.br/pedido-de-patentes,scrollable-region-focusable,serious,2.1.1;2.1.3,A,2,Scrollable region must have keyboard access
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/solicitacao-registro-de-software/,color-contrast,serious,1.4.3,AA,13,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/solicitacao-registro-de-software/,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal de Mato Grosso do Sul,Centro-Oeste,https://aginova.ufms.br/sobre-aginova/unidades/sepitt/propriedade-intelectual/solicitacao-registro-de-software/,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/6639-equipe,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/6639-equipe,color-contrast,serious,1.4.3,AA,44,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/6639-equipe,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/6639-equipe,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/6639-equipe,listitem,serious,1.3.1,A,4,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/vitrine-tecnologica/,aria-allowed-attr,critical,4.1.2,A,1,Elements must only use supported ARIA attributes
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/vitrine-tecnologica/,label-content-name-mismatch,serious,2.5.3,A,3,Elements must have their visible text as part of their accessible name
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/vitrine-tecnologica/,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/vitrine-tecnologica/,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Rio Grande,Sul,https://proiti.furg.br/telefones,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal do Rio Grande,Sul,https://proiti.furg.br/telefones,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/documentos-institucionais-da-pro-reitoria-de-pesquisa-e-inovacao-da-ufg,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/documentos-institucionais-da-pro-reitoria-de-pesquisa-e-inovacao-da-ufg,color-contrast,serious,1.4.3,AA,25,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/documentos-institucionais-da-pro-reitoria-de-pesquisa-e-inovacao-da-ufg,image-alt,critical,1.1.1,A,2,Images must have alternative text
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/documentos-institucionais-da-pro-reitoria-de-pesquisa-e-inovacao-da-ufg,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Goiás,Centro-Oeste,https://prpi.ufg.br/p/documentos-institucionais-da-pro-reitoria-de-pesquisa-e-inovacao-da-ufg,listitem,serious,1.3.1,A,4,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal de Alfenas,Sudeste,https://www.unifal-mg.edu.br/i9unifal/portfolio-de-marcas/,color-contrast,serious,1.4.3,AA,37,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Alfenas,Sudeste,https://www.unifal-mg.edu.br/i9unifal/portfolio-de-marcas/,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/diretoria-de-difusao-da-cultura-de-propriedade-intelectual-e-inovacao/,color-contrast,serious,1.4.3,AA,18,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/diretoria-de-difusao-da-cultura-de-propriedade-intelectual-e-inovacao/,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/diretoria-de-difusao-da-cultura-de-propriedade-intelectual-e-inovacao/,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/diretoria-de-difusao-da-cultura-de-propriedade-intelectual-e-inovacao/,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/diretoria-de-difusao-da-cultura-de-propriedade-intelectual-e-inovacao/,listitem,serious,1.3.1,A,4,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal Rural do Rio de Janeiro,Sudeste,https://institucional.ufrrj.br/nit/diretoria-de-difusao-da-cultura-de-propriedade-intelectual-e-inovacao/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal do Rio Grande,Sul,https://proiti.furg.br/protecao-da-propriedade-intelectual/ferramentas-para-pesquisa-de-patentes,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal do Rio Grande,Sul,https://proiti.furg.br/protecao-da-propriedade-intelectual/ferramentas-para-pesquisa-de-patentes,color-contrast,serious,1.4.3,AA,25,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Delta do Parnaíba,Nordeste,https://ufdpar.edu.br/prae/paginas/formularios-gerais-dos-beneficios-da-prae,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Delta do Parnaíba,Nordeste,https://ufdpar.edu.br/prae/paginas/formularios-gerais-dos-beneficios-da-prae,target-size,serious,2.5.8,AA,7,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Rio Grande,Sul,https://proiti.furg.br/pedido-de-reconhecimento-de-empresas-juniores/formularios,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal do Rio Grande,Sul,https://proiti.furg.br/pedido-de-reconhecimento-de-empresas-juniores/formularios,color-contrast,serious,1.4.3,AA,8,Elements must meet minimum color contrast ratio thresholds
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/propriedade-intelectual,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/propriedade-intelectual,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/propriedade-intelectual,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/propriedade-intelectual,link-name,serious,2.4.4;4.1.2,A,10,Links must have discernible text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/propriedade-intelectual,list,serious,1.3.1,A,3,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/propriedade-intelectual,select-name,critical,4.1.2,A,3,Select element must have an accessible name
+Universidade Federal do Vale do São Francisco,Nordeste,https://portais.univasf.edu.br/nit/nucleo-de-inovacao-tecnologica/politica-de-inovacao,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/,link-name,serious,2.4.4;4.1.2,A,9,Links must have discernible text
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/,target-size,serious,2.5.8,AA,7,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Pelotas,Sul,https://wp.ufpel.edu.br/epitte/draft/,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Pelotas,Sul,https://wp.ufpel.edu.br/epitte/draft/,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2891,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2891,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2891,html-has-lang,serious,3.1.1,A,1,<html> element must have a lang attribute
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2891,image-alt,critical,1.1.1,A,3,Images must have alternative text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2891,link-name,serious,2.4.4;4.1.2,A,3,Links must have discernible text
+Universidade Federal de Rondônia,Norte,https://citt.unir.br/pagina/exibir/2891,target-size,serious,2.5.8,AA,15,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/mecfluamb/producoes/propriedade-intelectual,aria-allowed-attr,critical,4.1.2,A,1,Elements must only use supported ARIA attributes
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/mecfluamb/producoes/propriedade-intelectual,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/mecfluamb/producoes/propriedade-intelectual,color-contrast,serious,1.4.3,AA,41,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/mecfluamb/producoes/propriedade-intelectual,label,critical,4.1.2,A,1,Form elements must have labels
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/mecfluamb/producoes/propriedade-intelectual,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/mecfluamb/producoes/propriedade-intelectual,target-size,serious,2.5.8,AA,2,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/,aria-allowed-attr,critical,4.1.2,A,1,Elements must only use supported ARIA attributes
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/,label-content-name-mismatch,serious,2.5.3,A,3,Elements must have their visible text as part of their accessible name
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/,link-name,serious,2.4.4;4.1.2,A,11,Links must have discernible text
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/,scrollable-region-focusable,serious,2.1.1;2.1.3,A,12,Scrollable region must have keyboard access
+Universidade Federal de Viçosa,Sudeste,https://nit.ufv.br/,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/documentos,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/documentos,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/documentos,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/documentos,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/documentos,list,serious,1.3.1,A,3,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/documentos,select-name,critical,4.1.2,A,3,Select element must have an accessible name
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/contato/,aria-required-children,critical,1.3.1,A,1,Certain ARIA roles must contain particular children
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/contato/,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/contato/,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/contato/,link-name,serious,2.4.4;4.1.2,A,11,Links must have discernible text
+Universidade Federal do Rio Grande do Sul,Sul,https://www.ufrgs.br/sedetec/contato/,listitem,serious,1.3.1,A,1,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal de Jataí,Centro-Oeste,https://prpi.ufj.edu.br/sobre/,aria-hidden-focus,serious,4.1.2,A,3,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Jataí,Centro-Oeste,https://prpi.ufj.edu.br/sobre/,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal Rural do Rio de Janeiro,Sudeste,http://institucional.ufrrj.br/nit/contato,color-contrast,serious,1.4.3,AA,20,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal Rural do Rio de Janeiro,Sudeste,http://institucional.ufrrj.br/nit/contato,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal Rural do Rio de Janeiro,Sudeste,http://institucional.ufrrj.br/nit/contato,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal Rural do Rio de Janeiro,Sudeste,http://institucional.ufrrj.br/nit/contato,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal Rural do Rio de Janeiro,Sudeste,http://institucional.ufrrj.br/nit/contato,listitem,serious,1.3.1,A,4,<li> elements must be contained in a <ul> or <ol>
+Universidade Federal Rural do Rio de Janeiro,Sudeste,http://institucional.ufrrj.br/nit/contato,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal do Triângulo Mineiro,Sudeste,https://aguin.uftm.edu.br/AGUIN/contato,color-contrast,serious,1.4.3,AA,14,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal dos Vales do Jequitinhonha e Mucuri,Sudeste,https://vitrine-tec-ufvjm.webnode.page/,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/canais/fale-conosco,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/canais/fale-conosco,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/canais/fale-conosco,label,critical,4.1.2,A,1,Form elements must have labels
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/canais/fale-conosco,link-in-text-block,serious,1.4.1,A,14,Links must be distinguishable without relying on color
+Universidade Federal de Ciências da Saúde de Porto Alegre,Sul,https://ufcspa.edu.br/canais/fale-conosco,link-name,serious,2.4.4;4.1.2,A,2,Links must have discernible text
+Universidade Federal de Roraima,Norte,https://ufrr.br/fale-conosco/,aria-hidden-focus,serious,4.1.2,A,1,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Roraima,Norte,https://ufrr.br/fale-conosco/,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal de Roraima,Norte,https://ufrr.br/fale-conosco/,link-name,serious,2.4.4;4.1.2,A,11,Links must have discernible text
+Universidade Federal da Grande Dourados,Centro-Oeste,https://www.ufgd.edu.br/setor/acessoainformacao/fale-conosco,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal da Grande Dourados,Centro-Oeste,https://www.ufgd.edu.br/setor/acessoainformacao/fale-conosco,color-contrast,serious,1.4.3,AA,44,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal da Grande Dourados,Centro-Oeste,https://www.ufgd.edu.br/setor/acessoainformacao/fale-conosco,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal da Grande Dourados,Centro-Oeste,https://www.ufgd.edu.br/setor/acessoainformacao/fale-conosco,target-size,serious,2.5.8,AA,3,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Amapá,Norte,https://www2.unifap.br/nitt/institucional/equipe-nitt/,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio de Janeiro,Sudeste,https://inovacao.ufrj.br/,color-contrast,serious,1.4.3,AA,17,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Rio de Janeiro,Sudeste,https://inovacao.ufrj.br/,link-name,serious,2.4.4;4.1.2,A,13,Links must have discernible text
+Universidade Federal do Rio de Janeiro,Sudeste,https://inovacao.ufrj.br/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal de Jataí,Centro-Oeste,https://prpi.ufj.edu.br/vitrine-tecnologica/,aria-hidden-focus,serious,4.1.2,A,3,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Jataí,Centro-Oeste,https://prpi.ufj.edu.br/vitrine-tecnologica/,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de Jataí,Centro-Oeste,https://prpi.ufj.edu.br/vitrine-tecnologica/,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/agencia,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/agencia,color-contrast,serious,1.4.3,AA,1,Elements must meet minimum color contrast ratio thresholds
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/agencia,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/agencia,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/agencia,list,serious,1.3.1,A,3,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/agencia,select-name,critical,4.1.2,A,3,Select element must have an accessible name
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit,link-in-text-block,serious,1.4.1,A,2,Links must be distinguishable without relying on color
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit,meta-viewport,moderate,1.4.4,AA,4,Zooming and scaling must not be disabled
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit,target-size,serious,2.5.8,AA,5,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/o-nit/legislacao,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/o-nit/legislacao,color-contrast,serious,1.4.3,AA,9,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/o-nit/legislacao,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal do Sul da Bahia,Nordeste,https://ufsb.edu.br/nit/o-nit/legislacao,target-size,serious,2.5.8,AA,7,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/vitrine-tecnologica,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/vitrine-tecnologica,color-contrast,serious,1.4.3,AA,3,Elements must meet minimum color contrast ratio thresholds
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/vitrine-tecnologica,image-alt,critical,1.1.1,A,1,Images must have alternative text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/vitrine-tecnologica,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/vitrine-tecnologica,list,serious,1.3.1,A,3,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Tecnológica Federal do Paraná,Sul,https://www.utfpr.edu.br/inovacao/vitrine-tecnologica,select-name,critical,4.1.2,A,3,Select element must have an accessible name
+Universidade Federal do Ceará,Nordeste,https://www.ufc.br/contatos,aria-required-parent,critical,1.3.1,A,17,Certain ARIA roles must be contained by particular parents
+Universidade Federal do Ceará,Nordeste,https://www.ufc.br/contatos,button-name,critical,4.1.2,A,2,Buttons must have discernible text
+Universidade Federal do Ceará,Nordeste,https://www.ufc.br/contatos,color-contrast,serious,1.4.3,AA,51,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Ceará,Nordeste,https://www.ufc.br/contatos,list,serious,1.3.1,A,4,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/fale_conosco.php,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/fale_conosco.php,image-alt,critical,1.1.1,A,11,Images must have alternative text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/fale_conosco.php,link-name,serious,2.4.4;4.1.2,A,4,Links must have discernible text
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/fale_conosco.php,list,serious,1.3.1,A,1,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Federal de São João del-Rei,Sudeste,https://ufsj.edu.br/fale_conosco.php,target-size,serious,2.5.8,AA,21,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/contato,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/contato,color-contrast,serious,1.4.3,AA,5,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/contato,frame-title,serious,4.1.2,A,1,Frames must have an accessible name
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/contato,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/contato,link-name,serious,2.4.4;4.1.2,A,6,Links must have discernible text
+Universidade Federal do ABC,Sudeste,https://inova.ufabc.edu.br/contato,target-size,serious,2.5.8,AA,14,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Norte do Tocantins,Norte,https://ufnt.edu.br/inova-in/inova-in-estrutura-e-contatos/,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Norte do Tocantins,Norte,https://ufnt.edu.br/inova-in/inova-in-estrutura-e-contatos/,color-contrast,serious,1.4.3,AA,23,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Norte do Tocantins,Norte,https://ufnt.edu.br/inova-in/inova-in-estrutura-e-contatos/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal de Campina Grande,Nordeste,https://nitt.ufcg.edu.br/home/,target-size,serious,2.5.8,AA,1,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal do Pampa,Sul,https://sites.unipampa.edu.br/nit/pedido-de-patente/,color-contrast,serious,1.4.3,AA,13,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit/pasta-institucional/legislacoes-e-normativas,link-in-text-block,serious,1.4.1,A,1,Links must be distinguishable without relying on color
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit/pasta-institucional/legislacoes-e-normativas,link-name,serious,2.4.4;4.1.2,A,1,Links must have discernible text
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit/pasta-institucional/legislacoes-e-normativas,list,serious,1.3.1,A,3,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit/pasta-institucional/legislacoes-e-normativas,meta-viewport,moderate,1.4.4,AA,4,Zooming and scaling must not be disabled
+Universidade Federal do Estado do Rio de Janeiro,Sudeste,https://www.unirio.br/propgpi/dit/pasta-institucional/legislacoes-e-normativas,target-size,serious,2.5.8,AA,5,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Mato Grosso,Centro-Oeste,https://www.ufmt.br/unidade/eit/equipe,link-name,serious,2.4.4;4.1.2,A,18,Links must have discernible text
+Universidade Federal do Norte do Tocantins,Norte,https://ufnt.edu.br/inova-in/inova-in-documentos/,button-name,critical,4.1.2,A,1,Buttons must have discernible text
+Universidade Federal do Norte do Tocantins,Norte,https://ufnt.edu.br/inova-in/inova-in-documentos/,color-contrast,serious,1.4.3,AA,23,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal do Norte do Tocantins,Norte,https://ufnt.edu.br/inova-in/inova-in-documentos/,meta-viewport,moderate,1.4.4,AA,1,Zooming and scaling must not be disabled
+Universidade Federal do Acre,Norte,https://www.ufac.br/site/acesso-a-informacao/documentos-institucionais,color-contrast,serious,1.4.3,AA,2,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/vitrine-tecnologica,color-contrast,serious,1.4.3,AA,20,Elements must meet minimum color contrast ratio thresholds
+Universidade Federal de Pernambuco,Nordeste,https://www.ufpe.br/vitrine-tecnologica,target-size,serious,2.5.8,AA,18,"All touch targets must be 24px large, or leave sufficient space"
+Universidade Federal de Jataí,Centro-Oeste,https://prpi.ufj.edu.br/propriedade-intelectual/,aria-hidden-focus,serious,4.1.2,A,3,ARIA hidden element must not be focusable or contain focusable elements
+Universidade Federal de Jataí,Centro-Oeste,https://prpi.ufj.edu.br/propriedade-intelectual/,button-name,critical,4.1.2,A,1,Buttons must have discernible text

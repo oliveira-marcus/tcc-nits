@@ -1,0 +1,31 @@
+{
+  "url": "https://www.unirio.br/propgpi/dit/pasta-institucional/legislacoes-e-normativas",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:32:26",
+  "execucoes": [
+    {
+      "performance": 80,
+      "acessibilidade": 66,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 4424.4155,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.43
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 10.43,
+  "performance": 80,
+  "acessibilidade": 66,
+  "boas_praticas": 96,
+  "seo": 83,
+  "lcp_ms": 4424.4155,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Estado do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

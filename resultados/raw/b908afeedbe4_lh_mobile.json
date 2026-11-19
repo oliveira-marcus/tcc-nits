@@ -1,0 +1,31 @@
+{
+  "url": "https://prpi.unifei.edu.br/coordenacao-de-propriedade-intelectual/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:16:05",
+  "execucoes": [
+    {
+      "performance": 52,
+      "acessibilidade": 95,
+      "boas_praticas": 69,
+      "seo": 77,
+      "lcp_ms": 39617.51525000002,
+      "cls": 8.306594028454457e-05,
+      "tbt_ms": 211,
+      "versao": "13.6.0",
+      "tempo_s": 58.85
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 58.85,
+  "performance": 52,
+  "acessibilidade": 95,
+  "boas_praticas": 69,
+  "seo": 77,
+  "lcp_ms": 39617.51525000002,
+  "cls": 8.306594028454457e-05,
+  "tbt_ms": 211,
+  "universidade": "Universidade Federal de Itajubá",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://livre.ufvjm.edu.br/portal?r=universidade/contatos",
+  "modo": "desktop",
+  "coletado_em": "2026-11-16T15:34:11",
+  "execucoes": [
+    {
+      "erro": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 404)\n",
+      "tempo_s": 5.09
+    }
+  ],
+  "execucoes_ok": 0,
+  "tempo_total_s": 5.09,
+  "erro": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 404)\n",
+  "universidade": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

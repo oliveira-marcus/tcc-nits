@@ -1,0 +1,53 @@
+{
+  "url": "https://cdt.unb.br/pt-br",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T02:32:20",
+  "execucoes": [
+    {
+      "performance": 92,
+      "acessibilidade": 87,
+      "boas_praticas": 92,
+      "seo": 75,
+      "lcp_ms": 2993.0609999999997,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.1
+    },
+    {
+      "performance": 78,
+      "acessibilidade": 87,
+      "boas_praticas": 92,
+      "seo": 75,
+      "lcp_ms": 2509.8945,
+      "cls": 0.3353312272932872,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.04
+    },
+    {
+      "performance": 78,
+      "acessibilidade": 87,
+      "boas_praticas": 92,
+      "seo": 75,
+      "lcp_ms": 2514.4665,
+      "cls": 0.3292936679056041,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.09
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 33.23,
+  "performance": 78,
+  "acessibilidade": 87,
+  "boas_praticas": 92,
+  "seo": 75,
+  "lcp_ms": 2514.4665,
+  "cls": 0.3292936679056041,
+  "tbt_ms": 0,
+  "universidade": "Universidade de Brasília",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

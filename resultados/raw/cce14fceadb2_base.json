@@ -1,0 +1,144 @@
+{
+  "url": "https://www.ufpe.br/cdh/equipe-e-contatos",
+  "coletado_em": "2026-11-13T04:15:11",
+  "tempos_s": {
+    "seguranca": 2.02,
+    "carregamento": 3.26,
+    "axe": 0.76,
+    "links": 10.29,
+    "total_base": 16.33
+  },
+  "seguranca": {
+    "url_final": "https://www.ufpe.br/cdh/equipe-e-contatos",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-02",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-allowed-attr",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Elements must only use supported ARIA attributes",
+      "elementos": 1
+    },
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "label",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Form elements must have labels",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 2
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 31,
+  "links": {
+    "links_unicos": 3419,
+    "links_testados": 60,
+    "links_quebrados": 9,
+    "detalhe_quebrados": [
+      {
+        "link": "http://150.161.50.54:8080/web/guest/nucleodeacessibilidade",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://www.ufpe.br/agencia/fale-conosco",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.ufpe.br/ppgba",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufpe.br/rpf",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufpe.br/expo",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufpe.br/ccad",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufpe.br/pereira",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufpe.br/especializacao-planejamento-tributario",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufpe.br/portalegressos",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Pernambuco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

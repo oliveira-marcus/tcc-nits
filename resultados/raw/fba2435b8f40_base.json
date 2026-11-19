@@ -1,0 +1,55 @@
+{
+  "url": "https://sites.unipampa.edu.br/nit/pedido-de-patente/",
+  "coletado_em": "2026-11-13T09:00:01",
+  "tempos_s": {
+    "seguranca": 0.93,
+    "carregamento": 2.37,
+    "axe": 0.35,
+    "links": 2.57,
+    "total_base": 6.22
+  },
+  "seguranca": {
+    "url_final": "https://sites.unipampa.edu.br/nit/pedido-de-patente/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-05-21",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 13
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 32,
+    "links_testados": 32,
+    "links_quebrados": 1,
+    "detalhe_quebrados": [
+      {
+        "link": "http://www.inpi.gov.br/servicos/perguntas-frequentes-paginas-internas/perguntas-frequentes-patente",
+        "status": 404,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Pampa",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

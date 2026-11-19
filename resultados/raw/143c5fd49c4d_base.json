@@ -1,0 +1,128 @@
+{
+  "url": "https://www.ufrb.edu.br/ppgci/coordenacao-de-criacao-e-inovacao-cinova",
+  "coletado_em": "2026-11-13T03:14:33",
+  "tempos_s": {
+    "seguranca": 0.93,
+    "carregamento": 2.62,
+    "axe": 0.46,
+    "links": 2.47,
+    "total_base": 6.48
+  },
+  "seguranca": {
+    "url_final": "https://www.ufrb.edu.br/ppgci/coordenacao-de-criacao-e-inovacao-cinova",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-04",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 33
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 3
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 30,
+  "links": {
+    "links_unicos": 97,
+    "links_testados": 60,
+    "links_quebrados": 9,
+    "detalhe_quebrados": [
+      {
+        "link": "https://gov.br/",
+        "status": 500,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.ufrb.edu.br/portal/acessibilidade",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.ufrb.edu.br/ppgci/mapa-do-site",
+        "status": 500,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.ufrb.edu.br/portal/servicos-da-ufrb",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufrb.edu.br/portal/laboratorios-de-pesquisa",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufrb.edu.br/portal/sig",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.sapx.ufrb.edu.br/2020.1/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://sisgen.gov.br/paginas/InstallSolution.aspx",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufrb.edu.br/ppgci/cinova/informacao-tecnologica",
+        "status": 500,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Recôncavo da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

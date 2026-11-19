@@ -1,0 +1,168 @@
+{
+  "url": "https://www.ufpe.br/en/inovacao",
+  "coletado_em": "2026-11-13T04:12:04",
+  "tempos_s": {
+    "seguranca": 3.28,
+    "carregamento": 4.02,
+    "axe": 0.93,
+    "links": 6.1,
+    "total_base": 14.33
+  },
+  "seguranca": {
+    "url_final": "https://www.ufpe.br/en/inovacao",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-02",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "aria-allowed-attr",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Elements must only use supported ARIA attributes",
+      "elementos": 1
+    },
+    {
+      "regra": "aria-valid-attr-value",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "ARIA attributes must conform to valid values",
+      "elementos": 1
+    },
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 1
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 17
+    },
+    {
+      "regra": "label-content-name-mismatch",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.3"
+      ],
+      "nivel": "A",
+      "descricao": "Elements must have their visible text as part of their accessible name",
+      "elementos": 1
+    },
+    {
+      "regra": "label",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Form elements must have labels",
+      "elementos": 1
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 2
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 35,
+  "links": {
+    "links_unicos": 3448,
+    "links_testados": 60,
+    "links_quebrados": 8,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.ufpe.br/agencia/fale-conosco",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.ufpe.br/ppgba",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufpe.br/rpf",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufpe.br/expo",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufpe.br/ccad",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufpe.br/pereira",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufpe.br/especializacao-planejamento-tributario",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "https://www.ufpe.br/portalegressos",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Pernambuco",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

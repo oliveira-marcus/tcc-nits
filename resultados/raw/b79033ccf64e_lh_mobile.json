@@ -1,0 +1,53 @@
+{
+  "url": "https://inovacao.ufes.br/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T06:06:48",
+  "execucoes": [
+    {
+      "performance": 68,
+      "acessibilidade": 94,
+      "boas_praticas": 69,
+      "seo": 85,
+      "lcp_ms": 8089.285,
+      "cls": 0,
+      "tbt_ms": 15,
+      "versao": "13.6.0",
+      "tempo_s": 16.39
+    },
+    {
+      "performance": 68,
+      "acessibilidade": 94,
+      "boas_praticas": 69,
+      "seo": 85,
+      "lcp_ms": 7323.1950000000015,
+      "cls": 0,
+      "tbt_ms": 15,
+      "versao": "13.6.0",
+      "tempo_s": 16.22
+    },
+    {
+      "performance": 70,
+      "acessibilidade": 94,
+      "boas_praticas": 69,
+      "seo": 85,
+      "lcp_ms": 6579.4299999999985,
+      "cls": 0,
+      "tbt_ms": 15.5,
+      "versao": "13.6.0",
+      "tempo_s": 16.26
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 48.87,
+  "performance": 68,
+  "acessibilidade": 94,
+  "boas_praticas": 69,
+  "seo": 85,
+  "lcp_ms": 7323.1950000000015,
+  "cls": 0,
+  "tbt_ms": 15,
+  "universidade": "Universidade Federal do Espírito Santo",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

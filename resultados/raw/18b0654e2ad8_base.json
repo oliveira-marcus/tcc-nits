@@ -1,0 +1,49 @@
+{
+  "url": "https://wp.ufpel.edu.br/epitte/propriedade-intelectual/deposito-de-patentes-e-registro-de-marcas-e-programas-de-computador/normas-reguladoras/",
+  "coletado_em": "2026-11-13T08:44:39",
+  "tempos_s": {
+    "seguranca": 0.84,
+    "carregamento": 2.95,
+    "axe": 0.34,
+    "links": 1.81,
+    "total_base": 5.94
+  },
+  "seguranca": {
+    "url_final": "https://wp.ufpel.edu.br/epitte/propriedade-intelectual/deposito-de-patentes-e-registro-de-marcas-e-programas-de-computador/normas-reguladoras/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-18",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 3
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 25,
+  "links": {
+    "links_unicos": 52,
+    "links_testados": 52,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal de Pelotas",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

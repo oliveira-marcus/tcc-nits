@@ -1,0 +1,53 @@
+{
+  "url": "https://www.unirio.br/propgpi/dit",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T07:30:29",
+  "execucoes": [
+    {
+      "performance": 99,
+      "acessibilidade": 79,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 771.6209999999999,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.8
+    },
+    {
+      "performance": 99,
+      "acessibilidade": 79,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 767.614,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.53
+    },
+    {
+      "performance": 99,
+      "acessibilidade": 79,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 768.1909999999998,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.5
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 33.83,
+  "performance": 99,
+  "acessibilidade": 79,
+  "boas_praticas": 96,
+  "seo": 85,
+  "lcp_ms": 768.1909999999998,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Estado do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

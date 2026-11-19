@@ -1,0 +1,31 @@
+{
+  "url": "https://cdt.unb.br/pt-br/contato-cdt",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:33:59",
+  "execucoes": [
+    {
+      "performance": 99,
+      "acessibilidade": 85,
+      "boas_praticas": 92,
+      "seo": 83,
+      "lcp_ms": 822.5162499999998,
+      "cls": 0.0229949317029305,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.18
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.18,
+  "performance": 99,
+  "acessibilidade": 85,
+  "boas_praticas": 92,
+  "seo": 83,
+  "lcp_ms": 822.5162499999998,
+  "cls": 0.0229949317029305,
+  "tbt_ms": 0,
+  "universidade": "Universidade de Brasília",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

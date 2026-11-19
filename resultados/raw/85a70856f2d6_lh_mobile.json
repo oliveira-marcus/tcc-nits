@@ -1,0 +1,53 @@
+{
+  "url": "https://www.unifal-mg.edu.br/i9unifal/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:07:43",
+  "execucoes": [
+    {
+      "performance": 71,
+      "acessibilidade": 91,
+      "boas_praticas": 88,
+      "seo": 85,
+      "lcp_ms": 10133.874500000002,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 14.28
+    },
+    {
+      "performance": 71,
+      "acessibilidade": 91,
+      "boas_praticas": 88,
+      "seo": 85,
+      "lcp_ms": 10171.437000000002,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 14.38
+    },
+    {
+      "performance": 72,
+      "acessibilidade": 91,
+      "boas_praticas": 88,
+      "seo": 85,
+      "lcp_ms": 11292.513000000003,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 14.56
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 43.22,
+  "performance": 71,
+  "acessibilidade": 91,
+  "boas_praticas": 88,
+  "seo": 85,
+  "lcp_ms": 10171.437000000002,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Alfenas",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

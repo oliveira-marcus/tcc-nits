@@ -1,0 +1,53 @@
+{
+  "url": "https://www.ufrgs.br/sedetec/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T08:49:13",
+  "execucoes": [
+    {
+      "performance": 50,
+      "acessibilidade": 90,
+      "boas_praticas": 96,
+      "seo": 85,
+      "lcp_ms": 5703.010900000001,
+      "cls": 0.3522578327746537,
+      "tbt_ms": 17.500000000000455,
+      "versao": "13.6.0",
+      "tempo_s": 15.25
+    },
+    {
+      "performance": 59,
+      "acessibilidade": 90,
+      "boas_praticas": 73,
+      "seo": 85,
+      "lcp_ms": 5705.208500000001,
+      "cls": 0.17604241586458813,
+      "tbt_ms": 22.5,
+      "versao": "13.6.0",
+      "tempo_s": 54.45
+    },
+    {
+      "performance": 60,
+      "acessibilidade": 90,
+      "boas_praticas": 73,
+      "seo": 85,
+      "lcp_ms": 5699.872799999999,
+      "cls": 0.1786570468823378,
+      "tbt_ms": 17.5,
+      "versao": "13.6.0",
+      "tempo_s": 15.29
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 84.99,
+  "performance": 59,
+  "acessibilidade": 90,
+  "boas_praticas": 73,
+  "seo": 85,
+  "lcp_ms": 5703.010900000001,
+  "cls": 0.1786570468823378,
+  "tbt_ms": 17.500000000000455,
+  "universidade": "Universidade Federal do Rio Grande do Sul",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

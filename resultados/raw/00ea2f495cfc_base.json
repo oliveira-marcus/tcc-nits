@@ -1,0 +1,202 @@
+{
+  "url": "https://portal.unila.edu.br/prppg/manuais-documentos-de-auxilio",
+  "coletado_em": "2026-11-13T08:20:20",
+  "tempos_s": {
+    "seguranca": 1.43,
+    "carregamento": 2.91,
+    "axe": 0.69,
+    "links": 47.85,
+    "total_base": 52.88
+  },
+  "seguranca": {
+    "url_final": "https://portal.unila.edu.br/prppg/manuais-documentos-de-auxilio",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-24",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 8
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 33
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 32,
+  "links": {
+    "links_unicos": 98,
+    "links_testados": 60,
+    "links_quebrados": 22,
+    "detalhe_quebrados": [
+      {
+        "link": "https://portal.unila.edu.br/mapadosite",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "http://facebook.com/unila.oficial",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "http://instagram.com/unila.oficial",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pos-graduacao/calendario",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pos-graduacao/passes-e-crachas-para-o-parquetec",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pos-graduacao/bolsas",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pos-graduacao/forum-permanente-focopg",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/especializacao",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/especializacao/residencia/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/programas-pos-graduacao/programas-pos",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/normas",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/estagio-de-pos-doutorado",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/grupos",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/projetos",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/fomento",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/agencias",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/processos-seletivos",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/pesquisa/bolsas-2",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/inovacao/fundacoes-de-apoio",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/inovacao/inovacao-tecnologica",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/arquivo/Manual_AquisicaoMateriais_PrestacaoContas_PRPPG_v1_Dez20211.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://portal.unila.edu.br/prppg/arquivo/VALORDAINDENIZAODEDIRIASAOSSERVIDORESPBLICOSFEDERAISNOPASENOEXTERIOR.pdf",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal da Integração Latino-Americana",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

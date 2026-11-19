@@ -1,0 +1,679 @@
+{
+  "url": "https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia",
+  "ancoras": [
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia#conteudo",
+      "texto": "IR PARA O CONTEÚDO"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "GOVBR"
+    },
+    {
+      "href": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+      "texto": "COMUNICA BR"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "PARTICIPE"
+    },
+    {
+      "href": "http://www4.planalto.gov.br/legislacao/",
+      "texto": "LEGISLAÇÃO"
+    },
+    {
+      "href": "http://www.gov.br/pt-br/orgaos-do-governo",
+      "texto": "ÓRGÃOS DO GOVERNO"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia#content",
+      "texto": "Ir para o conteúdo"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia#main-navigation",
+      "texto": "Ir para o menu"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia#portal-searchbox",
+      "texto": "Ir para a busca"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia#portal-footer",
+      "texto": "Ir para o rodapé"
+    },
+    {
+      "href": "https://ufob.edu.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufob.edu.br/",
+      "texto": "Universidade Federal do Oeste da Bahia\nMINISTÉRIO DA EDUCAÇÃO"
+    },
+    {
+      "href": "https://translate.google.com/",
+      "texto": "TRADUTOR"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia#",
+      "texto": "ALTO CONTRASTE"
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": "VLIBRAS"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/unidades-academicas/barreiras",
+      "texto": "Barreiras"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/unidades-academicas/barra",
+      "texto": "Barra"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/unidades-academicas/lapa",
+      "texto": "Bom Jesus da Lapa"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/unidades-academicas/LEM",
+      "texto": "LEM"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/unidades-academicas/samavi",
+      "texto": "SaMaVi"
+    },
+    {
+      "href": "https://ufob.edu.br/quero-ser-ufob/estude-na-ufob",
+      "texto": "Estude na UFOB"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa",
+      "texto": "Pesquisa"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao",
+      "texto": "Extensão e Cultura"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://ufob.edu.br/jasouufob/estudantes/portaldoestudante",
+      "texto": "Estudantes"
+    },
+    {
+      "href": "https://www.gov.br/servidor/pt-br",
+      "texto": "Servidores"
+    },
+    {
+      "href": "https://ufob.edu.br/",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob",
+      "texto": "A UFOB"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob",
+      "texto": "A UFOB"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/instrumentos-normativos",
+      "texto": "Instrumentos Normativos"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/estrutura",
+      "texto": "Estrutura"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/unidades-academicas",
+      "texto": "Unidades Acadêmicas"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/planos-e-projetos",
+      "texto": "Planos Institucionais"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/internacionalizacao",
+      "texto": "Internacionalização"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/editais",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/servicos",
+      "texto": "Serviços"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/transparencia-e-prestacao-de-contas",
+      "texto": "Transparência e Prestação de Contas"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/agendas-dos-dirigentes",
+      "texto": "Agendas dos Dirigentes"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/faleconosco",
+      "texto": "Fale conosco"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino",
+      "texto": "ENSINO"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/graduacao",
+      "texto": "Graduação"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/pos-graduacao",
+      "texto": "Pós-Graduação"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/regulamentos",
+      "texto": "Regulamentos"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/agenda-academica",
+      "texto": "Agenda Acadêmica"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/atividades-remotas",
+      "texto": "Atividades Remotas"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/bibliotecas",
+      "texto": "Bibliotecas"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/laboratorios",
+      "texto": "Laboratórios"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/iniciacao-a-docencia",
+      "texto": "Iniciação à Docência"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa",
+      "texto": "PESQUISA"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/grupos",
+      "texto": "Grupos"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/projetos",
+      "texto": "Projetos"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/revistas",
+      "texto": "Revistas"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/chamadas-externas",
+      "texto": "Chamadas Externas"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/iniciacao-cientifica",
+      "texto": "Iniciação Científica"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/equipamentos-multiusuarios",
+      "texto": "Equipamentos Multiusuários"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/comites-institucionais",
+      "texto": "Comitês institucionais de assessoramento"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao",
+      "texto": "EXTENSÃO"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/conceitos",
+      "texto": "Conceitos"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/extensao-e-a-agenda-2030",
+      "texto": "Extensão e a Agenda 2030"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/modalidades",
+      "texto": "Modalidades"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/atividades",
+      "texto": "Programas e Projetos"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/eventos",
+      "texto": "Cursos e Eventos"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/registro",
+      "texto": "Registro"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/documentos",
+      "texto": "Documentos"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/visitas-guiadas",
+      "texto": "Visitas Guiadas"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/iniciacao-a-extensao",
+      "texto": "Programas de apoio à Extensão Universitária"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/iniciacao-a-extensao-1",
+      "texto": "Iniciação à Extensão"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/institucional",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/acoes-e-programas",
+      "texto": "Ações e Programas"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/participacao-social",
+      "texto": "Participação Social"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/auditorias",
+      "texto": "Auditorias"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/convenios-e-transferencias",
+      "texto": "Convênios e Transferências"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/receitas-e-despesas",
+      "texto": "Receitas e Despesas"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/licitacoes-e-contratos",
+      "texto": "Licitações e Contratos"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/servidores",
+      "texto": "Servidores"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/informacoes-classificadas",
+      "texto": "Informações Classificadas"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/sic",
+      "texto": "SIC"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/perguntas-frequentes",
+      "texto": "Perguntas frequentes"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/dados-abertos",
+      "texto": "Dados Abertos"
+    },
+    {
+      "href": "https://www.facebook.com/ufoboficial",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.instagram.com/ufoboficial/?hl=pt-br",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://www.flickr.com/photos/ufoboficial1",
+      "texto": "Flickr"
+    },
+    {
+      "href": "https://www.youtube.com/channel/UC6jvFX7tb_BfIpXCekMSpoQ",
+      "texto": "YouTube"
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13243.htm",
+      "texto": ""
+    },
+    {
+      "href": "http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13243.htm",
+      "texto": "Lei da Inovação Nacional"
+    },
+    {
+      "href": "http://www.planalto.gov.br/Ccivil_03/_Ato2015-2018/2018/Decreto/D9283.htm",
+      "texto": ""
+    },
+    {
+      "href": "http://www.planalto.gov.br/Ccivil_03/_Ato2015-2018/2018/Decreto/D9283.htm",
+      "texto": "Decreto Nº 9.283"
+    },
+    {
+      "href": "http://www.secti.ba.gov.br/arquivos/File/DECRETOS_E_LEIS/LEI11174.pdf",
+      "texto": ""
+    },
+    {
+      "href": "http://www.secti.ba.gov.br/arquivos/File/DECRETOS_E_LEIS/LEI11174.pdf",
+      "texto": "Lei Estadual de Inovação"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/documentos/termo-de-sigilo-inventor.docx",
+      "texto": ""
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/documentos/termo-de-sigilo-inventor.docx",
+      "texto": "Termo de Sigilo - Inventor"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/documentos/formulario-para-abertura-de-processo-de-pi.docx",
+      "texto": ""
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/documentos/formulario-para-abertura-de-processo-de-pi.docx",
+      "texto": "Formulário para Abertura de Processo de PI"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/documentos/manual-de-procedimentos-abertura-de-processo-de-pi.pdf",
+      "texto": ""
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/documentos/manual-de-procedimentos-abertura-de-processo-de-pi.pdf",
+      "texto": "Manual de Procedimentos - Abertura de Processo de PI"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/documentos/modelo-de-documento-para-pedido-de-patente.docx",
+      "texto": ""
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/documentos/modelo-de-documento-para-pedido-de-patente.docx",
+      "texto": "Modelo de documento para pedido de patente"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/documentos/manual-para-o-depositante-de-patentes-inpi.pdf",
+      "texto": ""
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/documentos/manual-para-o-depositante-de-patentes-inpi.pdf",
+      "texto": "Manual para o Depositante de Patentes - INPI"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/documentos/manual-de-marcas.pdf",
+      "texto": ""
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/documentos/manual-de-marcas.pdf",
+      "texto": "Manual de Marcas"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia#wrapper",
+      "texto": "VOLTAR AO TOPO"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-nd/3.0/deed.pt_BR",
+      "texto": "Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada"
+    },
+    {
+      "href": "https://www.facebook.com/ufoboficial",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.instagram.com/ufoboficial/?hl=pt-br",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://www.flickr.com/photos/ufoboficial1",
+      "texto": "Flickr"
+    },
+    {
+      "href": "https://www.youtube.com/channel/UC6jvFX7tb_BfIpXCekMSpoQ",
+      "texto": "YouTube"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob",
+      "texto": "A UFOB"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/instrumentos-normativos",
+      "texto": "Instrumentos Normativos"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/estrutura",
+      "texto": "Estrutura"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/unidades-academicas",
+      "texto": "Unidades Acadêmicas"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/planos-e-projetos",
+      "texto": "Planos Institucionais"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/inovacao",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/internacionalizacao",
+      "texto": "Internacionalização"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/editais",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/servicos",
+      "texto": "Serviços"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/transparencia-e-prestacao-de-contas",
+      "texto": "Transparência e Prestação de Contas"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/agendas-dos-dirigentes",
+      "texto": "Agendas dos Dirigentes"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/faleconosco",
+      "texto": "Fale conosco"
+    },
+    {
+      "href": "https://ufob.edu.br/a-ufob/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino",
+      "texto": "ENSINO"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/graduacao",
+      "texto": "Graduação"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/pos-graduacao",
+      "texto": "Pós-Graduação"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/regulamentos",
+      "texto": "Regulamentos"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/agenda-academica",
+      "texto": "Agenda Acadêmica"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/atividades-remotas",
+      "texto": "Atividades Remotas"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/bibliotecas",
+      "texto": "Bibliotecas"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/laboratorios",
+      "texto": "Laboratórios"
+    },
+    {
+      "href": "https://ufob.edu.br/ensino/iniciacao-a-docencia",
+      "texto": "Iniciação à Docência"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa",
+      "texto": "PESQUISA"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/grupos",
+      "texto": "Grupos"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/projetos",
+      "texto": "Projetos"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/revistas",
+      "texto": "Revistas"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/chamadas-externas",
+      "texto": "Chamadas Externas"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/iniciacao-cientifica",
+      "texto": "Iniciação Científica"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/equipamentos-multiusuarios",
+      "texto": "Equipamentos Multiusuários"
+    },
+    {
+      "href": "https://ufob.edu.br/pesquisa/comites-institucionais",
+      "texto": "Comitês institucionais de assessoramento"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao",
+      "texto": "EXTENSÃO"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/conceitos",
+      "texto": "Conceitos"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/extensao-e-a-agenda-2030",
+      "texto": "Extensão e a Agenda 2030"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/modalidades",
+      "texto": "Modalidades"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/atividades",
+      "texto": "Programas e Projetos"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/eventos",
+      "texto": "Cursos e Eventos"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/registro",
+      "texto": "Registro"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/documentos",
+      "texto": "Documentos"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/visitas-guiadas",
+      "texto": "Visitas Guiadas"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/iniciacao-a-extensao",
+      "texto": "Programas de apoio à Extensão Universitária"
+    },
+    {
+      "href": "https://ufob.edu.br/extensao/iniciacao-a-extensao-1",
+      "texto": "Iniciação à Extensão"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/institucional",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/acoes-e-programas",
+      "texto": "Ações e Programas"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/participacao-social",
+      "texto": "Participação Social"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/auditorias",
+      "texto": "Auditorias"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/convenios-e-transferencias",
+      "texto": "Convênios e Transferências"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/receitas-e-despesas",
+      "texto": "Receitas e Despesas"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/licitacoes-e-contratos",
+      "texto": "Licitações e Contratos"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/servidores",
+      "texto": "Servidores"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/informacoes-classificadas",
+      "texto": "Informações Classificadas"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/sic",
+      "texto": "SIC"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/perguntas-frequentes",
+      "texto": "Perguntas frequentes"
+    },
+    {
+      "href": "https://ufob.edu.br/acesso-a-informacao/dados-abertos",
+      "texto": "Dados Abertos"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    }
+  ],
+  "url_final": "https://ufob.edu.br/a-ufob/inovacao/propriedade-intelectual-e-transferencia-de-tecnologia",
+  "erro": null
+}

@@ -1,0 +1,76 @@
+{
+  "url": "https://www.ufac.br/site/contato/fale-conosco",
+  "coletado_em": "2026-11-13T04:52:14",
+  "tempos_s": {
+    "seguranca": 1.47,
+    "carregamento": 3.14,
+    "axe": 0.19,
+    "links": 9.56,
+    "total_base": 14.36
+  },
+  "seguranca": {
+    "url_final": "http://www2.ufac.br/site/contato",
+    "https_final": false,
+    "http_redireciona_https": false,
+    "cert_valido": true,
+    "cert_expira_em": "2027-02-07",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 2
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 29,
+  "links": {
+    "links_unicos": 27,
+    "links_testados": 27,
+    "links_quebrados": 5,
+    "detalhe_quebrados": [
+      {
+        "link": "http://www2.ufac.br/site/contato",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.servicos.gov.br/?pk_campaign=barrabrasil&orgao=http://estruturaorganizacional.dados.gov.br/doc/unidade-organizacional/26",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "http://facebook.com/ufacoficial",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "http://www2.ufac.br/site/antigo/contato",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.acessoainformacao.gov.br/",
+        "status": 403,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Acre",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

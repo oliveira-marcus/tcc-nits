@@ -1,0 +1,53 @@
+{
+  "url": "https://prpi.unifei.edu.br/sobre-a-diretoria-de-desenvolvimento-tecnologico-e-inovacao/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T07:12:31",
+  "execucoes": [
+    {
+      "performance": 52,
+      "acessibilidade": 95,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 39394.31099999997,
+      "cls": 2.735079324359831e-05,
+      "tbt_ms": 220,
+      "versao": "13.6.0",
+      "tempo_s": 21.13
+    },
+    {
+      "performance": 52,
+      "acessibilidade": 95,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 37777.66399999996,
+      "cls": 0,
+      "tbt_ms": 221,
+      "versao": "13.6.0",
+      "tempo_s": 20.81
+    },
+    {
+      "performance": 52,
+      "acessibilidade": 95,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 38052.83999999998,
+      "cls": 0,
+      "tbt_ms": 203,
+      "versao": "13.6.0",
+      "tempo_s": 21.6
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 63.54,
+  "performance": 52,
+  "acessibilidade": 95,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 38052.83999999998,
+  "cls": 0,
+  "tbt_ms": 220,
+  "universidade": "Universidade Federal de Itajubá",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

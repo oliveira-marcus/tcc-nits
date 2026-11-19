@@ -1,0 +1,523 @@
+{
+  "url": "https://cdt.unb.br/pt-br",
+  "ancoras": [
+    {
+      "href": "https://gov.br/",
+      "texto": "BRASIL"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique",
+      "texto": "Simplifique!"
+    },
+    {
+      "href": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+      "texto": "Comunica BR"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "Participe"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "http://www.planalto.gov.br/legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://gov.br/pt-br/canais-do-executivo-federal",
+      "texto": "Canais"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.unb.br/",
+      "texto": "Ir para o Portal da UnB"
+    },
+    {
+      "href": "http://www.unb.br/a-unb?menu=423",
+      "texto": "Sobre a UnB"
+    },
+    {
+      "href": "https://www.unb.br/institucional/unidades-academicas/institutos",
+      "texto": "Unidades acadêmicas"
+    },
+    {
+      "href": "http://estudenaunb.unb.br/",
+      "texto": "Estude na UnB"
+    },
+    {
+      "href": "http://www.unb.br/graduacao?menu=439",
+      "texto": "Graduação"
+    },
+    {
+      "href": "http://www.unb.br/pos-graduacao?menu=440",
+      "texto": "Pós-Graduação"
+    },
+    {
+      "href": "http://www.unb.br/estrutura-administrativa?menu=425",
+      "texto": "Administração"
+    },
+    {
+      "href": "http://dgp.unb.br/",
+      "texto": "Servidor"
+    },
+    {
+      "href": "https://webmail.unb.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/mapa-do-site?view=html&id=0",
+      "texto": ""
+    },
+    {
+      "href": "https://noticias.unb.br/images/Telefones_unb/mprazer.pdf",
+      "texto": ""
+    },
+    {
+      "href": "https://sistema.ouvidorias.gov.br/",
+      "texto": ""
+    },
+    {
+      "href": "http://www.sistemas.unb.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br#",
+      "texto": "Português▼"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br#",
+      "texto": "English"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br#",
+      "texto": "Español"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br#",
+      "texto": "Deutsch"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br#",
+      "texto": "Italiano"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br#",
+      "texto": "Français"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "MENU"
+    },
+    {
+      "href": "http://dpi.unb.br/pt/",
+      "texto": "DPI"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/institucional/sobre-o-cdt",
+      "texto": "Sobre o CDT"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/institucional/diretoria",
+      "texto": "Diretoria"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/institucional/conselho-do-cdt",
+      "texto": "Conselho do CDT"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/institucional/organograma",
+      "texto": "Organograma"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/institucional/feira-de-negocios-e-inovacao",
+      "texto": "Feira de Negócios e Inovação"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/institucional/atendimento",
+      "texto": "Atendimento"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/fni",
+      "texto": "FEIRA DE NEGÓCIOS E INOVAÇÃO"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/chamadas",
+      "texto": "CHAMADAS"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/inovacao/quem-somos",
+      "texto": "Sobre a CITT"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/inovacao/indicadores-de-pi-e-tt-2",
+      "texto": "Indicadores de PI e TT"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/inovacao/vitrine-tec-2",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/inovacao/appd-i",
+      "texto": "APPD&I"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/inovacao/confidencialidade-2",
+      "texto": "Confidencialidade"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/inovacao/confidencialidade-3",
+      "texto": "Spin-off"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/servicos-tecnologicos/ncst",
+      "texto": "Prestação de Serviços"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/servicos-tecnologicos/sbrt-2",
+      "texto": "SBRT"
+    },
+    {
+      "href": "http://www.respostatecnica.org.br/",
+      "texto": "Respostas Técnicas"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/empreendedorismo/empreendedorismo-2",
+      "texto": "Sobre a CEDES"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/empreendedorismo/incubacao",
+      "texto": "Incubação"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/empreendedorismo/empresa-junior",
+      "texto": "Empresa Júnior"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/empreendedorismo/empreendedorismo-4",
+      "texto": "Escola EMPREEND"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/transferencia-de-tecnologia/tipos-de-tt",
+      "texto": "SOBRE A ACT"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/transferencia-de-tecnologia/cessao-e-transferencia",
+      "texto": "Cessão de Tecnologia"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/transferencia-de-tecnologia/licenciamento",
+      "texto": "Licenciamento de uso"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/transferencia-de-tecnologia/licenciamento-exploracao",
+      "texto": "Licenciamento para Exploração Comercial"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/transferencia-de-tecnologia/transferencia-de-know-how",
+      "texto": "Transferência de Know-How"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/transferencia-de-tecnologia/modelos-de-documentos",
+      "texto": "Distribuição dos Royalties"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/propriedade-intelectual/sobre-o-nupitec",
+      "texto": "SOBRE O NUPITEC"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/propriedade-intelectual/patentes",
+      "texto": "Patentes"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/propriedade-intelectual/registro-de-programas-de-computador",
+      "texto": "Programa de Computador"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/propriedade-intelectual/marcas-institucionais",
+      "texto": "Marcas Institucionais"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/propriedade-intelectual/desenho-industrial",
+      "texto": "Desenho Industrial"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/propriedade-intelectual/cultivares",
+      "texto": "Cultivares"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/propriedade-intelectual/cotitularidade",
+      "texto": "Cotitularidade"
+    },
+    {
+      "href": "http://www.profnit.unb.br/",
+      "texto": "PROFNIT"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/contato-cdt",
+      "texto": "CONTATO"
+    },
+    {
+      "href": "https://www.instagram.com/cdtunb/",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/fni",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/fni",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/processos-seletivos/2025/416-chamada-publica-2026/1045-edital006-2026",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/processos-seletivos/2025/416-chamada-publica-2026/1036-edital004-2026",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/processos-seletivos/2025/416-chamada-publica-2026/1037-edital005-2026",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/destaques/649-aprovada-nova-marca-para-a-multincubadora-de-empresas-do-nitcdt-2",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/acessoinfo",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/intranet",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/docsinstitucionais",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/destaques/487-publicacoes-do-cdt-livros-manuais-e-guias",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/destaques/1038-hackathon",
+      "texto": "HACKATHON SEMUNI/FCTE - CAMPUS GAMA PARA TODOS"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/destaques/1030-comunicado-dedetizacao",
+      "texto": "COMUNICADO - Dedetização"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/noticias-da-citt-11/1046-agencia-de-comercializacao-de-tecnologia-act-comemora-20-anos-da-sua-criacao",
+      "texto": "Agência de Comercialização de Tecnologia (ACT) comemora 20 anos da sua criação"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/destaques/1008-o-motor-da-propriedade-intelectual-e-a-desburocratizacao-da-ciencia-na-unb-serio-cdt-40-anos",
+      "texto": "O motor da Propriedade Intelectual e a desburocratização da ciência na UnB (Sério CDT 40 anos)"
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/inovacao/vitrine-tec-2",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/empreendedorismo/empresa-junior",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/empreendedorismo/empreendedorismo-4",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/empreendedorismo/incubacao",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/bt-sbrt",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/188-citt/act",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/187-citt/nupitec",
+      "texto": ""
+    },
+    {
+      "href": "https://cdt.unb.br/pt-br/190-citt/pste",
+      "texto": ""
+    },
+    {
+      "href": "http://www.profnit.unb.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://unb.br/institucional-rodape/historia",
+      "texto": "História da UnB"
+    },
+    {
+      "href": "https://unb.br/institucional-rodape/unb-em-numeros",
+      "texto": "UnB em Números"
+    },
+    {
+      "href": "https://unb.br/institucional-rodape/campi",
+      "texto": "Conheça os campi"
+    },
+    {
+      "href": "https://unb.br/institucional-rodape/transportes",
+      "texto": "Como chegar"
+    },
+    {
+      "href": "https://unb.br/images/Documentos/Estatuto_e_Regimento_Geral_UnB.pdf",
+      "texto": "Estatuto e Regimento"
+    },
+    {
+      "href": "https://unb.br/administrativo-rodape/reitoria",
+      "texto": "Reitoria"
+    },
+    {
+      "href": "https://unb.br/administrativo-rodape/vice-reitoria",
+      "texto": "Vice-Reitoria"
+    },
+    {
+      "href": "https://unb.br/administrativo-rodape/conselhos-e-camaras",
+      "texto": "Conselhos e câmaras"
+    },
+    {
+      "href": "https://unb.br/administrativo-rodape/decanatos",
+      "texto": "Decanatos"
+    },
+    {
+      "href": "https://unb.br/administrativo-rodape/secretarias",
+      "texto": "Secretarias"
+    },
+    {
+      "href": "http://www.prc.unb.br/",
+      "texto": "Prefeitura da UnB"
+    },
+    {
+      "href": "https://unb.br/academico-rodape/faculdades",
+      "texto": "Faculdades"
+    },
+    {
+      "href": "https://unb.br/academico-rodape/institutos",
+      "texto": "Institutos"
+    },
+    {
+      "href": "https://unb.br/academico-rodape/centros",
+      "texto": "Centros"
+    },
+    {
+      "href": "https://unb.br/academico-rodape/educacao-a-distancia",
+      "texto": "Educação a Distância"
+    },
+    {
+      "href": "http://int.unb.br/br/institucional/a-int",
+      "texto": "Assuntos Internacionais"
+    },
+    {
+      "href": "https://www.arquivocentral.unb.br/",
+      "texto": "Arquivo Central"
+    },
+    {
+      "href": "https://bce.unb.br/",
+      "texto": "Biblioteca Central"
+    },
+    {
+      "href": "https://www.editora.unb.br/",
+      "texto": "Editora UnB"
+    },
+    {
+      "href": "https://www.etir.unb.br/",
+      "texto": "Equipe de Tratamento e Resposta a Incidentes Cibernéticos"
+    },
+    {
+      "href": "http://fal.unb.br/",
+      "texto": "Fazenda Água Limpa"
+    },
+    {
+      "href": "http://www.ebserh.gov.br/web/hub-unb",
+      "texto": "Hospital Universitário"
+    },
+    {
+      "href": "https://unb.br/servicos-rodape/hospitais-veterinarios",
+      "texto": "Hospitais Veterinários"
+    },
+    {
+      "href": "https://ru.unb.br/index.php/cardapio",
+      "texto": "Restaurante Universitário"
+    },
+    {
+      "href": "https://secom.unb.br/",
+      "texto": "Atendimento a Jornalistas"
+    },
+    {
+      "href": "http://noticias.unb.br/secom/123-secom/equipe",
+      "texto": "Fale com a Secom"
+    },
+    {
+      "href": "http://noticias.unb.br/secom-unb/2-publicacoes/4012-canais-oficiais",
+      "texto": "Canais Oficiais"
+    },
+    {
+      "href": "http://www.marca.unb.br/",
+      "texto": "Marca UnB"
+    },
+    {
+      "href": "https://drive.google.com/drive/folders/12zGEDxybFCGJH4p7ZPf1dOy5W_ZSg0Xy",
+      "texto": "Campanha Institucional 2025"
+    },
+    {
+      "href": "https://noticias.unb.br/planner",
+      "texto": "Planner 2024"
+    },
+    {
+      "href": "http://www.unbtv.unb.br/",
+      "texto": "UnB TV"
+    },
+    {
+      "href": "https://noticias.unb.br/images/Telefones_unb/mprazer.pdf",
+      "texto": "Telefones UnB"
+    },
+    {
+      "href": "http://unb.br/",
+      "texto": "Universidade de Brasília"
+    },
+    {
+      "href": "https://unb.br/administrativo",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "https://unb.br/administrativo",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "https://ouvidoria.unb.br/",
+      "texto": "OUVIDORIAUnB"
+    },
+    {
+      "href": "https://unb.br/institucional/transparencia-e-prestacao-de-contas",
+      "texto": "TRANSPARÊNCIA E PRESTAÇÃO DE CONTAS"
+    }
+  ],
+  "url_final": "https://cdt.unb.br/pt-br",
+  "erro": null
+}

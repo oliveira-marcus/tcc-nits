@@ -1,0 +1,31 @@
+{
+  "url": "https://nitt.ufcg.edu.br/sistema-de-envio-de-solicitacao-de-registro-de-software/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:05:21",
+  "execucoes": [
+    {
+      "performance": 82,
+      "acessibilidade": 98,
+      "boas_praticas": 100,
+      "seo": 92,
+      "lcp_ms": 3600.84,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.14
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.14,
+  "performance": 82,
+  "acessibilidade": 98,
+  "boas_praticas": 100,
+  "seo": 92,
+  "lcp_ms": 3600.84,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Campina Grande",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

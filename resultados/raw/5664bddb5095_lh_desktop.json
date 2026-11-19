@@ -1,0 +1,53 @@
+{
+  "url": "https://cinttec.ufs.br",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:47:57",
+  "execucoes": [
+    {
+      "performance": 100,
+      "acessibilidade": 85,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 624.3330000000001,
+      "cls": 0.0003810174240434288,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.94
+    },
+    {
+      "performance": 100,
+      "acessibilidade": 85,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 633.2,
+      "cls": 0.0003810174240434288,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.76
+    },
+    {
+      "performance": 99,
+      "acessibilidade": 85,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 747.8530000000001,
+      "cls": 0.0003810174240434288,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.75
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 36.45,
+  "performance": 100,
+  "acessibilidade": 85,
+  "boas_praticas": 96,
+  "seo": 83,
+  "lcp_ms": 633.2,
+  "cls": 0.0003810174240434288,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Sergipe",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://prpi.ufg.br/p/projetos-de-pesquisa-desenvolvimento-e-inovacao-e-inovacao-tecnologica-da-universidade-federal-de-goias",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T02:39:10",
+  "execucoes": [
+    {
+      "performance": 70,
+      "acessibilidade": 87,
+      "boas_praticas": 85,
+      "seo": 92,
+      "lcp_ms": 5751.689500000001,
+      "cls": 0,
+      "tbt_ms": 162.5,
+      "versao": "13.6.0",
+      "tempo_s": 12.73
+    },
+    {
+      "performance": 64,
+      "acessibilidade": 87,
+      "boas_praticas": 85,
+      "seo": 92,
+      "lcp_ms": 11230.381999999998,
+      "cls": 0,
+      "tbt_ms": 169.5,
+      "versao": "13.6.0",
+      "tempo_s": 12.64
+    },
+    {
+      "performance": 70,
+      "acessibilidade": 87,
+      "boas_praticas": 85,
+      "seo": 92,
+      "lcp_ms": 5791.166000000001,
+      "cls": 0,
+      "tbt_ms": 160,
+      "versao": "13.6.0",
+      "tempo_s": 12.69
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 38.06,
+  "performance": 70,
+  "acessibilidade": 87,
+  "boas_praticas": 85,
+  "seo": 92,
+  "lcp_ms": 5791.166000000001,
+  "cls": 0,
+  "tbt_ms": 162.5,
+  "universidade": "Universidade Federal de Goiás",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

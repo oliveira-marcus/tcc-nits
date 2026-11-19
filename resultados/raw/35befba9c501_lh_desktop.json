@@ -1,0 +1,53 @@
+{
+  "url": "https://ufcspa.edu.br/pesquisa-e-inovacao/inova-ufcspa",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:33:22",
+  "execucoes": [
+    {
+      "performance": 77,
+      "acessibilidade": 80,
+      "boas_praticas": 88,
+      "seo": 92,
+      "lcp_ms": 2196.4305000000004,
+      "cls": 0.10569593446498714,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 51.66
+    },
+    {
+      "performance": 77,
+      "acessibilidade": 80,
+      "boas_praticas": 88,
+      "seo": 92,
+      "lcp_ms": 2194.428,
+      "cls": 0.10947797191190309,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 51.18
+    },
+    {
+      "performance": 76,
+      "acessibilidade": 80,
+      "boas_praticas": 88,
+      "seo": 92,
+      "lcp_ms": 2198.4695000000006,
+      "cls": 0.10420337630421332,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 51.19
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 154.03,
+  "performance": 77,
+  "acessibilidade": 80,
+  "boas_praticas": 88,
+  "seo": 92,
+  "lcp_ms": 2196.4305000000004,
+  "cls": 0.10569593446498714,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Ciências da Saúde de Porto Alegre",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

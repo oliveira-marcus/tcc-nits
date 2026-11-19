@@ -1,0 +1,53 @@
+{
+  "url": "https://prpi.ufg.br/p/projetos-de-pesquisa-desenvolvimento-e-inovacao-e-inovacao-tecnologica-da-universidade-federal-de-goias",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:38:31",
+  "execucoes": [
+    {
+      "performance": 87,
+      "acessibilidade": 80,
+      "boas_praticas": 85,
+      "seo": 92,
+      "lcp_ms": 1785.1899999999998,
+      "cls": 0.01595094495495261,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.98
+    },
+    {
+      "performance": 87,
+      "acessibilidade": 80,
+      "boas_praticas": 85,
+      "seo": 92,
+      "lcp_ms": 1812.9695,
+      "cls": 0.015967679094951535,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.89
+    },
+    {
+      "performance": 80,
+      "acessibilidade": 80,
+      "boas_praticas": 85,
+      "seo": 92,
+      "lcp_ms": 2782.6875000000005,
+      "cls": 0.01595094495495261,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.61
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 38.48,
+  "performance": 87,
+  "acessibilidade": 80,
+  "boas_praticas": 85,
+  "seo": 92,
+  "lcp_ms": 1812.9695,
+  "cls": 0.01595094495495261,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Goiás",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

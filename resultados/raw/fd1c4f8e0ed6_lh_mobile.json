@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufmt.br/unidade/eit/equipe",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T03:05:43",
+  "execucoes": [
+    {
+      "performance": 39,
+      "acessibilidade": 95,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 11266.308599999998,
+      "cls": 0.9521974204229702,
+      "tbt_ms": 354,
+      "versao": "13.6.0",
+      "tempo_s": 12.99
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.99,
+  "performance": 39,
+  "acessibilidade": 95,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 11266.308599999998,
+  "cls": 0.9521974204229702,
+  "tbt_ms": 354,
+  "universidade": "Universidade Federal de Mato Grosso",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

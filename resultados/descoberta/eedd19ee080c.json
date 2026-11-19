@@ -1,0 +1,515 @@
+{
+  "url": "https://www.utfpr.edu.br/inovacao/agencia",
+  "ancoras": [
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/agencia#view",
+      "texto": "Ir para o conteúdo"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/agencia#navigation",
+      "texto": "Ir para a navegação"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/agencia#footer",
+      "texto": "Ir para o rodapé"
+    },
+    {
+      "href": "https://translate.google.com/",
+      "texto": "Tradutor"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/agencia#conteudo",
+      "texto": "IR PARA O CONTEÚDO"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "GOVBR"
+    },
+    {
+      "href": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+      "texto": "COMUNICA BR"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "PARTICIPE"
+    },
+    {
+      "href": "http://www4.planalto.gov.br/legislacao/",
+      "texto": "LEGISLAÇÃO"
+    },
+    {
+      "href": "http://www.gov.br/pt-br/orgaos-do-governo",
+      "texto": "ÓRGÃOS DO GOVERNO"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/",
+      "texto": "Início"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/",
+      "texto": "Início"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/search",
+      "texto": "Abrir busca"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/cursos/estudenautfpr",
+      "texto": "Estude na UTFPR"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/cursos/graduacao",
+      "texto": "Graduação"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/cursos/especializacao",
+      "texto": "Especialização"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/cursos/mestrado-e-doutorado",
+      "texto": "Programas de Pós-Graduação"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/cursos/educacao-a-distancia",
+      "texto": "Educação a distância"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/cursos/outros",
+      "texto": "Outros cursos"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/pesquisa-e-pos-graduacao",
+      "texto": "Pesquisa na UTFPR"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/pesquisa-e-pos-graduacao/bolsas/pic",
+      "texto": "Iniciação Científica"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/pesquisa-e-pos-graduacao/grupos-de-pesquisa",
+      "texto": "Grupos de Pesquisa"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/pesquisa-e-pos-graduacao/laboratorios-multiusuarios",
+      "texto": "Laboratórios Multiusuários"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/pesquisa-e-pos-graduacao/napi",
+      "texto": "Novos Arranjos de Pesquisa e Inovação"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/agencia",
+      "texto": "Agência de Inovação"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/politica-de-inovacao",
+      "texto": "Política de Inovação"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/empreendedorismo",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/empreendedorismo/incubadora-de-inovacoes-da-utfpr",
+      "texto": "Incubadora"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/parque-tecnologico",
+      "texto": "Parque tecnológico"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/empreendedorismo/empresa-junior",
+      "texto": "Empresa Júnior"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/vitrine-tecnologica",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/cursos/outros/extensao",
+      "texto": "Cursos Livres"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/cultura",
+      "texto": "Cultura"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/extensao",
+      "texto": "Extensão"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/institucional",
+      "texto": "Sobre a UTFPR"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/institucional/quem-e-quem",
+      "texto": "Quem é quem"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/estrutura",
+      "texto": "Estrutura"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/documentos",
+      "texto": "Documentos"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/editais",
+      "texto": "Editais"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/comunicacao",
+      "texto": "Comunicação"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/comissoes",
+      "texto": "Comissões"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/servicos-a-comunidade/avaliacao",
+      "texto": "Avaliação Institucional"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/acesso-a-informacao",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/acesso-a-informacao/institucional",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/documentos/reitoria/documentos-institucionais/prestacao-de-contas",
+      "texto": "Relatórios de gestão"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/acesso-a-informacao/acoes-e-programas",
+      "texto": "Ações e Programas"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/acesso-a-informacao/convenios-e-transferencias",
+      "texto": "Convênios e Transferências"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/acesso-a-informacao/receitas-e-despesas",
+      "texto": "Receitas e Despesas"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/transparencia/demonstracoes-contabeis-consolidadas",
+      "texto": "Demonstrações contábeis"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/acesso-a-informacao/licitacoes-e-contratos",
+      "texto": "Licitações e Contratos"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/acesso-a-informacao/servidores",
+      "texto": "Servidores"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/acesso-a-informacao/sustentabilidade",
+      "texto": "Sustentabilidade"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/contato/ouvidoria/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/acesso-a-informacao/servico-informacao-cidadao-sic",
+      "texto": "Serviço de Informação ao Cidadão (SIC)"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/acesso-a-informacao/assessoria-de-processos-disciplinares/assessoria-de-processos-disciplinares",
+      "texto": "Unidade de Correição"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/comissoes/permanentes/comissao-de-etica",
+      "texto": "Comissão de Ética"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/servidores/site/documentos/conflito-de-interesses",
+      "texto": "Conflito de Interesses"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/transparencia/auditoria",
+      "texto": "Auditoria Interna"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/",
+      "texto": "Home"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao",
+      "texto": "Inovação e Empreendedorismo"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/inovacao",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/politica-de-inovacao/",
+      "texto": "Política de Inovação"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/propriedade-intelectual",
+      "texto": "Propriedade Intelectual"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/empreendedorismo-2/empreendedorismo",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/transferencia",
+      "texto": "Empresas"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/inovacao/documentos",
+      "texto": "Documentos"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/estrutura/relacoes-empresariais-e-comunitarias/contatos/apoios-e-projetos-tecnologicos",
+      "texto": "Núcleos de Inovação Tecnológica – NITs"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/propriedade-intelectual",
+      "texto": "propriedade intelectual"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/empreendedorismo-2/empreendedorismo-1",
+      "texto": "PROEM"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/empreendedorismo-2/incubadora-de-inovacoes-da-utfpr",
+      "texto": "Incubadoras de Empresas"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/empreendedorismo-2/empresa-junior",
+      "texto": "Empresas Juniores"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/propriedade-intelectual",
+      "texto": "Apoio a Propriedade Intelectual\n\nProteja sua pesquisa!"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/empreendedorismo/empreendedorismo",
+      "texto": "Empreendedorismo\n\nInformações sobre o PROEM, Empresa Junior e Incubadora."
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/indicadores",
+      "texto": "Inovação em Números\n\nConfira os Indicadores em Inovação da UTFPR."
+    },
+    {
+      "href": "https://www.utfpr.edu.br/inovacao/transferencia",
+      "texto": "Empresas\n\nParcerias em Inovação / Cessão e Licenciamento de tecnologia / Prestação de Serviços Tecnológicos"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/comissoes/permanentes/coapi",
+      "texto": "COAPI\n\nComitê de Avaliação para a Propriedade Intelectual."
+    },
+    {
+      "href": "https://www.utfpr.edu.br/editais#c5=abertos&b_start=0&c7=%2FPlone%2Feditais%2Frelacoes-empresariais-e-comunitarias",
+      "texto": "Editais PROREC\n\nConfira os Editais em Inovação da PROREC."
+    },
+    {
+      "href": "https://www.utfpr.edu.br/editais/relacoes-empresariais-e-comunitarias/reitoria/agencia-de-inovacao",
+      "texto": "Editais Agência de Inovação\n\nConfira os Editais em Inovação da Agência de Inovação."
+    },
+    {
+      "href": "https://www.utfpr.edu.br/relatar-erros",
+      "texto": "Reportar erro"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/comunidade",
+      "texto": "Comunidade"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/contato",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/cursos/estudenautfpr",
+      "texto": "Ingresso"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/institucional/conheca-os-campi",
+      "texto": "13 Campi"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/transparencia/transparencia-e-prestacao-de-contas",
+      "texto": "Transparência e prestação de contas"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/contato/ouvidoria/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/comunicacao/contato",
+      "texto": "Área de imprensa"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/alunos/bolsas",
+      "texto": "Bolsas e Programas"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/editais/concursos",
+      "texto": "Concursos"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/diplomas",
+      "texto": "Diplomas"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/acesso-a-informacao/lgpd",
+      "texto": "Proteção de Dados"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/alunos/assistencia-estudantil",
+      "texto": "Assistência Estudantil"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/servidores/servicos/ti/nuvem",
+      "texto": "Nuvem"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/servidores/servicos/ti/e-mail",
+      "texto": "Webmail"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/alunos/portal-do-aluno",
+      "texto": "Portal do aluno"
+    },
+    {
+      "href": "https://moodle.utfpr.edu.br/login/",
+      "texto": "Moodle"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/login",
+      "texto": "Login"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/",
+      "texto": "Voltar ao início"
+    },
+    {
+      "href": "https://www.facebook.com/UTFPR/",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://www.flickr.com/photos/168609044@N04/",
+      "texto": "Flickr"
+    },
+    {
+      "href": "https://www.instagram.com/utfpr_/",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://www.linkedin.com/school/utfpr-oficial/?originalSubdomain=br",
+      "texto": "LinkedIn"
+    },
+    {
+      "href": "https://www.tiktok.com/@utfpr",
+      "texto": "TikTok"
+    },
+    {
+      "href": "https://twitter.com/utfpr_",
+      "texto": "X"
+    },
+    {
+      "href": "https://www.youtube.com/canaldaUTFPR",
+      "texto": "YouTube"
+    },
+    {
+      "href": "https://whatsapp.com/channel/0029Vb3tWIO3wtb3Jvag6Z0H",
+      "texto": "WhatsApp"
+    },
+    {
+      "href": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTg4",
+      "texto": ""
+    },
+    {
+      "href": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTg4",
+      "texto": "Consulte o cadastroda Instituiçãono Sistema e-MEC"
+    },
+    {
+      "href": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTg4",
+      "texto": ""
+    },
+    {
+      "href": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTg4",
+      "texto": "Consulte o cadastro\n\nda Instituição\n\nno Sistema e-MEC"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/comunidade",
+      "texto": "Comunidade"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/contato",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/cursos/estudenautfpr",
+      "texto": "Ingresso"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/institucional/conheca-os-campi",
+      "texto": "13 Campi"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/transparencia/transparencia-e-prestacao-de-contas",
+      "texto": "Transparência e prestação de contas"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/contato/ouvidoria/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/comunicacao/contato",
+      "texto": "Área de imprensa"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/alunos/bolsas",
+      "texto": "Bolsas e Programas"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/editais/concursos",
+      "texto": "Concursos"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/diplomas",
+      "texto": "Diplomas"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/acesso-a-informacao/lgpd",
+      "texto": "Proteção de Dados"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/alunos/assistencia-estudantil",
+      "texto": "Assistência Estudantil"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/servidores/servicos/ti/nuvem",
+      "texto": "Nuvem"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/servidores/servicos/ti/e-mail",
+      "texto": "Webmail"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/alunos/portal-do-aluno",
+      "texto": "Portal do aluno"
+    },
+    {
+      "href": "https://moodle.utfpr.edu.br/login/",
+      "texto": "Moodle"
+    },
+    {
+      "href": "https://www.utfpr.edu.br/login",
+      "texto": "Login"
+    }
+  ],
+  "url_final": "https://www.utfpr.edu.br/inovacao/agencia",
+  "erro": null
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://nit.ufv.br/vitrine-tecnologica/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-16T15:33:41",
+  "execucoes": [
+    {
+      "erro": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)\n",
+      "tempo_s": 4.98
+    }
+  ],
+  "execucoes_ok": 0,
+  "tempo_total_s": 4.98,
+  "erro": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)\n",
+  "universidade": "Universidade Federal de Viçosa",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

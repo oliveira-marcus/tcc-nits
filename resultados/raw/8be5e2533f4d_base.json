@@ -1,0 +1,257 @@
+{
+  "url": "https://ufr.edu.br/sie/marco-legal-de-ciencia-e-tecnologia/",
+  "coletado_em": "2026-11-13T03:06:24",
+  "tempos_s": {
+    "seguranca": 0.25,
+    "carregamento": 2.37,
+    "axe": 0.51,
+    "links": 10.33,
+    "total_base": 13.46
+  },
+  "seguranca": {
+    "url_final": "https://ufr.edu.br/sie/marco-legal-de-ciencia-e-tecnologia/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-17",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 1
+    },
+    {
+      "regra": "label-content-name-mismatch",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.3"
+      ],
+      "nivel": "A",
+      "descricao": "Elements must have their visible text as part of their accessible name",
+      "elementos": 3
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 3
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 31
+    }
+  ],
+  "axe_incompletos": 3,
+  "axe_regras_aprovadas": 28,
+  "links": {
+    "links_unicos": 62,
+    "links_testados": 60,
+    "links_quebrados": 35,
+    "detalhe_quebrados": [
+      {
+        "link": "https://ufr.edu.br/sie/marco-legal-de-ciencia-e-tecnologia/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://ufr.edu.br/sie",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.ufr.edu.br/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.ufr.edu.br/sie/categoria/noticias",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/sie/noticias/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.facebook.com/ufr.edu.br",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://abstartups.com.br/wp-content/uploads/2021/08/Guia-Marco-Legal-Startups.pdf",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/portal/wp-content/uploads/2020/05/RESOLUCAO-CONSUNI-No-25-5.pdf",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=344780&id_orgao_publicacao=0",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=389608&id_orgao_publicacao=0",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/portal/wp-content/uploads/2020/05/RESOLUCAO-CONSUNI-No-33.pdf",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=625833&id_orgao_publicacao=0",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=112394&id_orgao_publicacao=0",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/portal/wp-content/uploads/2020/05/RESOLUCAO-CONSUNI-No-35.pdf",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=571963&id_orgao_publicacao=0",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=886477&id_orgao_publicacao=0",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=31827&id_orgao_publicacao=0",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=202833&id_orgao_publicacao=0",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://sei.ufr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=382769&id_orgao_publicacao=0",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/portal/wp-content/uploads/2020/05/RESOLUCAO-CONSUNI-N%C2%B0-32-1.pdf",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/proeg/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/propgp/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/proexa/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/progep/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/proinfra/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/proplad/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/protic/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/sac/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/sie/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/facap/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/fcs/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/icat/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/icen/",
+        "status": 429,
+        "quebrado": true
+      },
+      {
+        "link": "https://ufr.edu.br/ichs/",
+        "status": 429,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Rondonópolis",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

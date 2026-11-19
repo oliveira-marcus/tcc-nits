@@ -1,0 +1,6 @@
+universidade,regiao,porte,tipo_pagina,url
+TESTE (site de exemplo),Teste,Teste,inicial,https://example.com/
+TESTE (W3C demo inacessivel),Teste,Teste,inicial,https://www.w3.org/WAI/demos/bad/before/home.html
+TESTE (W3C demo acessivel),Teste,Teste,inicial,https://www.w3.org/WAI/demos/bad/after/home.html
+TESTE (portal UFVJM),Sudeste,Teste,inicial,https://portal.ufvjm.edu.br/
+TESTE (gov.br),Teste,Teste,inicial,https://www.gov.br/

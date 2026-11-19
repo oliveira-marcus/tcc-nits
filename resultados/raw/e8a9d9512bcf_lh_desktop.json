@@ -1,0 +1,31 @@
+{
+  "url": "https://aguin.uftm.edu.br/AGUIN/contato",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:56:39",
+  "execucoes": [
+    {
+      "performance": 93,
+      "acessibilidade": 96,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 299.4425,
+      "cls": 0.16146483179041685,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 10.18
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 10.18,
+  "performance": 93,
+  "acessibilidade": 96,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 299.4425,
+  "cls": 0.16146483179041685,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Triângulo Mineiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://aguin.uftm.edu.br/AGUIN/propriedade-intelectual",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T06:56:26",
+  "execucoes": [
+    {
+      "performance": 83,
+      "acessibilidade": 90,
+      "boas_praticas": 96,
+      "seo": 92,
+      "lcp_ms": 1380,
+      "cls": 0.3462940461725395,
+      "tbt_ms": 28,
+      "versao": "13.6.0",
+      "tempo_s": 10.21
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 10.21,
+  "performance": 83,
+  "acessibilidade": 90,
+  "boas_praticas": 96,
+  "seo": 92,
+  "lcp_ms": 1380,
+  "cls": 0.3462940461725395,
+  "tbt_ms": 28,
+  "universidade": "Universidade Federal do Triângulo Mineiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

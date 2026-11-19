@@ -1,0 +1,31 @@
+{
+  "url": "https://nite.ufop.br/politica-de-inovacao",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T11:24:33",
+  "execucoes": [
+    {
+      "performance": 56,
+      "acessibilidade": 92,
+      "boas_praticas": 88,
+      "seo": 77,
+      "lcp_ms": 9380.53,
+      "cls": 0,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.86
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.86,
+  "performance": 56,
+  "acessibilidade": 92,
+  "boas_praticas": 88,
+  "seo": 77,
+  "lcp_ms": 9380.53,
+  "cls": 0,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Ouro Preto",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

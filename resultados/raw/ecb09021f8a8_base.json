@@ -1,0 +1,127 @@
+{
+  "url": "https://inovacao.ufrj.br/",
+  "coletado_em": "2026-11-13T07:20:45",
+  "tempos_s": {
+    "seguranca": 4.4,
+    "carregamento": 3.96,
+    "axe": 0.66,
+    "links": 11.06,
+    "total_base": 20.08
+  },
+  "seguranca": {
+    "url_final": "https://inovacao.ufrj.br/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-31",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 17
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 13
+    },
+    {
+      "regra": "meta-viewport",
+      "impacto": "moderate",
+      "criterios_wcag": [
+        "1.4.4"
+      ],
+      "nivel": "AA",
+      "descricao": "Zooming and scaling must not be disabled",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 2,
+  "axe_regras_aprovadas": 21,
+  "links": {
+    "links_unicos": 61,
+    "links_testados": 60,
+    "links_quebrados": 11,
+    "detalhe_quebrados": [
+      {
+        "link": "https://www.facebook.com/inovaufrj",
+        "status": 400,
+        "quebrado": true
+      },
+      {
+        "link": "https://incubadora.coppe.ufrj.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://inovacao.ufrj.br/tecnologia/iwaam-solucao-integrada-de-impressao-3d-metalica-com-monitoramento-em-tempo-real/",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://inovacao.ufrj.br/tecnologia/solverbr-solver-linear-para-simuladores-de-reservatorios-de-petroleo/",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://inovacao.ufrj.br/tecnologia/uso-de-leveduras-para-descontaminacao-de-efluentes/",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://inovacao.ufrj.br/tecnologia/farmaco-transdermico-para-o-tratamento-e-prevencao-de-trombose/",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://inovacao.ufrj.br/tecnologia/farmaco-anti-diabetes-e-obesidade-alem-de-imunoestimulante/",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://inovacao.ufrj.br/tecnologia/farmaco-para-tratamento-de-doencas-neurodegenerativas-com-base-em-terapia-genica/",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://inovacao.ufrj.br/tecnologia/protetor-solar-nanotecnologico-antioxidante/",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://inovacao.ufrj.br/tecnologia/farmaco-anti-tumoral-com-atividade-inibidora-de-hdac/",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://www.watchesmechanical.com/",
+        "status": 502,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Rio de Janeiro",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

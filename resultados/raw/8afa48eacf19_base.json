@@ -1,0 +1,140 @@
+{
+  "url": "https://ufdpar.edu.br/ufdpar/paginas/lei-geral-de-protecao-de-dados-lgpd",
+  "coletado_em": "2026-11-13T04:27:34",
+  "tempos_s": {
+    "seguranca": 0.46,
+    "carregamento": 2.5,
+    "axe": 0.41,
+    "links": 11.24,
+    "total_base": 14.61
+  },
+  "seguranca": {
+    "url_final": "https://ufdpar.edu.br/ufdpar/paginas/lei-geral-de-protecao-de-dados-lgpd",
+    "https_final": true,
+    "http_redireciona_https": null,
+    "cert_valido": true,
+    "cert_expira_em": "2027-01-08",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 1
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 7
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 27,
+  "links": {
+    "links_unicos": 156,
+    "links_testados": 60,
+    "links_quebrados": 14,
+    "detalhe_quebrados": [
+      {
+        "link": "http://www.acessoainformacao.gov.br/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://servicos.gov.br/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.casacivil.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.justica.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "http://www.fazenda.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "http://www.transportes.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.mdic.gov.br/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.planejamento.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.integracao.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "http://www.mdh.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "http://www.segov.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://www.gsi.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.bcb.gov.br/",
+        "status": 404,
+        "quebrado": true
+      },
+      {
+        "link": "https://desconecta.ufdpar.edu.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Delta do Parnaíba",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

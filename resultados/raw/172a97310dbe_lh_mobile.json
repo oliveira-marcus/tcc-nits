@@ -1,0 +1,53 @@
+{
+  "url": "https://ufdpar.edu.br/propopi",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:27:34",
+  "execucoes": [
+    {
+      "performance": 61,
+      "acessibilidade": 87,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 12329.933999999997,
+      "cls": 0,
+      "tbt_ms": 157,
+      "versao": "13.6.0",
+      "tempo_s": 15.01
+    },
+    {
+      "performance": 59,
+      "acessibilidade": 87,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 13465.019999999997,
+      "cls": 0,
+      "tbt_ms": 168,
+      "versao": "13.6.0",
+      "tempo_s": 14.96
+    },
+    {
+      "performance": 58,
+      "acessibilidade": 87,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 13402.929500000002,
+      "cls": 0.04583537847628134,
+      "tbt_ms": 166,
+      "versao": "13.6.0",
+      "tempo_s": 14.93
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 44.9,
+  "performance": 59,
+  "acessibilidade": 87,
+  "boas_praticas": 92,
+  "seo": 77,
+  "lcp_ms": 13402.929500000002,
+  "cls": 0,
+  "tbt_ms": 166,
+  "universidade": "Universidade Federal do Delta do Parnaíba",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

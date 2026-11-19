@@ -1,0 +1,53 @@
+{
+  "url": "https://www.uft.edu.br/inovacao",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:01:51",
+  "execucoes": [
+    {
+      "performance": 64,
+      "acessibilidade": 76,
+      "boas_praticas": 73,
+      "seo": 69,
+      "lcp_ms": 2849.6659999999997,
+      "cls": 0.07867254413261811,
+      "tbt_ms": 75,
+      "versao": "13.6.0",
+      "tempo_s": 17.33
+    },
+    {
+      "performance": 48,
+      "acessibilidade": 76,
+      "boas_praticas": 73,
+      "seo": 69,
+      "lcp_ms": 2748.9530000000004,
+      "cls": 0.37173616872235377,
+      "tbt_ms": 76.5,
+      "versao": "13.6.0",
+      "tempo_s": 18.11
+    },
+    {
+      "performance": 64,
+      "acessibilidade": 76,
+      "boas_praticas": 73,
+      "seo": 69,
+      "lcp_ms": 2846.49,
+      "cls": 0.08249382501119953,
+      "tbt_ms": 76.5,
+      "versao": "13.6.0",
+      "tempo_s": 16.96
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 52.4,
+  "performance": 64,
+  "acessibilidade": 76,
+  "boas_praticas": 73,
+  "seo": 69,
+  "lcp_ms": 2846.49,
+  "cls": 0.08249382501119953,
+  "tbt_ms": 76.5,
+  "universidade": "Universidade Federal do Tocantins",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

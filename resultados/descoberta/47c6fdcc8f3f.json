@@ -1,0 +1,1371 @@
+{
+  "url": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica",
+  "ancoras": [
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica#content",
+      "texto": "Ir para o conteúdo 1"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica#header",
+      "texto": "Ir para a busca 3"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica#footer",
+      "texto": "Ir para o rodapé 4"
+    },
+    {
+      "href": "https://ufal.br/",
+      "texto": "Universidade Federal de Alagoas"
+    },
+    {
+      "href": "http://perfil.ufal.br/",
+      "texto": "Perfil"
+    },
+    {
+      "href": "http://webmail.ufal.br/",
+      "texto": "E-mail"
+    },
+    {
+      "href": "https://ufal.br/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://ufal.br/contato",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica#",
+      "texto": "Alto Contraste"
+    },
+    {
+      "href": "https://ufal.br/@@login-choice?redirect_url=https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica",
+      "texto": "Acessar"
+    },
+    {
+      "href": "https://ufal.br/",
+      "texto": "UNIVERSIDADE FEDERAL DE ALAGOAS"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica#",
+      "texto": "Alto Contraste"
+    },
+    {
+      "href": "http://perfil.ufal.br/",
+      "texto": "Perfil"
+    },
+    {
+      "href": "http://webmail.ufal.br/",
+      "texto": "E-mail"
+    },
+    {
+      "href": "https://ufal.br/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://ufal.br/contato",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://ufal.br/@@login-choice?redirect_url=https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica",
+      "texto": "Acessar"
+    },
+    {
+      "href": "https://ufal.br/++theme++ufal.tema.tematico/@@search",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal",
+      "texto": "Ufal"
+    },
+    {
+      "href": "https://ufal.br/ufal/institucional",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://ufal.br/ufal/institucional/apresentacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/institucional/quem-e-quem",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/institucional/reitoria",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/institucional/pro-reitorias",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/institucional/os-campi",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/institucional/unidades-academicas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/institucional/orgaos-de-apoio",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/institucional/conselhos-superiores",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/institucional/comissoes-e-comites",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/ensino",
+      "texto": "Ensino"
+    },
+    {
+      "href": "https://ufal.br/ufal/ensino/graduacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/ensino/pos-graduacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/ensino/tecnico",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/ensino/educacao-a-distancia",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao",
+      "texto": "Pesquisa e Inovação"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/repositorio-institucional",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/grupos-de-pesquisa",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/programas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/etica",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/bioterio-central",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/bioterios-setoriais",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/empreendedorismo",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/chamadas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/boletins",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/sisgen-patrimonio-genetico-e-cta",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/extensao",
+      "texto": "Extensão e Cultura"
+    },
+    {
+      "href": "https://ufal.br/ufal/extensao/apresentacao-1",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/extensao/acoes-de-extensao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/extensao/sigaa-modulo-e-certificacoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/extensao/acoes-culturais",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/extensao/financiamento-e-bolsas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/extensao/indicadores-de-extensao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/extensao/extensao-curricular",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/extensao/revista-extensao-em-debate",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/extensao/politicas-afirmativas-e-de-inclusao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/extensao/documentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/comunicacao",
+      "texto": "Comunicação"
+    },
+    {
+      "href": "https://ufal.br/ufal/comunicacao/identidade-visual",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/comunicacao/manuais",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/comunicacao/banco-de-imagens",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/comunicacao/servicos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/comunicacao/publicacoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/comunicacao/radio",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/comunicacao/bienal",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/comunicacao/ufal-e-sociedade",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/comunicacao/ufal-na-midia",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/comunicacao/politica-de-comunicacao-da-ufal",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/ufal/fale-com-a-ufal",
+      "texto": "Fale com a Ufal"
+    },
+    {
+      "href": "https://ufal.br/estudante",
+      "texto": "Estudante"
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao/cursos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao/programas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao/projetos-pedagogicos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao/estagios",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao/coordenacoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao/normas-academicas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao/colacao-de-grau",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao/calendario-academico",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao/avaliacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao/treinamento-sigaa-modulo-graduacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao/observatorio-de-indicadores-academicos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/graduacao/duvidas-frequentes-faq",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/pos-graduacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/pos-graduacao/especializacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/pos-graduacao/mestrado",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/pos-graduacao/doutorado",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/pos-graduacao/residencia",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/pos-graduacao/apoio-a-pos-graduacao-proap-capes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/pos-graduacao/reconhecimento-de-titulos-e-diplomas-de-pos-graduacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/pos-graduacao/catalogo-basico-de-cursos-de-pos-graduacao-da-ufal-stricto-sensu-04-11-2021-2.pdf/view",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/pos-graduacao/documentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/pos-graduacao/acoes-afirmativas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/pos-graduacao/legislacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/pos-graduacao/intercambio-internacional",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/ensino-tecnico",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/ensino-tecnico/cursos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/editais-1",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/cadastramento-socioeconomico",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/nucleo-de-acessibilidade",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/auxilios-financeiros-aos-estudantes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/apoio-e-acompanhamento-pedagogico",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/atendimento-medico",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/atendimento-odontologico",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/acolhimento-psicologico",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/ajuda-de-custo",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/apoio-emergencial",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/auxilio-a-participacao-em-eventos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/atividade-fisica-esporte-e-lazer",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/residencia-universitaria",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/restaurantes-universitarios",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/inclusao-digital-1",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/bpmec",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/auxilio-moradia-pec-g",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/auxilio-moradia-parentalidade-rua",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/auxilio-a-participacao-de-eventos-esportivos-1",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/auxilio-para-aquisicao-de-oculos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/documentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/assistencia-estudantil/contatos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/acessibilidade",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/acessibilidade/nucleo-de-acessibilidade-da-ufal",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/acessibilidade/nucleos-de-acessibilidade",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/acessibilidade/como-solicitar-o-acolhimento",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/acessibilidade/programas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/acessibilidade/documentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/acessibilidade/orientacoes-aos-docentes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/acessibilidade/depoimentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/acessibilidade/laboratorio-de-acessibilidade-lac",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/acessibilidade/fluxograma-do-nac",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/egressos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/egressos/depoimentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/egressos/destinos-dos-egressos.pdf/view",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/egressos/pos-graduacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/egressos/oportunidades",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/egressos/egresso-ufal.pdf/view",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/documentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/documentos/manuais",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/documentos/formularios",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/estudante/documentos/perguntas-frequentes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor",
+      "texto": "Servidor"
+    },
+    {
+      "href": "https://ufal.br/servidor/admissao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/admissao/nomeacoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/admissao/orientacoes-para-posse",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/admissao/substitutos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/admissao/visitantes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/admissao/vagas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/admissao/concursos-publicos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/admissao/estagiarios",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/desenvolvimento",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/desenvolvimento/avaliacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/desenvolvimento/capacitacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/desenvolvimento/rsc",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho/coordenacao-de-qualidade-de-vida-no-trabalho-cqvt",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho/projetos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho/servicos-assistenciais",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho/subsistema-de-saude-siass",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho/licencas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho/pericias-especiais",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho/vigilancia-e-promocao-em-saude",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho/exames-periodicos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho/dados-sobre-avaliacoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho/documentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho/podcasts-e-videos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/saude-no-trabalho/ebook-saude-mental-e-trabalho-no-exercicio-do-ensino-superior-2-1.pdf/view",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/etica",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/etica/comissao-de-etica",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/etica/normas-gerais",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/etica/legislacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/etica/foto_sala_cesp.jpg/view",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/etica/minuto-da-etica.pdf/view",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/sala-113-corregedoria.jpg/view",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/uci.png/view",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/teste-1",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/normas-regulamentares",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/relatorios-de-gestao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/planos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/documentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/material-de-apoio-as-comissoes-1",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/banco-de-servidores-comissoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/material-de-apoio-as-comissoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/orientacoes-para-comissoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/modelos-para-comissoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/correicao/projetos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento/aquisicoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento/financeiro",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento/contratos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento/diarias-e-passagens",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento/infraestrutura",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento/gastos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento/orcamento",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento/patrimonio",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento/portarias-normativas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento/protocolo",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento/seguranca",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/gestao-do-conhecimento/carta-de-servicos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/documentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/documentos/diarias-e-passagens",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/documentos/formularios",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/documentos/legislacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/documentos/boletins-de-servico",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/documentos/portarias",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/documentos/manuais",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/documentos/editais",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/servidor/documentos/outros",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia",
+      "texto": "Transparência"
+    },
+    {
+      "href": "https://ufal.br/transparencia/institucional",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/institucional/identificacao-da-ufal",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/institucional/Estatuto_Regimento_Ufal.pdf/view",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/institucional/organograma.pdf/view",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/institucional/plano-de-aquisicoes-e-contratacoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/institucional/ufal-em-numeros",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/institucional/painel-proinfra",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/institucional/agendamento-de-transporte",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/institucional/fundepes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/institucional/comissao-propria-de-avaliacao-cpa",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/institucional/agenda",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/planejamento",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/planejamento/plano-de-gestao-2024",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/planejamento/plano-de-desenvolvimento",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/planejamento/plano-de-desenvolvimento-das-unidades-pdu",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/planejamento/plano-diretor-de-logistica-sustentavel",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/orcamento",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/orcamento/anotacoes-tecnicas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/orcamento/bolsas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/orcamento/documentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/orcamento/gratificacao-por-encargo-de-curso-concurso",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/orcamento/manuais",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/orcamento/portaria-de-execucao-orcamentaria",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/orcamento/receita-propria-arrecadacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/orcamento/relatorios",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/contabilidade",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/contabilidade/bolsas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/contabilidade/pagamentos-a-fornecedores",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/contabilidade/demonstracoes-contabeis",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/acompanhamento-de-atas-de-registro-de-preco",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/atas-de-registro-de-preco",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/adesao-ao-registro-de-precos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/carta-convite",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/chamada-publica",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/concorrencia-publica",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/credenciamentos-1",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/dispensa-de-licitacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/inexigibilidade-de-licitacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/leilao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/pareceres-referenciais-pgf",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/planos-de-contratacoes-anuais-pca",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/portarias-de-pregoeiros",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/pregoes-eletronicos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/regime-diferenciado-de-contratacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/resultados-de-licitacoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/tomadas-de-precos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/licitacoes/banco-de-servidores",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/contratos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/contratos/consultar",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/contratos/cessao-de-espacos-fisicos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/contratos/fundepes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/contratos/obras-e-servicos-de-engenharia",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/contratos/servicos-continuados-c-mao-de-obra",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/contratos/servicos-nao-continuados",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/contratos/fundacao-parque-tecnologico-pb",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/parcerias",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/parcerias/acordos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/parcerias/termos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/parcerias/termo-de-execucao-descentralizada",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/parcerias/protocolos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/parcerias/estagios",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/parcerias/contratos-nao-onerosos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/relatorios",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/relatorios/auditoria",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/relatorios/aquisicao-de-equipamentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/relatorios/autoavaliacao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/relatorios/censo",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/relatorios/gestao",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/relatorios/orcamento",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/relatorios/patrimonio-imovel/view",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/relatorios/ouvidoria",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/relatorios/recredenciamento",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/documentos",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/documentos/atas",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/documentos/fornecedor",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/documentos/mocoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/documentos/pareceres",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/documentos/resolucoes",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/documentos/reuni",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/transparencia/documentos/tecnologia-da-informacao",
+      "texto": ""
+    },
+    {
+      "href": "https://acessoainformacao.ufal.br/",
+      "texto": "Acesso a Informação"
+    },
+    {
+      "href": "https://ufal.br/radio",
+      "texto": "Rádio UFAL"
+    },
+    {
+      "href": "http://www.facebook.com/ufaloficial",
+      "texto": "Facebook"
+    },
+    {
+      "href": "http://www.instagram.com/ufaloficial",
+      "texto": "Instagram"
+    },
+    {
+      "href": "http://www.youtube.com/ascomufal",
+      "texto": "YouTube"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica#",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/++theme++ufal.tema.tematico/",
+      "texto": "Buscar"
+    },
+    {
+      "href": "http://perfil.ufal.br/",
+      "texto": "Perfil"
+    },
+    {
+      "href": "http://webmail.ufal.br/",
+      "texto": "E-mail"
+    },
+    {
+      "href": "https://ufal.br/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://ufal.br/contato",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://ufal.br/@@login-choice?redirect_url=https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica",
+      "texto": "Acessar"
+    },
+    {
+      "href": "https://ufal.br/++theme++ufal.tema.tematico/",
+      "texto": ""
+    },
+    {
+      "href": "https://ufal.br/sitemap",
+      "texto": "Navegação"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao",
+      "texto": "Pesquisa e Inovação"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/repositorio-institucional",
+      "texto": "Repositório Institucional"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/grupos-de-pesquisa",
+      "texto": "Grupos de Pesquisa"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/programas",
+      "texto": "Programas"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/etica",
+      "texto": "Ética"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/bioterio-central",
+      "texto": "Biotério Central"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/bioterios-setoriais",
+      "texto": "Instalações Animais"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica",
+      "texto": "Inovação Tecnológica"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/empreendedorismo",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/chamadas",
+      "texto": "Chamadas Internas"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/boletins",
+      "texto": "Boletins - Editais de Fomento"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/sisgen-patrimonio-genetico-e-cta",
+      "texto": "SisGen - Patrimônio Genético e Conhecimento Tradicional Associado"
+    },
+    {
+      "href": "https://ufal.br/",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://ufal.br/ufal",
+      "texto": "Ufal"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao",
+      "texto": "Pesquisa e Inovação"
+    },
+    {
+      "href": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica",
+      "texto": "Inovação Tecnológica"
+    },
+    {
+      "href": "https://ufal.br/",
+      "texto": "UNIVERSIDADE\nFEDERAL DE ALAGOAS"
+    },
+    {
+      "href": "https://ufal.br/radio",
+      "texto": "Rádio UFAL"
+    },
+    {
+      "href": "http://www.facebook.com/ufaloficial",
+      "texto": "Facebook"
+    },
+    {
+      "href": "http://www.instagram.com/ufaloficial",
+      "texto": "Instagram"
+    },
+    {
+      "href": "http://www.youtube.com/ascomufal",
+      "texto": "YouTube"
+    },
+    {
+      "href": "http://www.plone.org/",
+      "texto": ""
+    },
+    {
+      "href": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTc3",
+      "texto": "ACESSE JÁ!"
+    },
+    {
+      "href": "https://www.sibi.ufal.br/",
+      "texto": "Biblioteca"
+    },
+    {
+      "href": "https://servicos.ufal.br/",
+      "texto": "Carta de Serviços"
+    },
+    {
+      "href": "https://www.ufal.br/central-de-sistemas",
+      "texto": "Central de Sistemas"
+    },
+    {
+      "href": "https://www.ufal.br/cpa",
+      "texto": "Comissão própria de avaliação"
+    },
+    {
+      "href": "https://sipac.sig.ufal.br/public/jsp/portal.jsf",
+      "texto": "Consulta de processos"
+    },
+    {
+      "href": "https://www.periodicos.capes.gov.br/",
+      "texto": "Períodicos"
+    },
+    {
+      "href": "https://ufal.br/sig/",
+      "texto": "Sistema Integrado de Gestão - SIG"
+    },
+    {
+      "href": "https://servidor.sigepe.planejamento.gov.br/",
+      "texto": "SIGEPE - Gestão de Pessoas"
+    },
+    {
+      "href": "httpss://ufal.br/ouvidoria",
+      "texto": "Ouvidoria Geral"
+    },
+    {
+      "href": "https://esic.cgu.gov.br/",
+      "texto": "Informação ao Cidadão - e-SIC"
+    },
+    {
+      "href": "https://ufal.br/@@search",
+      "texto": "Busca Avançada…"
+    },
+    {
+      "href": "https://chatbot.ufal.br/",
+      "texto": "Abrir chatbot"
+    },
+    {
+      "href": "https://ufal.br/++theme++ufal.tema.tematico/",
+      "texto": "Fechar(x)"
+    }
+  ],
+  "url_final": "https://ufal.br/ufal/pesquisa-e-inovacao/inovacao-tecnologica/nucleo-de-inovacao-tecnologica",
+  "erro": null
+}

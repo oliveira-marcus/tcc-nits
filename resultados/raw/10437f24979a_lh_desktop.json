@@ -1,0 +1,18 @@
+{
+  "url": "http://antigo.ufvjm.edu.br/formularios/doc_view/4643-.html?lang=pt_BR.utf8%2C+pt_BR.UT",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T07:05:35",
+  "execucoes": [
+    {
+      "erro": "Runtime error encountered: The page provided is not HTML (served as MIME type application/pdf).\n",
+      "tempo_s": 32.34
+    }
+  ],
+  "execucoes_ok": 0,
+  "tempo_total_s": 32.34,
+  "erro": "Runtime error encountered: The page provided is not HTML (served as MIME type application/pdf).\n",
+  "universidade": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

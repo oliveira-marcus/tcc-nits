@@ -1,0 +1,615 @@
+{
+  "url": "https://www.ufrgs.br/sedetec/",
+  "ancoras": [
+    {
+      "href": "https://www.ufrgs.br/sedetec/#content",
+      "texto": "Skip to content"
+    },
+    {
+      "href": "https://pt-br.facebook.com/sedetecufrgs",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://twitter.com/sedetec_ufrgs",
+      "texto": "Twitter"
+    },
+    {
+      "href": "https://www.youtube.com/channel/UCYJHxUAcg3yL-NQOzZ6MbPA",
+      "texto": "YouTube"
+    },
+    {
+      "href": "https://www.linkedin.com/in/sedetec-ufrgs-17843110b?trk=hp-identity-name",
+      "texto": "LinkedIn"
+    },
+    {
+      "href": "https://www.instagram.com/sedetec.ufrgs/",
+      "texto": "Instagram"
+    },
+    {
+      "href": "mailto:sedetec@ufrgs.br",
+      "texto": "Email"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/contato/",
+      "texto": "Whatsapp"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/",
+      "texto": "Início"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/asedetec/",
+      "texto": "SEDETEC"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/propriedade-intelectual/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/vitrinetecnologica/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/aproximacao-universidade-sociedade/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/interacoes-academicas/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/empreendedorismo/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/iniciacao-tecnologica/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/gerencia-administrativa/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/contato/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/comunicacao-institucional/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": "Ações"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/bolsas-iniciacao-empreendedora-ufrgs-2026/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/iniciacao-tecnologica/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/edital-para-cooperacao-institucional/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/finova/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/maratona-de-empreendedorismo-ufrgs-2026/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/techtransfer/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/transformatec-2026-1/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/vitrinetecnologica/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/startups/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/faq/",
+      "texto": "FAQ"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/legislacao/",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/category/noticia/",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/chamadas-publicas/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/contato/",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": "Search"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": "Toggle mobile menu"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/",
+      "texto": "Início"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/asedetec/",
+      "texto": "SEDETEC"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/propriedade-intelectual/",
+      "texto": "Propriedade Intelectual"
+    },
+    {
+      "href": "https://www.ufrgs.br/vitrinetecnologica/",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/aproximacao-universidade-sociedade/",
+      "texto": "Aproximação Universidade-Sociedade"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/interacoes-academicas/",
+      "texto": "Interações Acadêmicas e Transferência de Tecnologias"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/empreendedorismo/",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/iniciacao-tecnologica/",
+      "texto": "Iniciação Tecnológica"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/gerencia-administrativa/",
+      "texto": "Gerência Administrativa"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/contato/",
+      "texto": "Equipe SEDETEC"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/comunicacao-institucional/",
+      "texto": "Comunicação Institucional"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": "Ações"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/bolsas-iniciacao-empreendedora-ufrgs-2026/",
+      "texto": "Bolsas de Iniciação Empreendedora"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/iniciacao-tecnologica/",
+      "texto": "Bolsas de Iniciação Tecnológica"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/edital-para-cooperacao-institucional/",
+      "texto": "Edital Para Cooperação"
+    },
+    {
+      "href": "https://www.ufrgs.br/finova/",
+      "texto": "Feira de Inovação Tecnológica – FINOVA"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/maratona-de-empreendedorismo-ufrgs-2026/",
+      "texto": "Maratona de Empreendedorismo"
+    },
+    {
+      "href": "https://www.ufrgs.br/techtransfer/",
+      "texto": "TechTransfer"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/transformatec-2026-1/",
+      "texto": "TransformaTEC"
+    },
+    {
+      "href": "https://www.ufrgs.br/vitrinetecnologica/",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://www.ufrgs.br/startups/",
+      "texto": "Vitrine de Startups"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/faq/",
+      "texto": "FAQ"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/legislacao/",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/category/noticia/",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/chamadas-publicas/",
+      "texto": "Chamadas Públicas"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/contato/",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/author/admin/",
+      "texto": "admin"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/propriedade-intelectual/",
+      "texto": "Propriedade Intelectual"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/interacoes-academicas/",
+      "texto": "Interações Acadêmicas e Transferência de Tecnologias"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/aproximacao-universidade-sociedade/",
+      "texto": "Aproximação Universidade - Sociedade"
+    },
+    {
+      "href": "https://www.ufrgs.br/empreendedorismo",
+      "texto": "Empreendedorismo"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/iniciacao-tecnologica/",
+      "texto": "Bolsas de Iniciação Tecnológica"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/faq/",
+      "texto": "ACESSAR AQUI"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/author/admin/",
+      "texto": "admin"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/iniciacao-tecnologica/?portfolioCats=48",
+      "texto": "Iniciação Tecnológica"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/iniciacao-tecnologica/?portfolioCats=48",
+      "texto": "(opens in a new tab)"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/author/admin/",
+      "texto": "admin"
+    },
+    {
+      "href": "https://www.ufrgs.br/techtransfer?portfolioCats=48",
+      "texto": "Transferência de Tecnologia"
+    },
+    {
+      "href": "https://www.ufrgs.br/techtransfer?portfolioCats=48",
+      "texto": "(opens in a new tab)"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/author/admin/",
+      "texto": "admin"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/maratona-de-empreendedorismo-ufrgs-2026/?portfolioCats=48",
+      "texto": "Maratona de Empreendedorismo da UFRGS"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/maratona-de-empreendedorismo-ufrgs-2026/?portfolioCats=48",
+      "texto": "(opens in a new tab)"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/author/admin/",
+      "texto": "admin"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/bie-edicao-reconstruindo-amanha/?portfolioCats=48",
+      "texto": "Bolsas de Iniciação Empreendedora"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/bie-edicao-reconstruindo-amanha/?portfolioCats=48",
+      "texto": "(opens in a new tab)"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/author/admin/",
+      "texto": "admin"
+    },
+    {
+      "href": "https://www.ufrgs.br/vitrinetecnologica/?portfolioCats=48",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://www.ufrgs.br/vitrinetecnologica/?portfolioCats=48",
+      "texto": "(opens in a new tab)"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/author/admin/",
+      "texto": "admin"
+    },
+    {
+      "href": "https://www.ufrgs.br/startups/?portfolioCats=48",
+      "texto": "Vitrine de Startups"
+    },
+    {
+      "href": "https://www.ufrgs.br/startups/?portfolioCats=48",
+      "texto": "(opens in a new tab)"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/author/admin/",
+      "texto": "admin"
+    },
+    {
+      "href": "https://www.ufrgs.br/finova/?portfolioCats=48",
+      "texto": "Finova"
+    },
+    {
+      "href": "https://www.ufrgs.br/finova/?portfolioCats=48",
+      "texto": "(opens in a new tab)"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/author/admin/",
+      "texto": "admin"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/transformatec-ufrgs-online-2024-2/?portfolioCats=48",
+      "texto": "TransformaTec UFRGS"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/transformatec-ufrgs-online-2024-2/?portfolioCats=48",
+      "texto": "(opens in a new tab)"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/acoes-sedetec/",
+      "texto": "CONHEÇA NOSSAS AÇÕES"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/sedetec-participa-do-ii-encontro-tecnico-juridico-de-educacao-e-cti/",
+      "texto": "SEDETEC participa do II Encontro Técnico-Jurídico de Educação e CT&I"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/sedetec-participa-do-ii-encontro-tecnico-juridico-de-educacao-e-cti/",
+      "texto": "SEDETEC participa do II Encontro Técnico-Jurídico de Educação e CT&I"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/sedetec-participa-do-ii-encontro-tecnico-juridico-de-educacao-e-cti/",
+      "texto": "SEDETEC participa do II Encontro Técnico-Jurídico de Educação e CT&I"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/sedetec-contribui-com-propostas-de-pi-e-governanca-nos-debates-sobre-diretrizes-de-ia-generativa-na-ufrgs/",
+      "texto": "SEDETEC contribui com propostas de PI e Governança nos debates sobre diretrizes de IA Generativa na UFRGS"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/sedetec-contribui-com-propostas-de-pi-e-governanca-nos-debates-sobre-diretrizes-de-ia-generativa-na-ufrgs/",
+      "texto": "SEDETEC contribui com propostas de PI e Governança nos debates sobre diretrizes de IA Generativa na UFRGS"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/sedetec-contribui-com-propostas-de-pi-e-governanca-nos-debates-sobre-diretrizes-de-ia-generativa-na-ufrgs/",
+      "texto": "SEDETEC contribui com propostas de PI e Governança nos debates sobre diretrizes de IA Generativa na UFRGS"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/sedetec-disponibiliza-faq-atualizado/",
+      "texto": "SEDETEC disponibiliza FAQ atualizado para orientar a comunidade universitária"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/sedetec-disponibiliza-faq-atualizado/",
+      "texto": "SEDETEC disponibiliza FAQ atualizado para orientar a comunidade universitária"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/sedetec-disponibiliza-faq-atualizado/",
+      "texto": "SEDETEC disponibiliza FAQ atualizado para orientar a comunidade universitária"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/",
+      "texto": "SEDETEC lança sistema para gestão de Propriedade Intelectual da UFRGS"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/",
+      "texto": "SEDETEC lança sistema para gestão de Propriedade Intelectual da UFRGS"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/sedetec-lanca-sistema-para-propriedade-intelectual/",
+      "texto": "SEDETEC lança sistema para gestão de Propriedade Intelectual da UFRGS"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/ufrgs-1-lugar-inovacao-ranking-universitario-folha-ruf-2026/",
+      "texto": "UFRGS alcança o 1º lugar em Inovação no Ranking Universitário Folha – RUF 2026"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/ufrgs-1-lugar-inovacao-ranking-universitario-folha-ruf-2026/",
+      "texto": "UFRGS alcança o 1º lugar em Inovação no Ranking Universitário Folha – RUF 2026"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/ufrgs-1-lugar-inovacao-ranking-universitario-folha-ruf-2026/",
+      "texto": "UFRGS alcança o 1º lugar em Inovação no Ranking Universitário Folha – RUF 2026"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/secretario-sedetec-paulo-schneider-eleito-diretoria-tecnica-fortec-2027-2028/",
+      "texto": "Secretário da SEDETEC, Paulo Schneider, é eleito para a Diretoria Técnica do FORTEC"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/secretario-sedetec-paulo-schneider-eleito-diretoria-tecnica-fortec-2027-2028/",
+      "texto": "Secretário da SEDETEC, Paulo Schneider, é eleito para a Diretoria Técnica do FORTEC"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/secretario-sedetec-paulo-schneider-eleito-diretoria-tecnica-fortec-2027-2028/",
+      "texto": "Secretário da SEDETEC, Paulo Schneider, é eleito para a Diretoria Técnica do FORTEC"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/salao-ufrgs-2026-16a-finova-reconhece-trabalhos-destaques-e-premiados/",
+      "texto": "Salão UFRGS 2026: 16ª FINOVA reconhece trabalhos Destaques e Premiados"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/salao-ufrgs-2026-16a-finova-reconhece-trabalhos-destaques-e-premiados/",
+      "texto": "Salão UFRGS 2026: 16ª FINOVA reconhece trabalhos Destaques e Premiados"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/salao-ufrgs-2026-16a-finova-reconhece-trabalhos-destaques-e-premiados/",
+      "texto": "Salão UFRGS 2026: 16ª FINOVA reconhece trabalhos Destaques e Premiados"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/apresenta-trabalhos-programacao-do-salao-ufrgs-2026/",
+      "texto": "SEDETEC apresenta trabalhos na programação do Salão UFRGS 2026"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/apresenta-trabalhos-programacao-do-salao-ufrgs-2026/",
+      "texto": "SEDETEC apresenta trabalhos na programação do Salão UFRGS 2026"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/apresenta-trabalhos-programacao-do-salao-ufrgs-2026/",
+      "texto": "SEDETEC apresenta trabalhos na programação do Salão UFRGS 2026"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/destaques-da-16-finova-feira-de-inovacao-tecnologica/",
+      "texto": "Destaques da 16° FINOVA – Feira de Inovação Tecnológica"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/destaques-da-16-finova-feira-de-inovacao-tecnologica/",
+      "texto": "Destaques da 16° FINOVA – Feira de Inovação Tecnológica"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/destaques-da-16-finova-feira-de-inovacao-tecnologica/",
+      "texto": "Destaques da 16° FINOVA – Feira de Inovação Tecnológica"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/noticias",
+      "texto": "MAIS NOTÍCIAS"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/old/",
+      "texto": "SITE ANTIGO"
+    },
+    {
+      "href": "https://www.instagram.com/sedetec.ufrgs/",
+      "texto": "Instagram"
+    },
+    {
+      "href": "https://www.facebook.com/SEDETEC.UFRGS",
+      "texto": "Facebook"
+    },
+    {
+      "href": "https://x.com/sedetec_ufrgs",
+      "texto": "Twitter"
+    },
+    {
+      "href": "https://www.linkedin.com/in/sedetec-ufrgs/",
+      "texto": "LinkedIn"
+    },
+    {
+      "href": "https://www.youtube.com/@SEDETEC_UFRGS",
+      "texto": "YouTube"
+    },
+    {
+      "href": "mailto:sedetec@ufrgs.br",
+      "texto": "sedetec@ufrgs.br"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": "English"
+    },
+    {
+      "href": "https://www.ufrgs.br/sedetec/#",
+      "texto": "Portuguese"
+    }
+  ],
+  "url_final": "https://www.ufrgs.br/sedetec/",
+  "erro": null
+}

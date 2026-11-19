@@ -1,0 +1,53 @@
+{
+  "url": "https://www2.unifap.br/nitt/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:59:46",
+  "execucoes": [
+    {
+      "performance": 55,
+      "acessibilidade": 85,
+      "boas_praticas": 73,
+      "seo": 85,
+      "lcp_ms": 4975.7685,
+      "cls": 0.21571129735108793,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 58.54
+    },
+    {
+      "performance": 86,
+      "acessibilidade": 91,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 1756.75666,
+      "cls": 0.0001418085106382979,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 54.66
+    },
+    {
+      "performance": 86,
+      "acessibilidade": 91,
+      "boas_praticas": 96,
+      "seo": 83,
+      "lcp_ms": 1773.5822199999998,
+      "cls": 0.0001418085106382979,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 54.42
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 167.62,
+  "performance": 86,
+  "acessibilidade": 91,
+  "boas_praticas": 96,
+  "seo": 83,
+  "lcp_ms": 1773.5822199999998,
+  "cls": 0.0001418085106382979,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Amapá",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

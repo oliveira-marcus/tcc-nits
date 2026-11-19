@@ -1,0 +1,128 @@
+{
+  "url": "https://www2.unifap.br/nitt/",
+  "coletado_em": "2026-11-13T04:56:50",
+  "tempos_s": {
+    "seguranca": 0.38,
+    "carregamento": 1.96,
+    "axe": 0.34,
+    "links": 5.29,
+    "total_base": 7.97
+  },
+  "seguranca": {
+    "url_final": "https://www2.unifap.br/nitt/",
+    "https_final": true,
+    "http_redireciona_https": null,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-26",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 1
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 2
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 15
+    },
+    {
+      "regra": "target-size",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.5.8"
+      ],
+      "nivel": "AA",
+      "descricao": "All touch targets must be 24px large, or leave sufficient space",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 32,
+  "links": {
+    "links_unicos": 70,
+    "links_testados": 60,
+    "links_quebrados": 8,
+    "detalhe_quebrados": [
+      {
+        "link": "http://www2.unifap.br/nitt/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://redenamor.org/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "https://sisgen.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "SSLError"
+      },
+      {
+        "link": "http://www2.unifap.br/nitt/pibiti-editais/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www2.unifap.br/nitt/declaracao-frequencia-pibiti/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www2.unifap.br/nitt/declaracao-rendimentos-cnpq-capes/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www2.unifap.br/nitt/consultar-processos-sipac/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www2.unifap.br/nitt/consultar-pagamentos-cnpq/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal do Amapá",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

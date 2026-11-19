@@ -1,0 +1,31 @@
+{
+  "url": "https://citt.unir.br/pagina/exibir/2872",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T05:54:19",
+  "execucoes": [
+    {
+      "performance": 91,
+      "acessibilidade": 73,
+      "boas_praticas": 69,
+      "seo": 58,
+      "lcp_ms": 987.2125,
+      "cls": 0.14927737739969432,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.63
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.63,
+  "performance": 91,
+  "acessibilidade": 73,
+  "boas_praticas": 69,
+  "seo": 58,
+  "lcp_ms": 987.2125,
+  "cls": 0.14927737739969432,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Rondônia",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

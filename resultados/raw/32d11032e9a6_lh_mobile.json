@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ufpb.br/inova/vitrine/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-13T04:08:54",
+  "execucoes": [
+    {
+      "performance": 70,
+      "acessibilidade": 80,
+      "boas_praticas": 96,
+      "seo": 75,
+      "lcp_ms": 11878.086,
+      "cls": 0,
+      "tbt_ms": 123,
+      "versao": "13.6.0",
+      "tempo_s": 12.27
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 12.27,
+  "performance": 70,
+  "acessibilidade": 80,
+  "boas_praticas": 96,
+  "seo": 75,
+  "lcp_ms": 11878.086,
+  "cls": 0,
+  "tbt_ms": 123,
+  "universidade": "Universidade Federal da Paraíba",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "propriedade_intelectual"
+}

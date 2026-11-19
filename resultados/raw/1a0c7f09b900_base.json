@@ -1,0 +1,69 @@
+{
+  "url": "https://selinka.ufc.br/vitrines/laboratorios",
+  "coletado_em": "2026-11-13T03:51:56",
+  "tempos_s": {
+    "seguranca": 0.63,
+    "carregamento": 2.36,
+    "axe": 0.15,
+    "links": 0.6,
+    "total_base": 3.74
+  },
+  "seguranca": {
+    "url_final": "https://selinka.ufc.br/vitrines/laboratorios",
+    "https_final": true,
+    "http_redireciona_https": false,
+    "cert_valido": true,
+    "cert_expira_em": "2026-12-18",
+    "cert_erro": null,
+    "hdr_strict_transport_security": false,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": false,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "button-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Buttons must have discernible text",
+      "elementos": 2
+    },
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 2
+    },
+    {
+      "regra": "select-name",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Select element must have an accessible name",
+      "elementos": 1
+    }
+  ],
+  "axe_incompletos": 0,
+  "axe_regras_aprovadas": 22,
+  "links": {
+    "links_unicos": 7,
+    "links_testados": 7,
+    "links_quebrados": 0,
+    "detalhe_quebrados": []
+  },
+  "universidade": "Universidade Federal do Ceará",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

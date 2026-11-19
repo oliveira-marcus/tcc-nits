@@ -1,0 +1,18 @@
+{
+  "url": "https://livre.ufvjm.edu.br/portal?r=universidade/contatos",
+  "modo": "mobile",
+  "coletado_em": "2026-11-16T15:34:17",
+  "execucoes": [
+    {
+      "erro": "Runtime error encountered: Chrome prevented page load with an interstitial. Make sure you are testing the correct URL and that the server is properly responding to all requests.\n",
+      "tempo_s": 6.47
+    }
+  ],
+  "execucoes_ok": 0,
+  "tempo_total_s": 6.47,
+  "erro": "Runtime error encountered: Chrome prevented page load with an interstitial. Make sure you are testing the correct URL and that the server is properly responding to all requests.\n",
+  "universidade": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

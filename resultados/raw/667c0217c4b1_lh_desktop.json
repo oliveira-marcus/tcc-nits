@@ -1,0 +1,31 @@
+{
+  "url": "https://ufob.edu.br/a-ufob/faleconosco",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T03:13:48",
+  "execucoes": [
+    {
+      "performance": 86,
+      "acessibilidade": 91,
+      "boas_praticas": 92,
+      "seo": 77,
+      "lcp_ms": 1932.854,
+      "cls": 0.016398349304061408,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.98
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.98,
+  "performance": 86,
+  "acessibilidade": 91,
+  "boas_praticas": 92,
+  "seo": 77,
+  "lcp_ms": 1932.854,
+  "cls": 0.016398349304061408,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Oeste da Bahia",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

@@ -1,0 +1,115 @@
+{
+  "url": "https://ufcspa.edu.br/canais/fale-conosco",
+  "coletado_em": "2026-11-13T08:38:14",
+  "tempos_s": {
+    "seguranca": 0.54,
+    "carregamento": 17.39,
+    "axe": 0.38,
+    "links": 17.84,
+    "total_base": 36.15
+  },
+  "seguranca": {
+    "url_final": "https://ufcspa.edu.br/canais/fale-conosco",
+    "https_final": true,
+    "http_redireciona_https": null,
+    "cert_valido": true,
+    "cert_expira_em": "2026-11-30",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": false,
+    "hdr_x_content_type_options": false,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": false
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 5
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 1
+    },
+    {
+      "regra": "label",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Form elements must have labels",
+      "elementos": 1
+    },
+    {
+      "regra": "link-in-text-block",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.1"
+      ],
+      "nivel": "A",
+      "descricao": "Links must be distinguishable without relying on color",
+      "elementos": 14
+    },
+    {
+      "regra": "link-name",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "2.4.4",
+        "4.1.2"
+      ],
+      "nivel": "A",
+      "descricao": "Links must have discernible text",
+      "elementos": 2
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 29,
+  "links": {
+    "links_unicos": 132,
+    "links_testados": 60,
+    "links_quebrados": 4,
+    "detalhe_quebrados": [
+      {
+        "link": "https://ufcspa.edu.br/sobre-a-ufcspa/transparencia-e-prestacoes-de-contas/mais/carta-de-servicos/canais-de-comunicacao",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://ufcspa.edu.br/english/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://ufcspa.edu.br/estude-na-ufcspa/estudante-internacional",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      },
+      {
+        "link": "https://ufcspa.edu.br/vida-academica/biblioteca",
+        "status": null,
+        "quebrado": true,
+        "erro": "ReadTimeout"
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Ciências da Saúde de Porto Alegre",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "contato"
+}

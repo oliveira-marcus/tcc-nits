@@ -1,0 +1,31 @@
+{
+  "url": "https://cppg.catalao.ufg.br/p/46774-legislacao",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:37:27",
+  "execucoes": [
+    {
+      "performance": 97,
+      "acessibilidade": 78,
+      "boas_praticas": 92,
+      "seo": 92,
+      "lcp_ms": 1049.031,
+      "cls": 0.0019445123430758165,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.33
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 11.33,
+  "performance": 97,
+  "acessibilidade": 78,
+  "boas_praticas": 92,
+  "seo": 92,
+  "lcp_ms": 1049.031,
+  "cls": 0.0019445123430758165,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Catalão",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

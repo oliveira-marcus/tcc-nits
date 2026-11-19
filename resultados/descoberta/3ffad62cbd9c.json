@@ -1,0 +1,379 @@
+{
+  "url": "https://www.ufpb.br/inova/",
+  "ancoras": [
+    {
+      "href": "https://gov.br/",
+      "texto": "Brasil"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.gov.br/economia/pt-br/canais_atendimento/ouvidoria/simplifique",
+      "texto": "Simplifique!"
+    },
+    {
+      "href": "https://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr/",
+      "texto": "Comunica BR"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "Participe"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    },
+    {
+      "href": "http://www.planalto.gov.br/legislacao",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://gov.br/pt-br/canais-do-executivo-federal",
+      "texto": "Canais"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/#",
+      "texto": ""
+    },
+    {
+      "href": "http://www.vlibras.gov.br/",
+      "texto": "VLibras"
+    },
+    {
+      "href": "http://www.ufpb.br/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufpb.br/inova/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufpb.br/inova/contato",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://falabr.cgu.gov.br/web/home",
+      "texto": "Fala.BR"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Alto Contraste"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Cores Acessíveis"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/#",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/apresentacao/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufpb.br/inova/carta-de-servicos/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufpb.br/inova/conselho-superior-da-agencia-inova-ufpb/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufpb.br/inova/apresentacao/equipe/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufpb.br/inova/apresentacao/agenda/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufpb.br/inova/apresentacao/relatorios/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufpb.br/inova/apresentacao/cronograma/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufpb.br/inova/boletim-conexoes/",
+      "texto": "Boletim Conexões"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/premio-delby-medeiros/",
+      "texto": "Prêmio Delby Medeiros"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/legislacao/",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/#",
+      "texto": "Institucional"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/apresentacao/",
+      "texto": "Apresentação"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/carta-de-servicos/",
+      "texto": "Carta de Serviços"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/conselho-superior-da-agencia-inova-ufpb/",
+      "texto": "Conselho Superior"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/apresentacao/equipe/",
+      "texto": "Equipe"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/apresentacao/agenda/",
+      "texto": "Agenda"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/apresentacao/relatorios/",
+      "texto": "Relatórios"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/apresentacao/cronograma/",
+      "texto": "Cronograma"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/boletim-conexoes/",
+      "texto": "Boletim Conexões"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/premio-delby-medeiros/",
+      "texto": "Prêmio Delby Medeiros"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/legislacao/",
+      "texto": "Legislação"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/contato",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://falabr.cgu.gov.br/web/home",
+      "texto": "Fala.BR"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Alto Contraste"
+    },
+    {
+      "href": "javascript:void(0);",
+      "texto": "Cores Acessíveis"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/noticias/",
+      "texto": "Notícias"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/premio-delby-medeiros/inova-ufpb-divulga-resultado-de-admissibilidade-para-o-premio-delby-fernandes-2026/",
+      "texto": "Premio Delby Medeiros\nINOVA-UFPB divulga resultado de admissibilidade para o Prêmio Delby Fernandes 2026\n\nEm conformidade com o Edital nº 01/2026, a Agência INOVA-UFPB divulga o Resultado preliminar de […]\n\n5 de novembro de 2026"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/noticias-patentes/pesquisadoras-da-ufpb-desenvolvem-shampoo-e-condicionador-a-base-de-extrato-de-caja-e-invento-ganha-patente/",
+      "texto": "Patentes\nPesquisadoras da UFPB desenvolvem shampoo e condicionador à base de extrato de cajá e invento ganha patente\n3 de novembro de 2026"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/premio-delby-medeiros/inova-ufpb-prorroga-inscricoes-ate-o-dia-04-de-novembro/",
+      "texto": "Premio Delby Medeiros\nINOVA-UFPB prorroga inscrições até o dia 04 de novembro.\n3 de novembro de 2026"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/institucional/ufpb-alcanca-24o-lugar-nacional-no-ranking-do-ranking-universitario-folha-2026/",
+      "texto": "Institucional\nUFPB alcança 24º lugar nacional no ranking do Ranking Universitário Folha 2026\n23 de outubro de 2026"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/noticias-patentes/ufpb-desenvolve-cerveja-artesanal-com-abacaxi-e-hortela-e-o-invento-e-reconhecido-com-patente/",
+      "texto": "Patentes\nUFPB desenvolve cerveja artesanal com abacaxi e hortelã, e o invento é reconhecido com patente \n20 de outubro de 2026"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/premio-delby-medeiros/inova-ufpb-lanca-o-premio-delby-fernandes-de-inovacao-2026-inscreva-se/",
+      "texto": "Premio Delby Medeiros\nINOVA-UFPB lança o Prêmio Delby Fernandes de Inovação 2026. Inscreva-se!\n13 de outubro de 2026"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/institucional/inova-ufpb-participa-do-forum-farol-digital-sobre-formacao-de-talentos-em-computacao-quantica/",
+      "texto": "Eventos\nInstitucional\nINOVA-UFPB participa do Fórum Farol Digital sobre formação de talentos em computação quântica\n13 de outubro de 2026"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/noticias/",
+      "texto": "Mais Notícias"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/passo-a-passo-de-p-i/",
+      "texto": "Passo a passo de P.I."
+    },
+    {
+      "href": "https://www.ufpb.br/inova/sobre-sigilo-e-embargo-de-publicacao/",
+      "texto": "Embargo de publicação"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/cadastro-sisgen/",
+      "texto": "Cadastro SisGen"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/comunicacao-de-criacao-inovacao/",
+      "texto": "Comunicação de criação/inovação"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/acordos-de-parceria-e-cooperacao-para-pdi/",
+      "texto": "Acordo de parceria"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/acordo-de-confidencialidade/",
+      "texto": "Acordo de confidencialidade"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/licenciamento-e-cessao/",
+      "texto": "Licenciamento e cessão"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/vitrine",
+      "texto": "Vitrine tecnológica"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/pontos-focais/",
+      "texto": "Pontos focais de Inovação"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/edital-de-incubacao/",
+      "texto": "Edital de incubação"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/empresas-incubadas-graduadas/",
+      "texto": "Empresas incubadas/graduadas"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/fomento/editais-de-fomento/",
+      "texto": "Editais externos de fomento"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/fomento/cursos-para-startups/",
+      "texto": "Trilha de incubação"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/patentes/agronegocio/",
+      "texto": "Agronegócio"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/patentes/alimentos-bebidas/",
+      "texto": "Alimentos e Bebidas"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/patentes/construcao-mineracao/",
+      "texto": "Construção Civil e Mineração"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/patentes/educacao/",
+      "texto": "Educação"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/patentes/energia/",
+      "texto": "Energia"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/patentes/gestao/",
+      "texto": "Gestão"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/patentes/meio-ambiente/",
+      "texto": "Meio Ambiente"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/patentes/quimica-materiais/",
+      "texto": "Química e Materiais"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/patentes/saude-bem-estar/",
+      "texto": "Saúde e Bem-Estar"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/patentes/ti/",
+      "texto": "Tecnologia da Informação"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/vitrine/",
+      "texto": "Todas as Patentes"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/somos-a-agencia-inova-ufpb/",
+      "texto": "Conheça a Agência INOVA UFPB"
+    },
+    {
+      "href": "http://www.ufpb.br/inova/editais-inova-ufpb/",
+      "texto": "Editais"
+    },
+    {
+      "href": "tel: +55 (83) 3216-7558",
+      "texto": "Telefone: +55 (83) 3216-7558"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/contato/",
+      "texto": "Contato"
+    },
+    {
+      "href": "https://www.ufpb.br/inova/feed/atom/",
+      "texto": ""
+    },
+    {
+      "href": "https://www.instagram.com/inova_ufpb",
+      "texto": ""
+    },
+    {
+      "href": "https://www.youtube.com/@inova_ufpb",
+      "texto": ""
+    },
+    {
+      "href": "http://br.linkedin.com/company/inovaufpb",
+      "texto": ""
+    },
+    {
+      "href": "https://emec.mec.gov.br/emec/consulta-cadastro/detalhamento/d96957f455f6405d14c6542552b0f6eb/NTc5",
+      "texto": ""
+    },
+    {
+      "href": "https://www.ufpb.br/ouvidoria",
+      "texto": "Ouvidoria"
+    },
+    {
+      "href": "https://www.ufpb.br/acesso-a-informacao/",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "https://www.ufpb.br/comu/",
+      "texto": "CoMu"
+    },
+    {
+      "href": "https://www.ufpb.br/cia/",
+      "texto": "Acessibilidade"
+    },
+    {
+      "href": "https://dados.gov.br/dados/organizacoes/visualizar/universidade-federal-da-paraiba",
+      "texto": "Dados Abertos UFPB"
+    },
+    {
+      "href": "https://www.gov.br/mds/pt-br/pt-br/acesso-a-informacao/privacidade-e-protecao-de-dados",
+      "texto": "Privacidade e Proteção de Dados"
+    },
+    {
+      "href": "https://falabr.cgu.gov.br/web/home",
+      "texto": ""
+    },
+    {
+      "href": "https://www.gov.br/acessoainformacao/pt-br",
+      "texto": "Acesso à Informação"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": ""
+    }
+  ],
+  "url_final": "https://www.ufpb.br/inova/",
+  "erro": null
+}

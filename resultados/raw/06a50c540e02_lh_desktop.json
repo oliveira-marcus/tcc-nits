@@ -1,0 +1,31 @@
+{
+  "url": "https://ufpi.br/portfolio-de-tecnologias-nintec",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:35:22",
+  "execucoes": [
+    {
+      "performance": 75,
+      "acessibilidade": 93,
+      "boas_praticas": 92,
+      "seo": 75,
+      "lcp_ms": 3410.8380000000006,
+      "cls": 0.007069814417371544,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 34.98
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 34.98,
+  "performance": 75,
+  "acessibilidade": 93,
+  "boas_praticas": 92,
+  "seo": 75,
+  "lcp_ms": 3410.8380000000006,
+  "cls": 0.007069814417371544,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Piauí",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

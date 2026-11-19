@@ -1,0 +1,53 @@
+{
+  "url": "https://wp.ufpel.edu.br/epitte/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T08:43:33",
+  "execucoes": [
+    {
+      "performance": 91,
+      "acessibilidade": 100,
+      "boas_praticas": 100,
+      "seo": 83,
+      "lcp_ms": 1786.5739999999992,
+      "cls": 0.0006872198062247675,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.62
+    },
+    {
+      "performance": 90,
+      "acessibilidade": 100,
+      "boas_praticas": 100,
+      "seo": 83,
+      "lcp_ms": 1808.9710000000005,
+      "cls": 0.0006872198062247675,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.55
+    },
+    {
+      "performance": 91,
+      "acessibilidade": 100,
+      "boas_praticas": 100,
+      "seo": 83,
+      "lcp_ms": 1766.8923499999999,
+      "cls": 0.0006872198062247675,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.51
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 34.68,
+  "performance": 91,
+  "acessibilidade": 100,
+  "boas_praticas": 100,
+  "seo": 83,
+  "lcp_ms": 1786.5739999999992,
+  "cls": 0.0006872198062247675,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Pelotas",
+  "regiao": "Sul",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

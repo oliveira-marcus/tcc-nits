@@ -1,0 +1,134 @@
+{
+  "url": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/legislacao-ufms/",
+  "coletado_em": "2026-11-13T02:58:34",
+  "tempos_s": {
+    "seguranca": 1.14,
+    "carregamento": 3.0,
+    "axe": 0.51,
+    "links": 10.84,
+    "total_base": 15.49
+  },
+  "seguranca": {
+    "url_final": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/legislacao-ufms/",
+    "https_final": true,
+    "http_redireciona_https": true,
+    "cert_valido": true,
+    "cert_expira_em": "2027-04-09",
+    "cert_erro": null,
+    "hdr_strict_transport_security": true,
+    "hdr_content_security_policy": true,
+    "hdr_x_content_type_options": true,
+    "hdr_x_frame_options": true,
+    "hdr_referrer_policy": true
+  },
+  "axe_versao": "4.14.0",
+  "axe_violacoes": [
+    {
+      "regra": "color-contrast",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "1.4.3"
+      ],
+      "nivel": "AA",
+      "descricao": "Elements must meet minimum color contrast ratio thresholds",
+      "elementos": 21
+    },
+    {
+      "regra": "html-has-lang",
+      "impacto": "serious",
+      "criterios_wcag": [
+        "3.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "<html> element must have a lang attribute",
+      "elementos": 1
+    },
+    {
+      "regra": "image-alt",
+      "impacto": "critical",
+      "criterios_wcag": [
+        "1.1.1"
+      ],
+      "nivel": "A",
+      "descricao": "Images must have alternative text",
+      "elementos": 2
+    }
+  ],
+  "axe_incompletos": 1,
+  "axe_regras_aprovadas": 29,
+  "links": {
+    "links_unicos": 126,
+    "links_testados": 60,
+    "links_quebrados": 11,
+    "detalhe_quebrados": [
+      {
+        "link": "http://www.acessoainformacao.gov.br/",
+        "status": 403,
+        "quebrado": true
+      },
+      {
+        "link": "http://www.casacivil.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.justica.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "http://www.economia.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.infraestrutura.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.integracao.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "http://www.mdh.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectTimeout"
+      },
+      {
+        "link": "http://www.secretariageral.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.secretariadegoverno.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.gsi.gov.br/",
+        "status": null,
+        "quebrado": true,
+        "erro": "ConnectionError"
+      },
+      {
+        "link": "http://www.bcb.gov.br/",
+        "status": 404,
+        "quebrado": true
+      }
+    ]
+  },
+  "universidade": "Universidade Federal de Mato Grosso do Sul",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "normas"
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://ufnt.edu.br/inova-in/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T05:58:54",
+  "execucoes": [
+    {
+      "performance": 90,
+      "acessibilidade": 83,
+      "boas_praticas": 92,
+      "seo": 85,
+      "lcp_ms": 1681.2079999999996,
+      "cls": 0.039463327650740176,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.02
+    },
+    {
+      "performance": 89,
+      "acessibilidade": 83,
+      "boas_praticas": 92,
+      "seo": 85,
+      "lcp_ms": 1590.204,
+      "cls": 0.08757593566552448,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 12.02
+    },
+    {
+      "performance": 89,
+      "acessibilidade": 83,
+      "boas_praticas": 92,
+      "seo": 85,
+      "lcp_ms": 1600.9785,
+      "cls": 0.08762949156907918,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.97
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 36.01,
+  "performance": 89,
+  "acessibilidade": 83,
+  "boas_praticas": 92,
+  "seo": 85,
+  "lcp_ms": 1600.9785,
+  "cls": 0.08757593566552448,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal do Norte do Tocantins",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

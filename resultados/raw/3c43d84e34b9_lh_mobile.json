@@ -1,0 +1,53 @@
+{
+  "url": "https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/pro-reitorias/prpi/inovacao/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-16T15:05:06",
+  "execucoes": [
+    {
+      "performance": 64,
+      "acessibilidade": 78,
+      "boas_praticas": 69,
+      "seo": 85,
+      "lcp_ms": 6805.290300000001,
+      "cls": 0,
+      "tbt_ms": 175,
+      "versao": "13.6.0",
+      "tempo_s": 13.79
+    },
+    {
+      "performance": 62,
+      "acessibilidade": 78,
+      "boas_praticas": 69,
+      "seo": 85,
+      "lcp_ms": 6807.5470700000005,
+      "cls": 0,
+      "tbt_ms": 162.9999999999991,
+      "versao": "13.6.0",
+      "tempo_s": 13.85
+    },
+    {
+      "performance": 62,
+      "acessibilidade": 78,
+      "boas_praticas": 69,
+      "seo": 85,
+      "lcp_ms": 6688.7515300000005,
+      "cls": 0,
+      "tbt_ms": 239.73495773315608,
+      "versao": "13.6.0",
+      "tempo_s": 13.82
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 41.46,
+  "performance": 62,
+  "acessibilidade": 78,
+  "boas_praticas": 69,
+  "seo": 85,
+  "lcp_ms": 6805.290300000001,
+  "cls": 0,
+  "tbt_ms": 175,
+  "universidade": "Universidade Federal do Cariri",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

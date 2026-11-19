@@ -1,0 +1,53 @@
+{
+  "url": "https://nitt.ufcg.edu.br/home/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T04:03:51",
+  "execucoes": [
+    {
+      "performance": 93,
+      "acessibilidade": 93,
+      "boas_praticas": 100,
+      "seo": 92,
+      "lcp_ms": 1294.0599999999997,
+      "cls": 0.004173470967589819,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.19
+    },
+    {
+      "performance": 93,
+      "acessibilidade": 93,
+      "boas_praticas": 100,
+      "seo": 92,
+      "lcp_ms": 1291.9779999999998,
+      "cls": 0.004173470967589819,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.11
+    },
+    {
+      "performance": 93,
+      "acessibilidade": 93,
+      "boas_praticas": 100,
+      "seo": 92,
+      "lcp_ms": 1296.749,
+      "cls": 0.004173470967589819,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 11.31
+    }
+  ],
+  "execucoes_ok": 3,
+  "tempo_total_s": 33.61,
+  "performance": 93,
+  "acessibilidade": 93,
+  "boas_praticas": 100,
+  "seo": 92,
+  "lcp_ms": 1294.0599999999997,
+  "cls": 0.004173470967589819,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Campina Grande",
+  "regiao": "Nordeste",
+  "porte": "",
+  "tipo_pagina": "inicial"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://aginova.ufms.br/sobre-aginova/unidades/sepitt/vitrine-tecnologica/",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T02:56:56",
+  "execucoes": [
+    {
+      "performance": 69,
+      "acessibilidade": 80,
+      "boas_praticas": 88,
+      "seo": 69,
+      "lcp_ms": 2640.8824999999993,
+      "cls": 0.19003404993250425,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.62
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.62,
+  "performance": 69,
+  "acessibilidade": 80,
+  "boas_praticas": 88,
+  "seo": 69,
+  "lcp_ms": 2640.8824999999993,
+  "cls": 0.19003404993250425,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de Mato Grosso do Sul",
+  "regiao": "Centro-Oeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

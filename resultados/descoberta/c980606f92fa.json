@@ -1,0 +1,443 @@
+{
+  "url": "https://proiti.furg.br/",
+  "ancoras": [
+    {
+      "href": "https://proiti.furg.br/#conteudo",
+      "texto": "IR PARA O CONTEÚDO"
+    },
+    {
+      "href": "https://gov.br/",
+      "texto": "GOVBR"
+    },
+    {
+      "href": "http://www.gov.br/secom/pt-br/acesso-a-informacao/comunicabr",
+      "texto": "COMUNICA BR"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "ACESSO À INFORMAÇÃO"
+    },
+    {
+      "href": "https://www.gov.br/pt-br/participacao-social/",
+      "texto": "PARTICIPE"
+    },
+    {
+      "href": "http://www4.planalto.gov.br/legislacao/",
+      "texto": "LEGISLAÇÃO"
+    },
+    {
+      "href": "http://www.gov.br/pt-br/orgaos-do-governo",
+      "texto": "ÓRGÃOS DO GOVERNO"
+    },
+    {
+      "href": "http://furg.br/",
+      "texto": "Universidade\nFederal do Rio Grande"
+    },
+    {
+      "href": "https://proiti.furg.br/#content",
+      "texto": "Ir para o conteúdo 1"
+    },
+    {
+      "href": "https://proiti.furg.br/#navigation",
+      "texto": "Ir para o menu 2"
+    },
+    {
+      "href": "https://proiti.furg.br/#",
+      "texto": "Ir para a busca 3"
+    },
+    {
+      "href": "https://proiti.furg.br/#footer",
+      "texto": "Ir para o rodapé 4"
+    },
+    {
+      "href": "https://proiti.furg.br/en/",
+      "texto": "INGLÊS"
+    },
+    {
+      "href": "https://proiti.furg.br/es/",
+      "texto": "ESPANHOL"
+    },
+    {
+      "href": "https://proiti.furg.br/#",
+      "texto": "ALTO CONTRASTE"
+    },
+    {
+      "href": "https://proiti.furg.br/apresentacao",
+      "texto": "MAPA DO SITE"
+    },
+    {
+      "href": "https://proiti.furg.br/",
+      "texto": "FURG"
+    },
+    {
+      "href": "https://proiti.furg.br/",
+      "texto": "Ministério da Educação\nPró-Reitoria de Inovação e Tecnologia da Informação\nUNIVERSIDADE FEDERAL DO RIO GRANDE - FURG"
+    },
+    {
+      "href": "https://www.instagram.com/proiti_furg/",
+      "texto": ""
+    },
+    {
+      "href": "https://proiti.furg.br/",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://proiti.furg.br/noticiasbr",
+      "texto": "Noticias"
+    },
+    {
+      "href": "https://proiti.furg.br/chamadas-internas",
+      "texto": "Chamadas Internas"
+    },
+    {
+      "href": "https://proiti.furg.br/editais-publicos",
+      "texto": "Editais Públicos"
+    },
+    {
+      "href": "https://proiti.furg.br/fale-conosco",
+      "texto": "Fale Conosco"
+    },
+    {
+      "href": "https://proiti.furg.br/telefones",
+      "texto": "Telefones"
+    },
+    {
+      "href": "https://proiti.furg.br/agenda",
+      "texto": "Agenda"
+    },
+    {
+      "href": "https://proiti.furg.br/proiti",
+      "texto": "PROITI"
+    },
+    {
+      "href": "https://proiti.furg.br/equipe",
+      "texto": "Equipe"
+    },
+    {
+      "href": "https://cgti.furg.br/",
+      "texto": "CGTI"
+    },
+    {
+      "href": "https://oceantec.furg.br/",
+      "texto": "OCEANTEC"
+    },
+    {
+      "href": "https://innovatio.furg.br/",
+      "texto": "INNOVATIO"
+    },
+    {
+      "href": "https://www.itecfurg.org/",
+      "texto": "Unidade EMBRAPII - iTec/FURG"
+    },
+    {
+      "href": "https://proiti.furg.br/open-labs-cadastrados",
+      "texto": "OpenLabs Cadastrados"
+    },
+    {
+      "href": "https://proiti.furg.br/empresas-juniores",
+      "texto": "Empresas Juniores"
+    },
+    {
+      "href": "https://www.itecfurg.org/",
+      "texto": "Política de Inovação"
+    },
+    {
+      "href": "https://proiti.furg.br/comites/cits",
+      "texto": "CITS"
+    },
+    {
+      "href": "https://proiti.furg.br/comites/cgdig",
+      "texto": "CGDIG"
+    },
+    {
+      "href": "https://proiti.furg.br/legislacao/inovacao",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://proiti.furg.br/legislacao/tecnologia-da-informacao",
+      "texto": "Tecnologia da Informação"
+    },
+    {
+      "href": "https://oceantec.furg.br/fitec",
+      "texto": "Fitec"
+    },
+    {
+      "href": "https://proiti.furg.br/transparencia",
+      "texto": "Transparência"
+    },
+    {
+      "href": "https://proiti.furg.br/formacao-empreendedora",
+      "texto": "Formação Empreendedora"
+    },
+    {
+      "href": "https://innovatio.furg.br/#pre",
+      "texto": "Pré-Incubação"
+    },
+    {
+      "href": "https://innovatio.furg.br/#incubacao",
+      "texto": "Incubação"
+    },
+    {
+      "href": "https://proiti.furg.br/pedido-de-reconhecimento-de-empresas-juniores/documentos",
+      "texto": "Documentos"
+    },
+    {
+      "href": "https://proiti.furg.br/pedido-de-reconhecimento-de-empresas-juniores/procedimento",
+      "texto": "Procedimento"
+    },
+    {
+      "href": "https://proiti.furg.br/pedido-de-reconhecimento-de-empresas-juniores/formularios",
+      "texto": "Formulários"
+    },
+    {
+      "href": "https://proiti.furg.br/transferencia-tecnologica",
+      "texto": "Transferência Tecnológica"
+    },
+    {
+      "href": "https://oceantec.furg.br/",
+      "texto": "Instalação de empresas no OCEANTEC"
+    },
+    {
+      "href": "https://proiti.furg.br/modelos-de-instrumentos-juridicos",
+      "texto": "Modelos de Instrumentos Jurídicos"
+    },
+    {
+      "href": "https://proiti.furg.br/protecao-da-propriedade-intelectual/normas",
+      "texto": "Normas"
+    },
+    {
+      "href": "https://proiti.furg.br/protecao-da-propriedade-intelectual/procedimentos-para-pedido-de-protecao",
+      "texto": "Procedimentos para pedido de proteção"
+    },
+    {
+      "href": "https://proiti.furg.br/protecao-da-propriedade-intelectual/ferramentas-para-pesquisa-de-patentes",
+      "texto": "Ferramentas para pesquisa de patentes"
+    },
+    {
+      "href": "https://proiti.furg.br/protecao-da-propriedade-intelectual/formacoes-pi-e-tt/eventos-finalizados",
+      "texto": "Eventos finalizados"
+    },
+    {
+      "href": "https://proiti.furg.br/protecao-da-propriedade-intelectual/formacoes-pi-e-tt/webinar-prospeccao-tecnologica-em-patentes-verdes-e-redacao-de-patentes-18-e-19-06-21",
+      "texto": "Webinar: Prospecção tecnológica em patentes verdes e redação de patentes - 18 e 19/06/21"
+    },
+    {
+      "href": "https://proiti.furg.br/vitrine-tecnologica",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://proiti.furg.br/programa-de-bolsas-para-inovacao-mai-dai-cnpq",
+      "texto": "Programa de Bolsas para Inovação - MAI/DAI - CNPq"
+    },
+    {
+      "href": "https://proiti.furg.br/mo-delos-de-acordo-de-sigilo-e-confidencialidade",
+      "texto": "Modelos de Acordo de Sigilo e Confidencialidade"
+    },
+    {
+      "href": "https://proiti.furg.br/",
+      "texto": "INÍCIO"
+    },
+    {
+      "href": "https://proiti.furg.br/",
+      "texto": "Página Inicial"
+    },
+    {
+      "href": "https://proiti.furg.br/noticiasbr",
+      "texto": "Noticias"
+    },
+    {
+      "href": "https://proiti.furg.br/chamadas-internas",
+      "texto": "Chamadas Internas"
+    },
+    {
+      "href": "https://proiti.furg.br/editais-publicos",
+      "texto": "Editais Públicos"
+    },
+    {
+      "href": "https://proiti.furg.br/fale-conosco",
+      "texto": "Fale Conosco"
+    },
+    {
+      "href": "https://proiti.furg.br/telefones",
+      "texto": "Telefones"
+    },
+    {
+      "href": "https://proiti.furg.br/agenda",
+      "texto": "Agenda"
+    },
+    {
+      "href": "https://proiti.furg.br/proiti",
+      "texto": "PROITI"
+    },
+    {
+      "href": "https://proiti.furg.br/equipe",
+      "texto": "Equipe"
+    },
+    {
+      "href": "https://cgti.furg.br/",
+      "texto": "CGTI"
+    },
+    {
+      "href": "https://oceantec.furg.br/",
+      "texto": "OCEANTEC"
+    },
+    {
+      "href": "https://innovatio.furg.br/",
+      "texto": "INNOVATIO"
+    },
+    {
+      "href": "https://www.itecfurg.org/",
+      "texto": "Unidade EMBRAPII - iTec/FURG"
+    },
+    {
+      "href": "https://proiti.furg.br/open-labs-cadastrados",
+      "texto": "OpenLabs Cadastrados"
+    },
+    {
+      "href": "https://proiti.furg.br/empresas-juniores",
+      "texto": "Empresas Juniores"
+    },
+    {
+      "href": "https://www.itecfurg.org/",
+      "texto": "Política de Inovação"
+    },
+    {
+      "href": "https://proiti.furg.br/comites/cits",
+      "texto": "CITS"
+    },
+    {
+      "href": "https://proiti.furg.br/comites/cgdig",
+      "texto": "CGDIG"
+    },
+    {
+      "href": "https://proiti.furg.br/legislacao/inovacao",
+      "texto": "Inovação"
+    },
+    {
+      "href": "https://proiti.furg.br/legislacao/tecnologia-da-informacao",
+      "texto": "Tecnologia da Informação"
+    },
+    {
+      "href": "https://oceantec.furg.br/fitec",
+      "texto": "Fitec"
+    },
+    {
+      "href": "https://proiti.furg.br/transparencia",
+      "texto": "Transparência"
+    },
+    {
+      "href": "https://proiti.furg.br/formacao-empreendedora",
+      "texto": "Formação Empreendedora"
+    },
+    {
+      "href": "https://innovatio.furg.br/#pre",
+      "texto": "Pré-Incubação"
+    },
+    {
+      "href": "https://innovatio.furg.br/#incubacao",
+      "texto": "Incubação"
+    },
+    {
+      "href": "https://proiti.furg.br/pedido-de-reconhecimento-de-empresas-juniores/documentos",
+      "texto": "Documentos"
+    },
+    {
+      "href": "https://proiti.furg.br/pedido-de-reconhecimento-de-empresas-juniores/procedimento",
+      "texto": "Procedimento"
+    },
+    {
+      "href": "https://proiti.furg.br/pedido-de-reconhecimento-de-empresas-juniores/formularios",
+      "texto": "Formulários"
+    },
+    {
+      "href": "https://proiti.furg.br/transferencia-tecnologica",
+      "texto": "Transferência Tecnológica"
+    },
+    {
+      "href": "https://oceantec.furg.br/",
+      "texto": "Instalação de empresas no OCEANTEC"
+    },
+    {
+      "href": "https://proiti.furg.br/modelos-de-instrumentos-juridicos",
+      "texto": "Modelos de Instrumentos Jurídicos"
+    },
+    {
+      "href": "https://proiti.furg.br/protecao-da-propriedade-intelectual/normas",
+      "texto": "Normas"
+    },
+    {
+      "href": "https://proiti.furg.br/protecao-da-propriedade-intelectual/procedimentos-para-pedido-de-protecao",
+      "texto": "Procedimentos para pedido de proteção"
+    },
+    {
+      "href": "https://proiti.furg.br/protecao-da-propriedade-intelectual/ferramentas-para-pesquisa-de-patentes",
+      "texto": "Ferramentas para pesquisa de patentes"
+    },
+    {
+      "href": "https://proiti.furg.br/protecao-da-propriedade-intelectual/formacoes-pi-e-tt/eventos-finalizados",
+      "texto": "Eventos finalizados"
+    },
+    {
+      "href": "https://proiti.furg.br/protecao-da-propriedade-intelectual/formacoes-pi-e-tt/webinar-prospeccao-tecnologica-em-patentes-verdes-e-redacao-de-patentes-18-e-19-06-21",
+      "texto": "Webinar: Prospecção tecnológica em patentes verdes e redação de patentes - 18 e 19/06/21"
+    },
+    {
+      "href": "https://proiti.furg.br/vitrine-tecnologica",
+      "texto": "Vitrine Tecnológica"
+    },
+    {
+      "href": "https://proiti.furg.br/programa-de-bolsas-para-inovacao-mai-dai-cnpq",
+      "texto": "Programa de Bolsas para Inovação - MAI/DAI - CNPq"
+    },
+    {
+      "href": "https://proiti.furg.br/mo-delos-de-acordo-de-sigilo-e-confidencialidade",
+      "texto": "Modelos de Acordo de Sigilo e Confidencialidade"
+    },
+    {
+      "href": "https://proiti.furg.br/?view=category&id=53",
+      "texto": "AGENDA"
+    },
+    {
+      "href": "https://proiti.furg.br/?view=category&id=53",
+      "texto": "ACESSE A AGENDA COMPLETA"
+    },
+    {
+      "href": "https://proiti.furg.br/noticias/proiti-divulga-resultado-final-da-selecao-para-bolsa-pde",
+      "texto": "PROITI divulga resultado final da seleção para bolsa PDE"
+    },
+    {
+      "href": "https://proiti.furg.br/noticias/epitt-proiti-participam-do-1-encontro-das-universidades-selecionadas-no-programa-acelera-nit",
+      "texto": "EPITT/PROITI participam do 1º encontro das universidades selecionadas no Programa Acelera NIT"
+    },
+    {
+      "href": "https://proiti.furg.br/noticias/proiti-recebe-representantes-de-capao-da-canoa-para-visita-institucional-ao-oceantec-e-articulacao-de-parcerias-em-inovacao",
+      "texto": "PROITI recebe representantes de Capão da Canoa para visita institucional ao OCEANTEC e articulação de parcerias em inovação"
+    },
+    {
+      "href": "https://proiti.furg.br/noticias/proiti-divulga-resultado-de-selecao-de-bolsa-probic-edital-n-01-2026",
+      "texto": "PROITI divulga resultado de seleção de bolsa PROBIC Edital nº 01/2026"
+    },
+    {
+      "href": "https://proiti.furg.br/noticias/pitch-day-da-innovatio-apresenta-projetos-do-programa-de-pre-incubacao",
+      "texto": "Pitch Day da Innovatio apresenta projetos do Programa de Pré-Incubação"
+    },
+    {
+      "href": "https://proiti.furg.br/noticias",
+      "texto": "ACESSE A LISTA COMPLETA"
+    },
+    {
+      "href": "https://proiti.furg.br/",
+      "texto": "Voltar para o topo"
+    },
+    {
+      "href": "https://www.facebook.com/FURGinstitucional2",
+      "texto": "Facebook"
+    },
+    {
+      "href": "http://www.gov.br/acessoainformacao/",
+      "texto": "Acesso à informação"
+    }
+  ],
+  "url_final": "https://proiti.furg.br/",
+  "erro": null
+}

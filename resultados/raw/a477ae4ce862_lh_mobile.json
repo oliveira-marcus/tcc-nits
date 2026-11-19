@@ -1,0 +1,18 @@
+{
+  "url": "https://ait.ufopa.edu.br/ait/vitrine-tecnologica/",
+  "modo": "mobile",
+  "coletado_em": "2026-11-16T15:14:35",
+  "execucoes": [
+    {
+      "erro": "Runtime error encountered: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)\n",
+      "tempo_s": 135.14
+    }
+  ],
+  "execucoes_ok": 0,
+  "tempo_total_s": 135.14,
+  "erro": "Runtime error encountered: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)\n",
+  "universidade": "Universidade Federal do Oeste do Pará",
+  "regiao": "Norte",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}

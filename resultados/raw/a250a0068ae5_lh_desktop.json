@@ -1,0 +1,31 @@
+{
+  "url": "https://ufsj.edu.br/netec/portfolio_empresas-filhas_da_ufsj.php",
+  "modo": "desktop",
+  "coletado_em": "2026-11-13T06:52:05",
+  "execucoes": [
+    {
+      "performance": 86,
+      "acessibilidade": 75,
+      "boas_praticas": 65,
+      "seo": 82,
+      "lcp_ms": 746.0579,
+      "cls": 0.25437822038172164,
+      "tbt_ms": 0,
+      "versao": "13.6.0",
+      "tempo_s": 13.05
+    }
+  ],
+  "execucoes_ok": 1,
+  "tempo_total_s": 13.05,
+  "performance": 86,
+  "acessibilidade": 75,
+  "boas_praticas": 65,
+  "seo": 82,
+  "lcp_ms": 746.0579,
+  "cls": 0.25437822038172164,
+  "tbt_ms": 0,
+  "universidade": "Universidade Federal de São João del-Rei",
+  "regiao": "Sudeste",
+  "porte": "",
+  "tipo_pagina": "vitrine"
+}
