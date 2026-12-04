@@ -56,7 +56,7 @@ Comparação por região (unidade: universidade; Kruskal-Wallis):
   lh_desemp_mobile           H =  4.71  p = 0.318
   lh_boas_praticas_desktop   H =  6.95  p = 0.138
   lh_seo_desktop             H =  5.07  p = 0.280
-  links_quebrados            H =  1.31  p = 0.859
+  links_quebrados            H =  1.75  p = 0.781
   cabecalhos_seguranca       H =  5.26  p = 0.261
 
 Comparação por porte (unidade: universidade; Kruskal-Wallis):
@@ -67,7 +67,7 @@ Comparação por porte (unidade: universidade; Kruskal-Wallis):
   lh_desemp_mobile           H =  0.34  p = 0.843
   lh_boas_praticas_desktop   H =  0.43  p = 0.807
   lh_seo_desktop             H =  0.30  p = 0.860
-  links_quebrados            H =  6.97  p = 0.031
+  links_quebrados            H =  6.72  p = 0.035
   cabecalhos_seguranca       H =  1.60  p = 0.450
 
 Lighthouse (média / mediana, páginas com medição):
@@ -90,14 +90,16 @@ Segurança (páginas analisadas):
   Links marcados como quebrados na coleta (detalhe):
     por erro registrado: SSLError (759), com status HTTP (614), ConnectTimeout (285), ReadTimeout (240), ConnectionError (210), TooManyRedirects (3)
     em redes sociais 204; 404/410 162; 5xx 46; sem resposta 1497
-    domínios com mais ocorrências: ufpi.br (231), nit.ufra.edu.br (153), nite.ufop.br (145), gov.br (110), ctit.ufmg.br (107), ufrr.br (107)
+    domínios com mais ocorrências: ufpi.br (231), nit.ufra.edu.br (153), nite.ufop.br (145), gov.br (110), ufrr.br (107), ctit.ufmg.br (107)
   Após reverificação (sem validar certificado, prazo maior):
-    funciona                        1290
+    funciona                         916
+    lento                            374
     sem resposta                     307
     inexistente (404/410)            179
     bloqueio ou acesso restrito      172
     outro erro 4xx                   131
     erro do servidor (5xx)            32
-    confirmados como quebrados: 342
+    confirmados como quebrados: 310
+    lentos: 374 links, 55 páginas, 27 universidades, 22 domínios; três domínios concentram 74.6%: nite.ufop.br (104), portal.unila.edu.br (93), ufrgs.br (82), utfpr.edu.br (26), gov.br (21)
     funcionam, mas falharam só por certificado inválido no destino: 715 (28 domínios)
-  links confirmados como quebrados: 342 de 13441 testados (2.5%); páginas com ao menos um: 170
+  links confirmados como quebrados: 310 de 13441 testados (2.3%); páginas com ao menos um: 169

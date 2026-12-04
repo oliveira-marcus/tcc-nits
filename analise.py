@@ -70,7 +70,10 @@ REDES = ("facebook.com", "instagram.com", "twitter.com", "x.com", "linkedin.com"
          "youtube.com", "youtu.be", "wa.me", "whatsapp.com", "t.me", "tiktok.com")
 
 
-CONFIRMADOS = ("inexistente (404/410)", "erro do servidor (5xx)", "outro erro 4xx")
+# Quebrado = erro do cliente confirmado na segunda verificação. Os erros 5xx, como os
+# links sem resposta, podem ser indisponibilidade temporária e são relatados à parte.
+CONFIRMADOS = ("inexistente (404/410)", "outro erro 4xx")
+TEMPO_ESGOTADO = ("ReadTimeout", "ConnectTimeout")
 
 
 def carregar_links(out, urls_ok):
@@ -93,6 +96,9 @@ def carregar_links(out, urls_ok):
     rev = out / "links_reverificados.csv"
     if rev.exists():
         df = df.merge(pd.read_csv(rev).drop_duplicates("link"), on="link", how="left")
+        # "lento": esgotou os 10 s da primeira verificação e respondeu na segunda (até 25 s)
+        lento = df.erro.isin(TEMPO_ESGOTADO) & (df.categoria == "funciona")
+        df.loc[lento, "categoria"] = "lento"
     return df
 
 
@@ -119,6 +125,13 @@ def detalhar_links(df, usa_rev, say, saida):
             say(f"    {k:<30} {v:>5}")
         conf = int(df.categoria.isin(CONFIRMADOS).sum())
         say(f"    confirmados como quebrados: {conf}")
+        lento = df[df.categoria == "lento"]
+        if len(lento):
+            dom = lento.dominio.value_counts()
+            say(f"    lentos: {len(lento)} links, {lento.url_pagina.nunique()} páginas, "
+                f"{lento.universidade.nunique()} universidades, {len(dom)} domínios; "
+                f"três domínios concentram {dom.head(3).sum() / len(lento) * 100:.1f}%: "
+                + ", ".join(f"{k} ({v})" for k, v in dom.head(5).items()))
         ssl = df[(df.erro == "SSLError") & (df.categoria == "funciona")]
         say(f"    funcionam, mas falharam só por certificado inválido no destino: {len(ssl)} "
             f"({ssl.dominio.nunique()} domínios)")
